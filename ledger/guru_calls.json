@@ -222,6 +222,7 @@
   "HMT2OfYep7k",
   "HYTVGq57-cQ",
   "HaLzbLCBFJA",
+  "HdHOl1ZpOEo",
   "HpQjV_CACpg",
   "I4Fde9ObPIw",
   "I4s0m6kID8k",
@@ -42871,7 +42872,12 @@
    "video_title": "Why I'm Buying These 10 Stocks! Best Stocks to Buy Now!",
    "date": "2026-11-19",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 0.68,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "ORCL",
