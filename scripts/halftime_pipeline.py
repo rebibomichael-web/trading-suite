@@ -160,8 +160,15 @@ def preflight_auth():
     print(f"Auth preflight passed ({reply[:20]!r})")
 
 
-def summarize(transcript, title):
-    return ask_claude(f"{SUMMARY_PROMPT}\nEpisode title: {title}", transcript)
+def summarize(transcript, title, show_date):
+    # H-1 title-date fix (2026-11-29): the show date (America/New_York day key)
+    # goes into the prompt; before this the model wrote its own "today" (often
+    # the run's UTC date) into the title line.
+    long_date = f"{show_date.strftime('%b')} {show_date.day}, {show_date.year}"
+    return ask_claude(f"{SUMMARY_PROMPT}\nEpisode title: {title}"
+                      f"\nShow date: {show_date.isoformat()} ({long_date})."
+                      f"\nTitle line date: use exactly {long_date}, not today's date"
+                      f" or any other date.", transcript)
 
 
 def main():
@@ -195,7 +202,7 @@ def main():
     print("Downloaded; transcribing (~20 min)...")
     transcript = transcribe("episode.mp3")
     print(f"Transcript: {len(transcript)} chars; summarizing...")
-    summary = summarize(transcript, title)
+    summary = summarize(transcript, title, target)
     open("summary.md", "w").write(summary)
     open("transcript.txt", "w").write(transcript)
     print("Summary written to summary.md")
