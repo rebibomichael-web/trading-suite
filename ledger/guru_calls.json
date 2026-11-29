@@ -190,6 +190,7 @@
   "EIAGqOk-0p4",
   "EILADPAOtBA",
   "EK-pzp-0BAc",
+  "EKDxBJxZ_YQ",
   "EM9Mm9OzGdY",
   "ENbGHy15eFE",
   "ENmu-qymY54",
@@ -692,6 +693,7 @@
   "vOuhRx-KHnM",
   "v_VIj8NtZnY",
   "vbpgGdZAnXc",
+  "vqflZXtfQ1A",
   "vu75vGYoUaA",
   "w-sSY1WeVFg",
   "w1oz5sGBjBU",
@@ -1118,7 +1120,8 @@
   "vbpgGdZAnXc": 1,
   "60JVTbXWJ5g": 2,
   "J5CqKiLX0s4": 1,
-  "0gockFfU0y0": 1
+  "0gockFfU0y0": 1,
+  "tyotaT6yjGk": 1
  },
  "calls": [
   {
@@ -36278,6 +36281,10 @@
     "14d": {
      "pct": -6.19,
      "win": false
+    },
+    "21d": {
+     "pct": -0.95,
+     "win": false
     }
    }
   },
@@ -36302,6 +36309,10 @@
     },
     "14d": {
      "pct": -7.26,
+     "win": false
+    },
+    "21d": {
+     "pct": -0.78,
      "win": false
     }
    }
@@ -36328,6 +36339,10 @@
     "14d": {
      "pct": -23.16,
      "win": false
+    },
+    "21d": {
+     "pct": -16.05,
+     "win": false
     }
    }
   },
@@ -36352,6 +36367,10 @@
     },
     "14d": {
      "pct": -32.74,
+     "win": false
+    },
+    "21d": {
+     "pct": -19.37,
      "win": false
     }
    }
@@ -36378,6 +36397,10 @@
     "14d": {
      "pct": -5.49,
      "win": false
+    },
+    "21d": {
+     "pct": -5.46,
+     "win": false
     }
    }
   },
@@ -36402,6 +36425,10 @@
     },
     "14d": {
      "pct": -13.77,
+     "win": false
+    },
+    "21d": {
+     "pct": -5.15,
      "win": false
     }
    }
@@ -36428,6 +36455,10 @@
     "14d": {
      "pct": -3.46,
      "win": true
+    },
+    "21d": {
+     "pct": 11.66,
+     "win": false
     }
    }
   },
@@ -36452,6 +36483,10 @@
     },
     "14d": {
      "pct": -10.33,
+     "win": true
+    },
+    "21d": {
+     "pct": -5.7,
      "win": true
     }
    }
@@ -36478,6 +36513,10 @@
     "14d": {
      "pct": -39.66,
      "win": false
+    },
+    "21d": {
+     "pct": -36.69,
+     "win": false
     }
    }
   },
@@ -36502,6 +36541,10 @@
     },
     "14d": {
      "pct": -24.33,
+     "win": false
+    },
+    "21d": {
+     "pct": -20.57,
      "win": false
     }
    }
@@ -36528,6 +36571,10 @@
     "14d": {
      "pct": -14.85,
      "win": false
+    },
+    "21d": {
+     "pct": -4.85,
+     "win": false
     }
    }
   },
@@ -36552,6 +36599,10 @@
     },
     "14d": {
      "pct": -14.08,
+     "win": false
+    },
+    "21d": {
+     "pct": -8.99,
      "win": false
     }
    }
@@ -36578,6 +36629,10 @@
     "14d": {
      "pct": -1.8,
      "win": false
+    },
+    "21d": {
+     "pct": 5.85,
+     "win": true
     }
    }
   },
@@ -36602,6 +36657,10 @@
     },
     "14d": {
      "pct": -30.01,
+     "win": false
+    },
+    "21d": {
+     "pct": -27.39,
      "win": false
     }
    }
@@ -36628,6 +36687,10 @@
     "14d": {
      "pct": -34.31,
      "win": false
+    },
+    "21d": {
+     "pct": -18.41,
+     "win": false
     }
    }
   },
@@ -36652,6 +36715,10 @@
     },
     "14d": {
      "pct": -14.64,
+     "win": false
+    },
+    "21d": {
+     "pct": -3.67,
      "win": false
     }
    }
@@ -36678,6 +36745,10 @@
     "14d": {
      "pct": -3.9,
      "win": false
+    },
+    "21d": {
+     "pct": 4.63,
+     "win": true
     }
    }
   },
@@ -36702,6 +36773,10 @@
     },
     "14d": {
      "pct": -15.46,
+     "win": false
+    },
+    "21d": {
+     "pct": -7.23,
      "win": false
     }
    }
@@ -36728,6 +36803,10 @@
     "14d": {
      "pct": -1.01,
      "win": false
+    },
+    "21d": {
+     "pct": 10.74,
+     "win": true
     }
    }
   },
@@ -36752,6 +36831,10 @@
     },
     "14d": {
      "pct": -10.53,
+     "win": false
+    },
+    "21d": {
+     "pct": -3.91,
      "win": false
     }
    }
@@ -36778,6 +36861,10 @@
     "14d": {
      "pct": -31.59,
      "win": false
+    },
+    "21d": {
+     "pct": -25.54,
+     "win": false
     }
    }
   },
@@ -36802,6 +36889,10 @@
     },
     "14d": {
      "pct": -31.05,
+     "win": false
+    },
+    "21d": {
+     "pct": -23.81,
      "win": false
     }
    }
@@ -36828,6 +36919,10 @@
     "14d": {
      "pct": -21.12,
      "win": false
+    },
+    "21d": {
+     "pct": -15.94,
+     "win": false
     }
    }
   },
@@ -36852,6 +36947,10 @@
     },
     "14d": {
      "pct": 3.65,
+     "win": true
+    },
+    "21d": {
+     "pct": 6.35,
      "win": true
     }
    }
@@ -36878,6 +36977,10 @@
     "14d": {
      "pct": -43.85,
      "win": false
+    },
+    "21d": {
+     "pct": -42.31,
+     "win": false
     }
    }
   },
@@ -36902,6 +37005,10 @@
     },
     "14d": {
      "pct": 0.58,
+     "win": true
+    },
+    "21d": {
+     "pct": 2.03,
      "win": true
     }
    }
@@ -36928,6 +37035,10 @@
     "14d": {
      "pct": -10.27,
      "win": false
+    },
+    "21d": {
+     "pct": -1.34,
+     "win": false
     }
    }
   },
@@ -36952,6 +37063,10 @@
     },
     "14d": {
      "pct": -23.01,
+     "win": false
+    },
+    "21d": {
+     "pct": -17.52,
      "win": false
     }
    }
@@ -36978,6 +37093,10 @@
     "14d": {
      "pct": -24.1,
      "win": true
+    },
+    "21d": {
+     "pct": -10.51,
+     "win": true
     }
    }
   },
@@ -37002,6 +37121,10 @@
     },
     "14d": {
      "pct": -13.84,
+     "win": null
+    },
+    "21d": {
+     "pct": -6.24,
      "win": null
     }
    }
@@ -37302,6 +37425,10 @@
     "14d": {
      "pct": 8.94,
      "win": false
+    },
+    "21d": {
+     "pct": 16.38,
+     "win": false
     }
    }
   },
@@ -37326,6 +37453,10 @@
     },
     "14d": {
      "pct": 8.94,
+     "win": false
+    },
+    "21d": {
+     "pct": 16.38,
      "win": false
     }
    }
@@ -37352,6 +37483,10 @@
     "14d": {
      "pct": 8.94,
      "win": true
+    },
+    "21d": {
+     "pct": 16.38,
+     "win": true
     }
    }
   },
@@ -37377,6 +37512,10 @@
     "14d": {
      "pct": 8.94,
      "win": true
+    },
+    "21d": {
+     "pct": 16.38,
+     "win": true
     }
    }
   },
@@ -37401,6 +37540,10 @@
     },
     "14d": {
      "pct": 8.94,
+     "win": false
+    },
+    "21d": {
+     "pct": 16.38,
      "win": false
     }
    }
@@ -37677,6 +37820,10 @@
     "14d": {
      "pct": 20.97,
      "win": null
+    },
+    "21d": {
+     "pct": 4.98,
+     "win": null
     }
    }
   },
@@ -37702,6 +37849,10 @@
     "14d": {
      "pct": 5.19,
      "win": true
+    },
+    "21d": {
+     "pct": -1.44,
+     "win": false
     }
    }
   },
@@ -37726,6 +37877,10 @@
     },
     "14d": {
      "pct": 17.4,
+     "win": null
+    },
+    "21d": {
+     "pct": -0.18,
      "win": null
     }
    }
@@ -37752,6 +37907,10 @@
     "14d": {
      "pct": 2.46,
      "win": true
+    },
+    "21d": {
+     "pct": 1.6,
+     "win": true
     }
    }
   },
@@ -37776,6 +37935,10 @@
     },
     "14d": {
      "pct": 4.99,
+     "win": true
+    },
+    "21d": {
+     "pct": 0.97,
      "win": true
     }
    }
@@ -37802,6 +37965,10 @@
     "14d": {
      "pct": 18.91,
      "win": true
+    },
+    "21d": {
+     "pct": 7.14,
+     "win": true
     }
    }
   },
@@ -37826,6 +37993,10 @@
     },
     "14d": {
      "pct": 9.97,
+     "win": true
+    },
+    "21d": {
+     "pct": 8.65,
      "win": true
     }
    }
@@ -37852,6 +38023,10 @@
     "14d": {
      "pct": -3.99,
      "win": false
+    },
+    "21d": {
+     "pct": -6.97,
+     "win": false
     }
    }
   },
@@ -37877,6 +38052,10 @@
     "14d": {
      "pct": -11.42,
      "win": false
+    },
+    "21d": {
+     "pct": 0.17,
+     "win": true
     }
    }
   },
@@ -37901,6 +38080,10 @@
     },
     "14d": {
      "pct": -1.93,
+     "win": false
+    },
+    "21d": {
+     "pct": -1.8,
      "win": false
     }
    }
@@ -38102,6 +38285,10 @@
     "14d": {
      "pct": -3.46,
      "win": false
+    },
+    "21d": {
+     "pct": 11.66,
+     "win": true
     }
    }
   },
@@ -38127,6 +38314,10 @@
     "14d": {
      "pct": -3.46,
      "win": false
+    },
+    "21d": {
+     "pct": 11.66,
+     "win": true
     }
    }
   },
@@ -38206,6 +38397,10 @@
     "14d": {
      "pct": -7.74,
      "win": null
+    },
+    "21d": {
+     "pct": -2.54,
+     "win": null
     }
    }
   },
@@ -38231,6 +38426,10 @@
     "14d": {
      "pct": -7.26,
      "win": false
+    },
+    "21d": {
+     "pct": -0.78,
+     "win": false
     }
    }
   },
@@ -38255,6 +38454,10 @@
     },
     "14d": {
      "pct": -7.26,
+     "win": false
+    },
+    "21d": {
+     "pct": -0.78,
      "win": false
     }
    }
@@ -38606,6 +38809,10 @@
     "14d": {
      "pct": 8.94,
      "win": false
+    },
+    "21d": {
+     "pct": 16.38,
+     "win": false
     }
    }
   },
@@ -38630,6 +38837,10 @@
     },
     "14d": {
      "pct": 8.94,
+     "win": false
+    },
+    "21d": {
+     "pct": 16.38,
      "win": false
     }
    }
@@ -38656,6 +38867,10 @@
     "14d": {
      "pct": 8.94,
      "win": true
+    },
+    "21d": {
+     "pct": 16.38,
+     "win": true
     }
    }
   },
@@ -38680,6 +38895,10 @@
     },
     "14d": {
      "pct": 8.94,
+     "win": true
+    },
+    "21d": {
+     "pct": 16.38,
      "win": true
     }
    }
@@ -38706,6 +38925,10 @@
     "14d": {
      "pct": -37.21,
      "win": false
+    },
+    "21d": {
+     "pct": -30.91,
+     "win": false
     }
    }
   },
@@ -38731,6 +38954,10 @@
     "14d": {
      "pct": -3.46,
      "win": true
+    },
+    "21d": {
+     "pct": 11.66,
+     "win": false
     }
    }
   },
@@ -38756,6 +38983,10 @@
     "14d": {
      "pct": -3.46,
      "win": true
+    },
+    "21d": {
+     "pct": 11.66,
+     "win": false
     }
    }
   },
@@ -38781,6 +39012,10 @@
     "14d": {
      "pct": -3.46,
      "win": false
+    },
+    "21d": {
+     "pct": 11.66,
+     "win": true
     }
    }
   },
@@ -38806,6 +39041,10 @@
     "14d": {
      "pct": -3.46,
      "win": false
+    },
+    "21d": {
+     "pct": 11.66,
+     "win": true
     }
    }
   },
@@ -38831,6 +39070,10 @@
     "14d": {
      "pct": -3.46,
      "win": false
+    },
+    "21d": {
+     "pct": 11.66,
+     "win": true
     }
    }
   },
@@ -38881,6 +39124,10 @@
     "14d": {
      "pct": -8.88,
      "win": false
+    },
+    "21d": {
+     "pct": 1.99,
+     "win": true
     }
    }
   },
@@ -39056,6 +39303,10 @@
     "14d": {
      "pct": -13.4,
      "win": false
+    },
+    "21d": {
+     "pct": -0.47,
+     "win": false
     }
    }
   },
@@ -39080,6 +39331,10 @@
     },
     "14d": {
      "pct": -13.4,
+     "win": false
+    },
+    "21d": {
+     "pct": -0.47,
      "win": false
     }
    }
@@ -39106,6 +39361,10 @@
     "14d": {
      "pct": -13.4,
      "win": false
+    },
+    "21d": {
+     "pct": -0.47,
+     "win": false
     }
    }
   },
@@ -39130,6 +39389,10 @@
     },
     "14d": {
      "pct": -13.4,
+     "win": false
+    },
+    "21d": {
+     "pct": -0.47,
      "win": false
     }
    }
@@ -39781,6 +40044,10 @@
     "7d": {
      "pct": -5.8,
      "win": true
+    },
+    "14d": {
+     "pct": 0.64,
+     "win": false
     }
    }
   },
@@ -39802,6 +40069,10 @@
     "7d": {
      "pct": -5.8,
      "win": false
+    },
+    "14d": {
+     "pct": 0.64,
+     "win": true
     }
    }
   },
@@ -39823,6 +40094,10 @@
     "7d": {
      "pct": -5.8,
      "win": true
+    },
+    "14d": {
+     "pct": 0.64,
+     "win": false
     }
    }
   },
@@ -39844,6 +40119,10 @@
     "7d": {
      "pct": -5.8,
      "win": true
+    },
+    "14d": {
+     "pct": 0.64,
+     "win": false
     }
    }
   },
@@ -39865,6 +40144,10 @@
     "7d": {
      "pct": -5.8,
      "win": false
+    },
+    "14d": {
+     "pct": 0.64,
+     "win": true
     }
    }
   },
@@ -39886,6 +40169,10 @@
     "7d": {
      "pct": -5.8,
      "win": false
+    },
+    "14d": {
+     "pct": 0.64,
+     "win": true
     }
    }
   },
@@ -39907,6 +40194,10 @@
     "7d": {
      "pct": -5.8,
      "win": true
+    },
+    "14d": {
+     "pct": 0.64,
+     "win": false
     }
    }
   },
@@ -39928,6 +40219,10 @@
     "7d": {
      "pct": -5.8,
      "win": true
+    },
+    "14d": {
+     "pct": 0.64,
+     "win": false
     }
    }
   },
@@ -39949,6 +40244,10 @@
     "7d": {
      "pct": -5.8,
      "win": true
+    },
+    "14d": {
+     "pct": 0.64,
+     "win": false
     }
    }
   },
@@ -40107,6 +40406,10 @@
    "outcomes": {
     "7d": {
      "pct": -12.16,
+     "win": null
+    },
+    "14d": {
+     "pct": -9.45,
      "win": null
     }
    }
@@ -40963,6 +41266,10 @@
     "7d": {
      "pct": -12.16,
      "win": false
+    },
+    "14d": {
+     "pct": -9.45,
+     "win": false
     }
    }
   },
@@ -40984,6 +41291,10 @@
     "7d": {
      "pct": -11.38,
      "win": false
+    },
+    "14d": {
+     "pct": 2.51,
+     "win": true
     }
    }
   },
@@ -41005,6 +41316,10 @@
     "7d": {
      "pct": -11.38,
      "win": true
+    },
+    "14d": {
+     "pct": 2.51,
+     "win": false
     }
    }
   },
@@ -41026,6 +41341,10 @@
     "7d": {
      "pct": -11.38,
      "win": true
+    },
+    "14d": {
+     "pct": 2.51,
+     "win": false
     }
    }
   },
@@ -41047,6 +41366,10 @@
     "7d": {
      "pct": -11.38,
      "win": true
+    },
+    "14d": {
+     "pct": 2.51,
+     "win": false
     }
    }
   },
@@ -41068,6 +41391,10 @@
     "7d": {
      "pct": -12.16,
      "win": false
+    },
+    "14d": {
+     "pct": -9.45,
+     "win": false
     }
    }
   },
@@ -41088,6 +41415,10 @@
    "outcomes": {
     "7d": {
      "pct": -22.92,
+     "win": null
+    },
+    "14d": {
+     "pct": -7.59,
      "win": null
     }
    }
@@ -42282,7 +42613,12 @@
    "video_title": "#TSLA BULLS ARE BACK \u2014 BUT $410 IS THE REAL TEST #Tesla #daytrading",
    "date": "2026-11-19",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 6.83,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -42298,7 +42634,12 @@
    "video_title": "#TSLA BULLS ARE BACK \u2014 BUT $410 IS THE REAL TEST #Tesla #daytrading",
    "date": "2026-11-19",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 6.83,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -42314,7 +42655,12 @@
    "video_title": "#TSLA BULLS ARE BACK \u2014 BUT $410 IS THE REAL TEST #Tesla #daytrading",
    "date": "2026-11-19",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 6.83,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -42330,7 +42676,12 @@
    "video_title": "#TSLA BULLS ARE BACK \u2014 BUT $410 IS THE REAL TEST #Tesla #daytrading",
    "date": "2026-11-19",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 6.83,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -42346,7 +42697,12 @@
    "video_title": "#TSLA BULLS ARE BACK \u2014 BUT $410 IS THE REAL TEST #Tesla #daytrading",
    "date": "2026-11-19",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 6.83,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -42362,7 +42718,12 @@
    "video_title": "#TSLA BULLS ARE BACK \u2014 BUT $410 IS THE REAL TEST #Tesla #daytrading",
    "date": "2026-11-19",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 6.83,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -42378,7 +42739,12 @@
    "video_title": "#TSLA BULLS ARE BACK \u2014 BUT $410 IS THE REAL TEST #Tesla #daytrading",
    "date": "2026-11-19",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 6.83,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -42415,7 +42781,12 @@
    "video_title": "I Studied Every $SPY Cycle for 20 Years. Here\u2019s What Happens Next",
    "date": "2026-11-19",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 1.74,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "SPY",
@@ -42431,7 +42802,12 @@
    "video_title": "I Studied Every $SPY Cycle for 20 Years. Here\u2019s What Happens Next",
    "date": "2026-11-19",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 1.74,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "SPY",
@@ -42447,7 +42823,12 @@
    "video_title": "I Studied Every $SPY Cycle for 20 Years. Here\u2019s What Happens Next",
    "date": "2026-11-19",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 1.74,
+     "win": null
+    }
+   }
   },
   {
    "ticker": "NVDA",
@@ -42463,7 +42844,12 @@
    "video_title": "I Studied Every $SPY Cycle for 20 Years. Here\u2019s What Happens Next",
    "date": "2026-11-19",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 3.09,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -42479,7 +42865,12 @@
    "video_title": "Tesla Stock Price Analysis | Top $TSLA Levels To Watch for November 20th, 2026",
    "date": "2026-11-19",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 6.83,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -42495,7 +42886,12 @@
    "video_title": "Tesla Stock Price Analysis | Top $TSLA Levels To Watch for November 20th, 2026",
    "date": "2026-11-19",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 6.83,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -42511,7 +42907,12 @@
    "video_title": "Tesla Stock Price Analysis | Top $TSLA Levels To Watch for November 20th, 2026",
    "date": "2026-11-19",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 6.83,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -42527,7 +42928,12 @@
    "video_title": "Tesla Stock Price Analysis | Top $TSLA Levels To Watch for November 20th, 2026",
    "date": "2026-11-19",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 6.83,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "ORLY",
@@ -42543,7 +42949,12 @@
    "video_title": "Tesla Stock Price Analysis | Top $TSLA Levels To Watch for November 20th, 2026",
    "date": "2026-11-19",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 3.96,
+     "win": null
+    }
+   }
   },
   {
    "ticker": "NBIS",
@@ -42580,7 +42991,12 @@
    "video_title": "Tesla\u2019s Robotaxi Lead Is Now UNTOUCHABLE (Waymo Is In Trouble)",
    "date": "2026-11-19",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 6.83,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -42596,7 +43012,12 @@
    "video_title": "Tesla\u2019s Robotaxi Lead Is Now UNTOUCHABLE (Waymo Is In Trouble)",
    "date": "2026-11-19",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 6.83,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -42696,7 +43117,12 @@
    "video_title": "Why I'm Buying These 10 Stocks! Best Stocks to Buy Now!",
    "date": "2026-11-19",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": -7.9,
+     "win": null
+    }
+   }
   },
   {
    "ticker": "SNDK",
@@ -42728,7 +43154,12 @@
    "video_title": "Why I'm Buying These 10 Stocks! Best Stocks to Buy Now!",
    "date": "2026-11-19",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": -9.9,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "AVGO",
@@ -42744,7 +43175,12 @@
    "video_title": "Why I'm Buying These 10 Stocks! Best Stocks to Buy Now!",
    "date": "2026-11-19",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": -9.9,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "NVDA",
@@ -42760,7 +43196,12 @@
    "video_title": "Why I'm Buying These 10 Stocks! Best Stocks to Buy Now!",
    "date": "2026-11-19",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 3.09,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "AMD",
@@ -42776,7 +43217,12 @@
    "video_title": "Why I'm Buying These 10 Stocks! Best Stocks to Buy Now!",
    "date": "2026-11-19",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": -13.22,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "PENG",
@@ -42792,7 +43238,12 @@
    "video_title": "Why I'm Buying These 10 Stocks! Best Stocks to Buy Now!",
    "date": "2026-11-19",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": -7.43,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "LITE",
@@ -42808,7 +43259,12 @@
    "video_title": "Why I'm Buying These 10 Stocks! Best Stocks to Buy Now!",
    "date": "2026-11-19",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": -3.83,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "GLW",
@@ -42824,7 +43280,12 @@
    "video_title": "Why I'm Buying These 10 Stocks! Best Stocks to Buy Now!",
    "date": "2026-11-19",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": -0.84,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "MELI",
@@ -42840,7 +43301,12 @@
    "video_title": "Why I'm Buying These 10 Stocks! Best Stocks to Buy Now!",
    "date": "2026-11-19",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 13.09,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "AXON",
@@ -42856,7 +43322,12 @@
    "video_title": "Why I'm Buying These 10 Stocks! Best Stocks to Buy Now!",
    "date": "2026-11-19",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 18.41,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "BST",
@@ -42893,7 +43364,12 @@
    "video_title": "Why I'm Buying These 10 Stocks! Best Stocks to Buy Now!",
    "date": "2026-11-19",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": -3.11,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -43164,7 +43640,12 @@
    "video_title": "#TSLA RALLY FAILED \u2014 A WEEKLY CLOSE BELOW $351 OPENS THE DOOR TO $267 #Tesla #daytrading",
    "date": "2026-11-20",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 15.67,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -43180,7 +43661,12 @@
    "video_title": "#TSLA RALLY FAILED \u2014 A WEEKLY CLOSE BELOW $351 OPENS THE DOOR TO $267 #Tesla #daytrading",
    "date": "2026-11-20",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 15.67,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -43196,7 +43682,12 @@
    "video_title": "#TSLA RALLY FAILED \u2014 A WEEKLY CLOSE BELOW $351 OPENS THE DOOR TO $267 #Tesla #daytrading",
    "date": "2026-11-20",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 15.67,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -43212,7 +43703,12 @@
    "video_title": "#TSLA RALLY FAILED \u2014 A WEEKLY CLOSE BELOW $351 OPENS THE DOOR TO $267 #Tesla #daytrading",
    "date": "2026-11-20",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 15.67,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "NVDA",
@@ -43228,7 +43724,12 @@
    "video_title": "My Worst-Case Scenario for NVDA Is Almost Here",
    "date": "2026-11-20",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 19.88,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "NVDA",
@@ -43244,7 +43745,12 @@
    "video_title": "My Worst-Case Scenario for NVDA Is Almost Here",
    "date": "2026-11-20",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 19.88,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "NVDA",
@@ -43260,7 +43766,12 @@
    "video_title": "My Worst-Case Scenario for NVDA Is Almost Here",
    "date": "2026-11-20",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 19.88,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "SPY",
@@ -43276,7 +43787,12 @@
    "video_title": "SPY Is Testing Support That Only Broke in 2000 & 2008",
    "date": "2026-11-20",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 5.58,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "SPY",
@@ -43292,7 +43808,12 @@
    "video_title": "SPY Is Testing Support That Only Broke in 2000 & 2008",
    "date": "2026-11-20",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 5.58,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "QQQ",
@@ -43308,7 +43829,12 @@
    "video_title": "Why You Should Buy The AI Dip Right Now",
    "date": "2026-11-20",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 6.99,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -43324,7 +43850,12 @@
    "video_title": "Every Tesla Investor Needs To Hear This",
    "date": "2026-11-20",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 15.67,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -44331,6 +44862,54 @@
    "channel": "Brighter with Herbert",
    "video_title": "Tesla Keeps Dropping Robotaxi And FSD Bombshells",
    "date": "2026-11-26",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "SPY",
+   "direction": "long",
+   "kind": "opinion",
+   "entry": 700,
+   "stop": null,
+   "target": null,
+   "horizon_days": null,
+   "quote": "I think that any buying under $700 to about $660 is a great spot long term.",
+   "video_id": "vqflZXtfQ1A",
+   "channel": "Traders Helping Traders",
+   "video_title": "Bounce Off Long Term Support. Is One More Pullback Coming?",
+   "date": "2026-11-27",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "SPY",
+   "direction": "short",
+   "kind": "opinion",
+   "entry": 730,
+   "stop": null,
+   "target": null,
+   "horizon_days": null,
+   "quote": "worst case scenario, price will come up one more time to about $730 and reject",
+   "video_id": "vqflZXtfQ1A",
+   "channel": "Traders Helping Traders",
+   "video_title": "Bounce Off Long Term Support. Is One More Pullback Coming?",
+   "date": "2026-11-27",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "LEVI",
+   "direction": "exit",
+   "kind": "call",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "horizon_days": null,
+   "quote": "Like I just took profits on Levi's today.",
+   "video_id": "vqflZXtfQ1A",
+   "channel": "Traders Helping Traders",
+   "video_title": "Bounce Off Long Term Support. Is One More Pullback Coming?",
+   "date": "2026-11-27",
    "affiliated": false,
    "outcomes": {}
   }
