@@ -91,6 +91,17 @@ suite is deliberately blocked on an encryption design for this reason.
   and duplicated `docs/` files hold ~2/3 of the repo by size. Confirm you are
   citing/editing the live copy (`leap/`, `swing/`, `journal/`), and route
   files per `PROJECT_MAP.md`.
+- **Mirror-write trap (I-21, 2026-12-04)**: `~/sync-trading-src.sh` is
+  one-way LIVE → MIRROR (`sync_in` = `cp -pf` when the source is newer and
+  differs; there is no reverse loop). An edit to a mirrored trading-src file
+  (`swing/ journal/ leap/ tools/ analysis/`, `docs/` copies of swing_project
+  `*.md`) is silently reverted. Repo-native, so edit in trading-src:
+  `CLAUDE.md`, `PROJECT_MAP.md`, reports written straight into
+  `docs/findings/`. **Canonical inbox:** `~/Desktop/swing_project/SESSION_INBOX.md`
+  (`trading-src/docs/planning/SESSION_INBOX.md` is its mirror; the
+  `~/swing_project-queue/` and `~/_attic/` copies are stale, never append).
+  If two copies differ: diff and report, never overwrite blind. Full note in
+  both Dell-side CLAUDE.md files.
 - **trading-data JSONs are huge** (1.0–2.6 MB, ~300k lines in swing/ alone):
   sample with `jq`/`head`/Python — never read whole files into context.
   Filenames like `Accounts_History (31).csv` need quoting in shell.
