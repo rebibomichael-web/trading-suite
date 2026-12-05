@@ -181,12 +181,16 @@ class MissedEpisodeWarning(unittest.TestCase):
             self.assertEqual(out.getvalue(), "")
             self.assertEqual(open(summ).read(), "LATE 2026-10-10 9\n")
 
-    def test_cron_constant_matches_the_workflow(self):
+    def test_workflow_schedule_is_the_hourly_sweep(self):
+        # 2026-12-05: the once-a-day slot (CRON_UTC, still used by `late` for
+        # history) was replaced by an hourly sweep that asks `plan`.
         wf = open(os.path.join(os.path.dirname(__file__), "..", ".github",
                                "workflows", "halftime-summary.yml")).read()
-        self.assertIn("cron: '%d %d * * 1-5'" % (HD.CRON_UTC[1], HD.CRON_UTC[0]), wf)
-        self.assertIn('halftime_day.py late "$DAY" "$GITHUB_RUN_ID"', wf)
-        self.assertIn('if [ "$GITHUB_EVENT_NAME" = "schedule" ]; then', wf)
+        self.assertIn("cron: '35 * * * *'", wf)
+        self.assertNotIn("cron: '20 17 * * 1-5'", wf)
+        self.assertIn("DAY=$(python3 scripts/halftime_day.py plan)", wf)
+        self.assertIn('halftime_day.py miss ledger/halftime_no_episode.tsv "$HALFTIME_DAY" "$GITHUB_RUN_ID"', wf)
+        self.assertIn(HD.NO_EPISODE_LEDGER, wf)
 
 
 def _item(title, pub, url):
@@ -241,3 +245,49 @@ class BackCatalogDispatch(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class Sweep(unittest.TestCase):
+    """Hourly catch-up sweep (2026-12-05): oldest owed show day, one per run."""
+
+    def test_week_of_misses_backfills_oldest_first(self):
+        # Sat 12-05: the real state after 11-30 and 12-04 landed
+        have = {"2026-11-30", "2026-12-04"}
+        got = HD.sweep_candidates(at("2026-12-05T15:00:00"), have)
+        self.assertEqual(got, ["2026-12-01", "2026-12-02", "2026-12-03"])
+
+    def test_today_waits_for_the_post_time(self):
+        have = {"2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04"}
+        # Mon 12-07 11:00 ET (16:00Z): not yet; 14:05 ET (19:05Z): owed
+        self.assertNotIn("2026-12-07", HD.sweep_candidates(at("2026-12-07T16:00:00"), have))
+        self.assertIn("2026-12-07", HD.sweep_candidates(at("2026-12-07T19:05:00"), have))
+
+    def test_nothing_owed_and_lookback_bound(self):
+        have = {"2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-11-30"}
+        self.assertEqual(HD.sweep_candidates(at("2026-12-05T15:00:00"), have), [])
+        # 11-27 is 6 weekdays back from Sat 12-05: outside the window
+        self.assertNotIn("2026-11-27", HD.sweep_candidates(at("2026-12-05T15:00:00"), set()))
+
+    def test_a_day_is_dropped_after_max_misses(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            summ = os.path.join(tmp, "summaries"); os.makedirs(summ)
+            for d in ("2026-11-30", "2026-12-01", "2026-12-02", "2026-12-04"):
+                open(os.path.join(summ, d + ".md"), "w").write("x")
+            open(os.path.join(summ, "README.txt"), "w").write("not a day")
+            ledger = os.path.join(tmp, "ledger", "no_ep.tsv")
+            now = at("2026-12-05T15:00:00")
+            for i in range(HD.SWEEP_MAX_MISSES):
+                self.assertEqual(HD.sweep_target(summ, ledger, now), "2026-12-03")
+                HD.record_miss(ledger, "2026-12-03", f"run{i}", now)
+            self.assertIsNone(HD.sweep_target(summ, ledger, now))
+            rows = open(ledger).read().splitlines()
+            self.assertEqual(rows[0], "day\trun_id\tutc\tnote")
+            self.assertEqual(len(rows), 1 + HD.SWEEP_MAX_MISSES)
+
+    def test_plan_cli_prints_blank_when_nothing_owed(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            summ = os.path.join(tmp, "s"); os.makedirs(summ)
+            with mock.patch.object(HD, "sweep_target", return_value=None), \
+                 mock.patch("sys.stdout") as out:
+                self.assertEqual(HD.main(["plan", summ, os.path.join(tmp, "l.tsv")]), 0)
+            out.write.assert_any_call("")

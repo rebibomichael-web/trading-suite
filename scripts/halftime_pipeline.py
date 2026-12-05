@@ -179,6 +179,12 @@ def main():
         target = datetime.date.fromisoformat(override)
         episode = find_todays_episode(target, limit=None)
         if not episode:
+            if os.environ.get("HALFTIME_SWEEP") == "1":
+                # hourly catch-up sweep: a missing episode is a ledger row,
+                # not a red run (the deliver step records it)
+                open("summary.md", "w").write("NO_EPISODE")
+                print(f"No episode found for {target} (sweep) — recording a no-episode row.")
+                return
             print(f"No episode found for {target}", file=sys.stderr)
             sys.exit(1)
     else:
