@@ -1,0 +1,1784 @@
+Season tickets, huh? Early retirement looks good on you.
+Yep, I got the advice I needed for my financial advisor, but Edward...
+Edward who?
+Edward...
+We built a plan that matches my goals.
+Edward who?
+Edward Jones!
+Geez, no need to yell, man.
+Edward Jones, the name you should know in wealth management.
+Edward Jones, member SIPC.
+Time for a quick break to talk about McDonald's.
+They say breakfast is the most important meal of the day.
+McDonald's thinks so, too.
+Right now, get a Sausage McMuffin with Egg Extra Value meal for $5,
+including a Sausage McMuffin with Egg, Hash Browns, and a small coffee.
+That's right, just $5 for all of that.
+This deal might be the best part of your morning.
+Save time by ordering ahead in the app.
+At participating McDonald's, promotion pricing may be lower than meal pricing.
+I'm Scott Wopner, and you're listening to CNBC's Halftime Report,
+the podcast, the most profitable hour of the trading day.
+We record this live weekdays at 12 Eastern. Listen in.
+Thanks, Kyle, and welcome to the Halftime Report.
+I am John Port, in for Scott Wopner, Wall Street,
+mourning the loss of investing Titan Warren Buffett today after his passing yesterday at age 96.
+We'll have much more on his life and lasting legacy in a moment,
+but first, we begin with more tech turbulence as Nvidia and AI anxiety weigh on the sector.
+We are trading it all with the investment committee, with me for the hour,
+Joe Taranova, Kerry Firestone, Jenny Harrington, and Steve Weiss.
+Let's check the markets. What are they doing?
+Let's see. We're positive on the Dow by about 388 points.
+S&P about flat Nasdaq, down a half a percent technology sector,
+along with the Nasdaq down about a full percent.
+And there's been quite a bit of incremental news this week.
+Joe, I know you're in Anthropics, so I'm curious how you feel about what came out of AWS re-invent,
+specifically this new open weight model that they've got also running on their custom chips.
+Does that dilute the value of some of the stuff out there that's trying to get a premium in the tech sector?
+I don't think we know the answer to that just yet.
+I do like the fact that Dario and team have been relatively transparent
+when they see in front of them challenges for the model
+and also conditions that might be concerning for all of us as users of the product.
+Anthropic, full disclosure. I said I would be 81-bit.
+I got filled at 81. Am I reaching for it above 100? No.
+I don't think that's the right thing to do.
+I'm going to be maintaining the position in it
+because I think this is the pure play AI developer that you could get exposure to.
+And I also feel the troubles that NVIDIA has in front of it, which I don't think go away,
+and the reason I think the stock kind of runs in place,
+I think a lot of investors are going to turn to this other mega cap and allocate in that direction.
+The last point on NVIDIA...
+You said this other mega cap, you mean...
+Well, I think a trillion-dollar corporation in Anthropic.
+So I think it's a reasonable alternative to move capital away from NVIDIA towards Anthropic.
+But last point on Anthropic, and I keep saying this,
+I just think when we look back at 26, we're going to realize it was a year of engagement.
+And you cannot tell me that we have not seen a significant market share capture
+on the part of Anthropic relative to open AI over the last 18 months.
+I think it really has been staggering the amount of attention that Claude has gained
+in the enterprise space relative to where it was 18 months ago.
+And I think it comes at the expense of open AI.
+And certainly, we see that in the rise in valuation for Anthropic
+and the perceived fall in valuation for open AI.
+So, Carrie, where does that leave you when you look at the markets overall,
+the degree to which they have been powered by this AI trade,
+the degree to which the economy is hinging on some of these big spenders
+continuing to fuel the build in AI data centers?
+I mean, if there's a bit of uncertainty among some of the bigger players, what do you do?
+I think the last 10 days have been extremely meaningful to the market.
+I would characterize it as a washout.
+We had so much excess enthusiasm and so much enthusiasm
+about what is going to come with these IPOs.
+The market just couldn't handle it.
+It was too much.
+The idea of every single stop connected to anthropocore open AI
+had these big moves higher.
+So the market dropped.
+The Nasdaq came down 20 percent.
+The S&P came down 10 percent.
+We got back to a level where we were about even for the year, even for the year.
+That, I think, was sort of the paramount sign that it's time to buy,
+but let's figure out how to allocate the money properly.
+An Nvidia, which had been the poster child for how you make money in AI.
+I mean, nobody else is making money the way they were.
+So poster child, now the Jensen Wong saga unfolds.
+People reallocate, but that does not mean these stocks are dead.
+It's actually a re-integration of other parts of the tech trade where they can make money,
+even if it means Meta, Amazon, Microsoft, Apple, other players who need AI.
+They're still spending.
+They may need to spend less.
+They may not be allowed to spend more.
+But the stocks got to a point that I think were too cheap.
+And we've seen that bounce over the last 10 days.
+And the bouncing of Nvidia is going to continue while the testimony goes on.
+But that's a different story.
+I think that the market has found a level from which it can proceed higher.
+A testimony of some sort probably going to go on for quite a while.
+Let's just go on down the night.
+I think we're getting down the line to the sort of victory lap end of the table in a way,
+after we had this sort of correction in the markets over the last several weeks.
+Jenny, I think you correctly were like, that's enough of Oracle a while back, right?
+Thanks for remembering.
+Yeah, that was well timed.
+Thank you.
+But you can take victory laps for too long instead of running ahead.
+So you've been right.
+What do you do that's the next right thing?
+And have some of the stuff reached a level where from an income perspective it's attractive?
+Maybe.
+So I think what you do is, and I know this is cliche and I say it all the time,
+but your starting point is always today.
+So even if you've taken a victory lap, like you know that things in the past.
+And so you need to look at it, look at where we're going from today.
+And I think to Carrie's point, she's saying, look, people are going to reallocate the money properly from here.
+And the way I think about that is properly really means when I'm looking at companies,
+how reliable are the growth estimates?
+And that's very challenging right now.
+Because one thing we know for sure is that the AI ecosystem is getting roughed up, right?
+It is changing.
+And we don't quite know who's going to have the earnings that were expected and who's going to fade.
+But for me, for example, one of the things that I've been looking at from an income perspective is
+Meta has a convertible preferred that came out recently.
+And so as you may recall a few months ago, I bought the Google convertible preferred.
+Well, I'm not sure that $639 shares the right price for Meta.
+Maybe it is.
+We already own it in our discipline growth strategy.
+But I think this market might give us some more breaks.
+So I'm kind of looking at, hey, here's a way to get my cake and eat it too.
+Maybe I can get into this big tech trade.
+Maybe if the data center's spending slows, maybe that's really good for the free cash flow of the hyper scalers
+because they get to keep more cash flow if they don't need to spend quite as much.
+Maybe if an open AI stumbles, maybe that's good for a Google.
+Maybe that's good for Meta.
+I'm not sure.
+But anything that would increase their free cash flow is probably positive.
+So that's where my head's at, John, but I'm not quite pulling the trigger yet.
+And the other thing that I'm really thinking about when I think about earnings reliability,
+and this goes back to the beginning of the year, you know,
+Josh coined it the halo trade, the heavy asset low obsolescence.
+And you see that working remarkably well this year.
+I mean, the stocks in my portfolio that I've invested are things like
+Reiman hospitality partners right up 50% and Kinetic Energy,
+which is a midstream energy company that's up like 75% on the year.
+I think that continues to work because they're still relatively fair valuations.
+They have this huge earnings reliability in those halo stocks.
+And I think this goes back to what Carrie said, like money's going to reallocate.
+It's going to reallocate properly.
+And that's not just within tech, but I think that'll be more broadly too.
+Maybe as we realized, like, hey, humans will continue to be human
+and they'll continue to eat and do things.
+Maybe money comes back into those kind of older, old economy stocks.
+Speaking of, you know, humans and doing things, Steve,
+I think you sold NVIDIA, not all of it, but some of it pre-Alaswong.
+No, I sold all of it.
+I sold some before.
+Some higher levels.
+And then the rest after.
+And then I sold it about 215 and 201.
+So now what do you do with the money?
+Well, I was selling a lot then.
+I got up to 30% net long going into this.
+I've been pretty visible about that.
+I started, what I use as a hedge was the cues in some cases.
+And in others, I paired back exposure and some stocks.
+So I took the opportunity and I did right in the desk last week
+when we had the big down day and then started to go green while we were on air.
+I sat on there at the time.
+I bought the cues and I continued to add, to expose there.
+I don't think we're out of the woods at all.
+You know, I think we've still got major issues.
+I don't think NVIDIA is out of the woods at all.
+You know, we've got major, major problems there, including somebody that
+just didn't seem to care about national security.
+So when you change...
+Are you talking about Jensen Huang or Donald Trump?
+I'm talking about Jensen Huang.
+I mean, because Donald Trump seemed very much behind a lot of what Jensen Huang was doing,
+which is the reason why the China hawks in the administration and elsewhere
+seemed to want to put some distance between them.
+Well, I'm not so sure President Trump cares about as much as he talks about.
+Witness his relationship with Russia that is providing Iran with weapons and everything.
+I say, oh, that's not to be political, but to ask,
+is that a market problem when you still got a president with pardon powers
+in place for a couple more years?
+Absolutely a market problem.
+I agree.
+The Board of Directors of NVIDIA, we should all be replaced in my opinion.
+If for no other reason they've never put a succession plan in,
+the Board of Directors answers to shareholders.
+They don't answer to the president.
+So allow themselves to be bullied by the president is another reason they should all be replaced.
+It's a failure.
+Let me finish.
+And we'll see lots of shareholders lawsuits and class action shoots,
+shoots come after them.
+It's going to be a major distraction.
+So I'm not sure Jensen Wong is safe, nor do I believe he should be.
+I can tell you one thing.
+If Buffett had a meaningful position in the company,
+he would have been gone and he wouldn't be back under any circumstance.
+Yeah.
+I think Jensen would have let Juan Buffett get a meaningful position in the company.
+Exactly.
+You know what we say at Gilman Hill?
+We say what's bad for society is bad for business.
+And so we'll stay away from stocks where they're bad for society.
+Eventually it catches up.
+And I feel like this is a bad for society.
+There should never be.
+NVIDIA is bad for society?
+No.
+Government intervention to that degree ultimately is bad for society.
+Like I think that capital markets should operate.
+But that's AMD.
+That's Intel.
+That's a lot of...
+That's exactly right.
+It's all bad.
+We're not a socialist government.
+Right.
+You can't act as a socialist government when you want.
+And it doesn't show up right away.
+It takes some time.
+But it corrodes the trust.
+It corrodes the free flow of funds in capital markets.
+I just think it's bad for society.
+If it's an investor, what do you do?
+If it's bad for society, that doesn't always mean it's bad for your portfolio.
+Right.
+And then you have different terms that you look at.
+So what I do right now, for example, I do not own NVIDIA.
+I do not intend to own NVIDIA anytime soon.
+I'll tell you when I would own NVIDIA.
+I would own NVIDIA one day when there's a new CEO who I could trust.
+And this goes back to Buffett.
+Buffett would have thrown him out.
+And Buffett said in his Solomon Brothers testimony to Congress,
+does it, like, the 1992 or something?
+I can't remember.
+But when he testified before Congress, he said,
+lose money for me, and I'll forgive you,
+and I'll understand, and I'll listen to you.
+Lose a shred of credibility for me, and I will be ruthless.
+And that's what's happened.
+Credibility's lost.
+Well, hold on.
+I want to get back to this.
+So when would I buy it?
+So here, hold on.
+Let me fit.
+I'm sorry.
+I'm sorry.
+I know.
+But here's, oh, please.
+But where I would buy it would be when there's a new CEO who I can trust.
+And where there's several quarters, if.
+Let's say if, okay?
+If there's several quarters under the company's belt,
+where you've seen whatever happens with China play out,
+and you see, like, hey, they're, you know,
+they're moving on their own out from under this.
+I don't know if that's a year away, two years away.
+I mean, it's an incredible company with 49,000 extraordinary employees
+who've done incredible work.
+Here's the way to look at it, okay?
+If somebody came to you and said,
+I got a great stock idea for you.
+It's this company's got a great technology.
+Well, tell me about the CEO.
+Well, the CEO has acknowledged multiple affairs.
+One with a senior person in his company.
+He hasn't, he hasn't agreed to a succession plan.
+In fact, says he doesn't need one.
+And then he's had affairs with customers.
+And clearly, clearly preference them for supply
+in a very tight market.
+Would you invest in that company?
+No.
+The only reason you would is just agreed.
+You're saying that now,
+but if you had asked 15 years ago, right?
+And somebody had said no.
+And that company was in video.
+They would have missed out on quite a lot.
+But those things weren't happening then.
+Ego and hubris.
+We don't know yet.
+Ego, hubris, and a crocodile.
+So John, let me ask you a question.
+Are you saying you should put greed
+over common sense and good governance?
+What I'm saying justifies the needs.
+I remember a time when Steve Jobs was in hot water
+over a Gulfstream jet, right?
+He was taking a dollar salary.
+People said, oh boy,
+he's got the board wrapped around his finger.
+You know, he's got himself flying around in his jet.
+That's not right.
+That's not good by shareholders.
+That's before Apple went on a history run
+and found this market.
+And now he's BS.
+So I like this.
+Yeah, I have a point.
+And someone who remembers things longer than any of you here.
+There have been many cases in history,
+in the history of the market,
+where there are stocks,
+where there are problems within the company.
+There are people whom you don't want to run that company,
+but the stock gets to a price
+that becomes indisputably attractive.
+And you have the mind,
+or we as investors have the mind,
+this will change.
+The governance of this company will change.
+The CEO will change.
+But they've got great products, great technology.
+And if it gets to that price,
+then smart people will make those,
+as they did, for example, with Philip Morris.
+Not a stock that we owned,
+but that stock got to a level
+that was so unbelievably cheap
+that the people who bought it there
+made a huge bonanza.
+And that's sort of a mundane product
+that nobody wants,
+and they lied for years and years and years.
+So it's not about the way the company comes to play.
+It's what you figure out, it's cheap.
+That's a very, very good point.
+Yeah, I'm taking this all in.
+So here's...
+Don't you love it, Joe.
+Here's a couple of things.
+It's clear that Jenny has
+a very strong feeling
+in terms of the way
+that Jensen Wong has conducted himself.
+And I don't disagree in any way with that.
+I think simplistically looking at it
+from the perspective of how do you trade around it,
+I agree with what she said.
+I don't think you take a position here.
+I think whatever the headlines are,
+just get out of the headlines.
+NVIDIA needs to be a company
+that we are not leading the show talking about.
+Passing judgment on whatever the case may be,
+I'll leave that for someone else.
+I don't have a position.
+We sold it.
+I'm not taking a position.
+I agree with Jenny on that.
+I actually, listening to Steve,
+Steve said two different things.
+Number one, he said,
+he thinks that what's going on,
+correct me if I'm wrong,
+affects the entire market,
+but yet he also said...
+I never said that.
+He said...
+So you didn't say it.
+Do you think that what goes on
+with NVIDIA has impact on AMD and other stocks?
+I think there is a series of impacts,
+some of which are positive,
+and some of which are negative.
+So the market, thinking about it from the perspective
+of what you do in the market,
+you said he bought the Qs, great call,
+liked the position,
+and I think that's the right way to think about it,
+combining what the two of you said.
+You can't probably go and say,
+okay, let's buy NVIDIA here,
+but I think you can say,
+okay, the AI trade has stabilized
+and I can participate in that.
+And I think that really is the underlying
+investing message of the last 14 days.
+NVIDIA still has headline risk,
+but the market is kind of stabilizing off the fact
+that he's back once again.
+I heard someone at the end of...
+Let me just finish this thought.
+I heard someone at the end of the table,
+and I apologize, Steve, if it wasn't you,
+basically say it will affect the entire market.
+I completely disagree with that.
+The ecosystem is changing.
+That's what I said.
+Yeah, I just think it's idiosyncratic to NVIDIA.
+I think actually there's a positive consequence
+to his return,
+and that stabilizes the AI trade,
+makes it investable once again.
+The rush for liquidity ends.
+You see the speculators, the head funds
+return to those trades that have worked so well.
+But on the other side of it, NVIDIA...
+Uh-uh, I don't want to...
+So can we run this out a bit?
+Let me show you the score track.
+I did not sell NVIDIA because
+I had no idea what was going to happen.
+I sold it because
+the stock had been punked for a while.
+There's competition coming,
+and everybody owned it.
+So I thought the risk-reward profile
+was very, very muted,
+and I was turning negative on the AI trade.
+So that's why I sold it.
+Maybe not so much about the competition piece,
+but about the rest of the AI stack.
+We just had Marvell report.
+We were talking to Box later today.
+I think there's some questions about
+between Broadcom and some others,
+whether some of the benefit on the interconnect
+within the AI data center
+starts to filter through to other players.
+Can should investors look there,
+or is NVIDIA so central to the financing
+of all of this build-out
+that there's some built-in risks?
+Yeah.
+Yeah, so I think that
+if you sort of look at the entire ecosystem,
+it includes the players, the chip players.
+It includes the cloud players.
+So it's Google Meta,
+sorry, Google Amazon Microsoft,
+and it includes those that are using all these chips
+for some kind of
+provision of using AI,
+whether it's Muse at Meta
+or OpenAI, JetChipD or clock.
+And I would say that these moves,
+in fact, I feel a bit the way the Genium alluded to,
+if they're going to spend less money,
+either because data centers are going to be voted down
+by Congress, by municipalities, by states,
+or because the government is not going to allow
+the chips in Malaysia and Singapore to be sold to China.
+That means that there are more chips
+available to the US players.
+And the US players maybe will pay less for them,
+or there'll be more availability,
+or they won't have to build as much of their own.
+So you can read this as positive,
+and I think the market has,
+righted as positive for those.
+And I think broadening it out to extending on what you said,
+you know, for our Discipline Growth Strategy,
+one of the things we've talked about is like,
+okay, so again, we don't want to play the whole AI trade.
+Where do you play it?
+Maybe you can look at hardware like ASML,
+AMAT, CLAC, Teradine, right?
+Those are nice places to go where they got washed out,
+but they don't have the chip sensitivity
+until you're point on Marvell.
+Didn't someone just downgrade it today too?
+Yeah.
+So you see that?
+So I own Marvell.
+I thought the quarter was okay.
+The revenue number, the growth rate came in right as expected.
+I still think the street,
+Steve and I spoke about this a month ago,
+I don't think the street feels really good
+about the Lumentum deal.
+It's an all-stock deal.
+Steve, pay attention.
+You and I discussed this previously.
+You didn't like the deal at the time,
+and I said as a Marvell shareholder,
+I was a little bit uncomfortable.
+And I think the jury is still out.
+If in fact this is ultimately going to have the synergies
+that are going to be positively accreted for Marvell,
+I don't think we're sure just yet.
+But I thought the quarter was exactly
+what you expected them to deliver.
+And I actually think the reaction
+is a little bit better than we anticipated
+because the common theme of this earnings season
+has been really good earnings
+met with awful price reaction.
+For this to basically be unchanged,
+I almost feel like that's a win
+given the environment of the last several weeks.
+Why is she about TSMC?
+So picks and shovels?
+I attitude.
+I've owned the stocks since the 70s for a long time.
+I cut back some exposure over 400,
+and I think it's a phenomenal company.
+I've yet to hear CEO that's involved in this,
+whether it's, you know,
+whether it's Jensen Wong
+or pick another company, Meta.
+Amazon just said it the other day,
+if I can only get more capacity from Taiwan Semi.
+So my view in the AI trade
+is still that it's in trouble,
+that all we've seen is a lot of, you know, volatility.
+I'm still not wholly sold on the trade.
+Are you out of the queues?
+I've cut back the queue exposure.
+I'm still in the queues
+because my overall exposure is still relatively low.
+But Taiwan Semi is, yes, to pick and shovel.
+And it powers the whole AI trade.
+Not Nvidia.
+Nvidia doesn't make its own chips.
+They go to Taiwan Semi to be made.
+So that's why I did.
+It's a permanent compounder,
+and I love permanent compounders.
+Hold tight.
+We've got a news alert out of D.C.
+Aiman Javers is there with it.
+Aiman.
+Yeah, John, a rather remarkable press release
+just put out by the National Security Agency
+and a joint statement
+from the Director of National Intelligence,
+the National Security Agency
+and a number of other government agencies.
+This about the AI threat to encryption.
+And what the NSA is saying
+is that frontier SI companies,
+that's what the government calls AI,
+frontier SI companies
+have engaged with U.S. government
+to responsibly disclose recent discoveries
+that impact the security
+of some cryptographic systems
+currently in use.
+This threat alongside the existing concerns
+about quantum computing
+presents a significant threat
+to cryptographic systems protecting sensitive information.
+The NSA in their press release
+urges all sensitive systems operators
+to immediately accelerate their transition
+to what's called post-quantum cryptography.
+And in this statement
+from all of these government agencies
+that just came out,
+they say that these new AI models
+have demonstrated the capability
+to solve some of the most complex
+and previously unsolved problems
+in the field of mathematics,
+which they say has real implications
+for digital security.
+And, John, I can tell you,
+I was just on a panel discussion
+with Senator Mark Warner,
+who's the incoming chairman
+of the Senate Intelligence Committee.
+I asked him if the idea of all encryption
+breaking simultaneously
+is terrifying to him.
+He said yes.
+He called this a fundamental issue
+and a real challenge.
+And to indicate
+the degree of sensitivity around this,
+he said he had to be limited
+in what he could say about this issue.
+But there's been this question now
+in the AI community
+of whether those frontier labs
+have made some breakthroughs
+behind the scenes mathematically
+that threaten encryption
+across the entire economy.
+And what the NSA just told us
+is that those SI companies,
+as they call them,
+have engaged with the U.S. government
+to responsibly disclose recent discoveries.
+So that is the AI companies
+have told the NSA
+about something they've done
+and the NSA is now warning
+every company in the economy
+about it.
+John, back to you.
+Wow, yeah.
+These days, sometimes it feels like
+it's already happening
+with the number of breaches
+being reported.
+Aiman Javers, thank you.
+Coming up, Warren Buffett's life
+and legacy.
+Our very own Beckett Quick
+has interviewed the legendary
+investor in Philanthropist countless times
+throughout the years
+and will join us next
+as the world remembers him
+and his lasting impact.
+Half-punch back in two.
+Your financial life
+rarely fits between nine and five
+and the question shaping your future
+don't follow a schedule.
+That's why Citi created Citi Sky,
+a secure AI member
+of your city wealth team
+built with the Gemini platform
+on Google Cloud.
+Whether expanding your portfolio
+or planning your future,
+you'll be able to access
+tailored wealth guidance
+on your time.
+Start building with Gemini
+at cloud.google.com
+slash AI.
+City Wealth Investment
+products and services
+are provided by City Group,
+Global Markets Inc.,
+member FINRA and SIPC.
+Time for a quick break
+to talk about McDonald's.
+They say breakfast
+is the most important meal of the day.
+McDonald's thinks so too.
+Right now,
+get a Sausage McMuffin
+with Egg Extra Value meal
+for five dollars,
+including a Sausage McMuffin
+with Egg, Hashbrowns,
+and a small coffee.
+That's right,
+just five dollars
+for all of that.
+This deal might be
+the best part of your morning.
+Save time
+by ordering ahead in the app.
+At participating McDonald's,
+promotion pricing
+may be lower
+than meal pricing.
+Still wearing the same
+old underwear.
+Chances are,
+it's time for an upgrade.
+Start with Tommy John,
+a 2026 men's health editor
+in Best Men's Underwear.
+Experience exceptionally soft
+fabrics,
+a fit that moves with you,
+and all-day comfort
+across our premium
+underwear,
+sleepwear,
+and loungewear.
+One less gift
+to worry about.
+One more reason
+to treat yourself.
+Own gifting season
+with an exclusive 40% off
+for new customers.
+Head to
+TommyJohn.com
+slash SXM
+and use code
+SXM.
+The real question
+with Google
+and all of its competitors
+now,
+they're all laying out
+hundreds of billions
+I think that...
+They're big CapEx spenders.
+Yeah,
+and that's real money.
+I mean,
+our railroad
+would lay out
+$300
+billion
+or $200 billion,
+and, you know,
+that kind of money
+wasn't even put
+in the railroad business,
+you know,
+in terms of development.
+So,
+and they are,
+that's the game
+they're playing now.
+They weren't playing
+that game
+with computer software.
+No,
+so when they were
+asset-light,
+you didn't like them
+and the markets loved them.
+Now that they are
+I made a mistake.
+spending heavily
+on CapEx,
+a lot of shareholders
+don't like them as much
+because I don't...
+I think they're more likely
+to be a winner
+based on the record
+than
+probably 90%
+or 95%
+what gets
+merchandise
+through Wall Street
+because Wall Street
+doesn't do
+anything,
+sell something.
+And
+I can't recall
+a report on Wall Street
+that really gets
+into the internal
+rates of return
+that a business
+is actually earning.
+What's more important
+than what a business is
+earning,
+but they ask all these
+questions about
+what will happen
+next quarter,
+you know,
+it's just,
+it's ridiculous.
+Why do you like
+Alphabet
+above all others
+and what made you
+initiate this position?
+What was your
+recommendation?
+I would say that
+I don't like it
+as well as
+at least
+four or five other businesses
+that we own.
+That was Warren Buffett
+speaking with our
+Becky Quick
+in his last CNBC
+interview from July
+where the legendary
+investor discussed
+how he was the one
+who initiated
+Berkshire's position
+in Alphabet,
+Google's parent.
+Buffett had always said
+he wanted to work
+forever
+and it seems
+he was able to do
+just that
+until the end.
+Becky joins us now.
+Becky,
+I know that
+as journalists
+we always
+have to
+maintain that
+professional distance
+but you spend
+so much time
+with this man
+who
+represents
+what
+every investor
+alive today
+probably
+aspires
+to achieve
+in terms of
+wisdom
+in terms of
+timing
+in terms of
+guts.
+Now that
+both Warren Buffett
+and Charlie Munger
+have passed on
+your thoughts
+on their significance
+and ongoing
+significance
+for those
+who are trying to
+live the capitalist
+dream
+continuing.
+Yeah, I mean
+I'll say right off the bat
+I want to
+kind of keep that
+professional distance.
+He was my friend
+and he was for decades
+and
+grateful to have
+known him
+and to have had him
+in my life.
+What he
+means for investors
+John is
+just he was
+such a clear voice
+about taking
+really complicated ideas
+and breaking them down.
+And I think the thing
+that comes back to me again
+and again is
+this idea that
+when you're buying stock
+it's not a piece of paper
+it's not a gamble
+it's not a bet
+it is
+an investment
+in a piece of a business
+and he was so good
+about saying
+if you can look at the company
+and figure out where
+the profit stream is
+where it's headed
+where you think it's
+going to be over the next
+two, five, ten years
+well that tells you
+if you should be
+a buyer of this business
+and that's a really
+simplistic idea
+but it's one that's
+kind of hard to hold on to
+and I'm sure all of you
+around the table
+have your ideas of
+it's hard not to
+caught up in the emotion
+of what's happening
+of following the headlines
+on things
+but that idea of
+being an emotionless
+investor
+who rides out
+the drama
+and the ups and downs
+and really
+maintains an eye
+on the balance sheet
+an eye on
+the performance
+of the company
+and whether that
+performance can continue
+that's a really
+difficult thing to do
+I'm sure everybody
+around the table
+has had their own
+good investor
+that's what you have to stick to
+Becky I believe it was
+about a decade ago
+that Warren Buffett
+and Berkshire
+started buying Apple
+and this was
+as I recall it
+a pretty big departure
+because he had stayed away
+from technology
+for so long
+but he bought Apple
+turned out to be
+great timing to do it
+later bought Oracle
+I think and sold out of it
+now we're talking about
+Google Alphabet
+what is it
+about how the technology
+industry matured
+how it clicked in
+with his philosophy on
+investing in the things
+that he saw
+that
+caused this last decade
+and his approach
+to technology
+to be so different
+from the times before
+yeah you're right John
+it was 2016
+when he first started
+buying shares of Alphabet
+or at least when he told
+us publicly about it
+I remember because
+I'd just come back
+from maternity leave
+and
+that was the big thing
+you know he
+was known in the
+late 1990s
+and early 2000s
+first in the 1990s
+late 1990s
+he was criticized
+for having missed
+that whole tech boom
+but then in the early 2000s
+he was lauded
+for having avoided
+the tech bubble
+bursting of that bubble
+and
+he said that technology
+was not something
+that he really felt comfortable
+with or that he understood
+where it was going
+now I think it was
+interesting that clip
+you just played
+where he was talking
+about Alphabet
+where he said
+yeah you know
+I didn't go into
+those tech companies
+when they were
+and that was a mistake
+particularly when
+he was talking about Alphabet
+when he first made
+the purchases of Apple
+we got to sit down
+and interview him then
+and he said look
+it's a consumer products
+company and that
+I can understand
+he talked about how
+he would talk to
+the guys down at
+the Nebraska Furniture Mart
+where they sold
+all of these Apple products
+you know iPads
+iPhones
+all of these things
+he pointed out that
+the sales were strong
+those products
+never went on sale
+and then he learned
+from his own
+grandkids and great-grandkids
+when he would go to
+Dairy Queen with them
+on the weekends
+that they were
+basically locked
+into this ecosystem
+once it got
+your photographs
+into the ecosystem
+once it got your music
+that you were never
+going to trade out
+of that
+and that was something
+that Warren was
+so great about
+identifying a moat
+and trying to figure out
+if that moat was real
+and he determined
+that it was with Apple
+to the point that
+it became
+Berkshire's longest
+biggest position
+by a long shot
+even today after
+he sold down some of his Apple
+stake
+nothing comes close
+to the position
+that Apple
+holds in that portfolio
+and I guess that brings us
+back to AI
+in the sense that
+a couple of years ago
+a lot of people were saying
+Apple missed the boat
+on AI
+because they weren't
+first out of the gate
+first I think Google
+apparently missed the
+boat
+and then Apple
+missed the boat
+now apparently
+Apple's got a pretty
+strong boat
+that it continues
+to
+powerful steam ahead
+even when it comes
+to AI
+and Warren Buffett
+his thoughts
+on the
+AI
+ecosystem
+Apple started looking
+like a consumer products
+company
+does this AI
+infrastructure thing
+look like commercial real
+estate?
+Does it look like
+something different?
+Did he weigh in
+on that with you?
+You know I don't know
+that he really
+understood the
+AI
+ecosystem per se
+but he did
+understand that
+if everybody
+was putting money
+in on this
+that there would
+be some winners
+he thought
+there would be a winner
+that would come out
+on top of this
+again I'm not sure
+how much of that
+was understanding
+AI
+as much as it was
+this is an arena
+there is a market
+that is to be had
+and not everyone
+will win
+but he knew
+that this was
+a real market
+and a real arena
+and that there
+was a lot of money
+being poured in
+and so he
+just figured
+he would go
+with his best bet
+who he thought
+was the best
+by the way
+I'll point out
+Google
+paid pretty handsomely
+and continues to do so
+to Apple
+for that right
+of being
+you know
+the search engine
+that you see there
+and so
+he has been following
+the balance sheet
+for Alphabet
+and the balance sheet
+for Apple
+for forever
+he never went into a
+it would seem
+like he would make
+these decisions
+off the top
+of his head
+to do something
+really quickly
+that is not the case
+he followed these
+companies for forever
+everything about them
+before he did it
+and I will tell you
+there were only a few times
+when you didn't call Ward
+one of them
+was around the close
+of the market time
+because he was always
+paying attention
+at four o'clock
+and I'd wait
+I wouldn't call him
+at 345
+to about 405
+just because
+he was always watching
+where things closed
+I also didn't call him
+during Apple conference calls
+because those are calls
+that he actually sat in
+on every single time
+weren't many
+that was about
+the only one
+that he religiously
+listened in on
+this is a mind
+that never stopped
+thinking
+that never stopped
+taking in knowledge
+and that was really flexible
+and I think that's a great
+thing too
+to be a great investor
+you have to have
+flexible thinking
+and he certainly had that
+and we continue to
+appreciate all that
+you learned from
+and about
+Warren Buffett
+Becky Quick
+thank you
+Joe Taranova
+the significance
+for you figure
+like Warren Buffett
+I'm trying to remember
+a time
+when he wasn't
+the Oracle
+I don't know if Becky's
+still there
+but we have all witnessed
+over the last 18 hours
+in a beautiful
+and palpable way
+Becky is literally
+eulogized
+this man right in front of us
+and what strikes me
+about all of it
+is look
+I've never
+I've never been critical
+of a particular investment
+strategy
+and I believe
+everyone has their own
+investment religion
+that gives them
+the courage to actually
+invest
+right
+tell Jim Simons
+that quantitative
+trading
+or Ken Griffin
+that it doesn't work
+to help hold
+Judah Jones a macro
+or
+or Stanley Drucker Miller
+a macro approach doesn't work
+and then
+then you have Warren Buffett
+fundamental
+value
+focusing on the long term
+so
+there's various ways
+to to invest
+but
+listening to Becky
+over the last 18 hours
+you know what stands out
+to me about all of this
+this is a man
+with such significant wealth
+but beyond the money
+it's about
+his ability
+not to embrace
+the flamboyance
+that most billionaires
+embrace
+the materialism
+it looks as though
+he could care less about it
+what we're hearing
+over the last 18 hours
+is about a man
+that lives his life
+in the most beautiful
+and simplistic way
+despite all the trappings
+and all the success
+that ultimately he has
+and I think that's
+the most amazing message
+for all of us
+in this you know
+capitalism model that
+basically
+looks at people
+and says well how many zeros
+do you have at the end of your name
+that's not what we're hearing
+about Warren Buffett
+over the last 18 hours
+it's about the relationships
+and the relationships
+that this man carried
+until the moment of his death
+and beyond that
+I think how he's going to be remembered most
+is just for being
+a really wonderful human being
+and as Becky said
+a great friend
+well we actually
+we actually don't know
+how he lived his life
+we think he lived it pretty well
+and every outward appearance
+is that he did
+but I would say
+he was into the game
+it's no different than having
+let's presume he did
+let's presume he lived in
+I'm saying we are
+but I don't think that's
+what he gets remembered for
+he gets remembered for
+his impact on investing
+and for how he went about
+investing
+and how he said
+forget the shiny new objects
+right
+focus on the fundamentals
+not the moment in time
+so that endures
+that's what I'll remember for
+and you know when
+and to your point though however
+when I was at Salon Brothers
+I sat on the firm-wide
+capital commitment committee
+and the firm-wide budget committee
+he owned
+he controlled Salon Brothers
+put Derek Maughan in the CEO seat
+and it was never intrusive
+his presence wasn't intrusive
+because he knew what he bought
+he knew what he had to do to change it around
+Salon was a mess
+when he bought the converts first
+and then when he bought the equity
+and that's how he's treated other companies
+so the point is you buy the right
+object the right company
+right and you give them the guidance
+but you don't be intrusive
+the other
+the other story I'll tell you was
+when I was at Salon we led
+the issuance the IPO
+of the baby bees right
+Berkshire bees
+and unlike every other CEO
+who would come pitch a sales force
+then go to meetings to pitch investors
+on buying it
+he didn't do any of that
+in fact he discouraged me from buying it
+he said only buy it
+after you've read the prospectus
+if you're not going to read the prospectus
+don't buy it
+think of that versus you know
+the road shows we've seen
+right right the menthropic
+and every other company
+just completely different
+Kerry
+I would say that humility
+humility is the word
+that comes to my mind
+when I think about Warren Buffett
+who had such great success
+but was always humble
+in the way he discussed
+his investing the way he would say
+thanks to Tim Cook
+I've made so much more money
+in my life at Berkshire
+than I could ever do personally
+and he was full of humility
+and gratitude for other people
+who worked with him
+I only had one conversation
+with him
+and that was thanks to Becky
+and he was unbelievably
+nice
+charming
+interested in me
+not very
+not arrogant
+not conceited in any way
+he was just fabulous
+and in comparison to some
+of the people in our industry
+I think he is a role model
+and the number one thing
+people could get from
+his knowledge
+and wisdom is when they are in
+a traumatic situation
+about the market
+to say to themselves what would Warren Buffett do
+how do I come up with the answer
+that Warren Buffett would have
+we've got to pay some bills
+that's a great tribute
+much more half time after this quick break
+Happy holidays
+I'm Maria a team member at Culver's
+and I've got the perfect treat for you
+between the holiday gatherings
+and ugly sweater contests
+our frozen cocoa concrete mixer
+is back
+we've used cocoa with our creamy vanilla
+fresh frozen custard
+and top it with whipped cream
+for a treat that brings a joy in every spoonful
+it's only here for a limited time
+so come enjoy the frozen cocoa concrete mixer
+before it's gone
+want to share the sweetness this season
+through December 27th
+purchase $40 in Culver's gift cards
+and get a $10 voucher on us
+from Wisconsin with love
+welcome to delicious
+we're an agent
+supposed to take things off your plate
+building another to handle the others
+is a bit much
+don't make more work out of work
+Gemini is the one agent
+that knows all parts of your business
+and actually gets stuff done
+you give it a project
+close your laptop
+and when you come back
+the jobs finished
+no matter your industry or role
+your agent has the skills
+to help every team
+stay in their flow
+seriously
+make work less work
+with Gemini on Google Cloud
+check response
+subscription required
+still wearing the same old underwear
+chances are
+it's time for an upgrade
+start with Tommy John
+a 2026 men's health editor's choice
+in best men's underwear
+experience exceptionally soft fabrics
+a fit that moves with you
+and all day comfort
+across our premium underwear
+sleepwear and loungewear
+one less gift to worry about
+one more reason to treat yourself
+own gifting season
+with an exclusive 40% off
+for new customers
+head to TommyJohn.com
+slash SXM and use code SXM
+you can see the dial there
+up 400 points
+near the highest of the day
+now let's go take a look
+at some more investment committee moves
+Steve you bought more
+FTAI aviation
+yeah I mean look the
+the worst thing it had to the stock
+is also the best thing
+it happened to the company
+which is that they're taking their engines
+and they signed two and a half
+billion dollar contract
+to deliver those engines
+to data centers
+right for energy
+if you strip that away
+that's to come in
+27 star haven't before that
+it's actually a phenomenal company
+that disintermediated
+the airplane engine
+repair business
+so airplanes used to
+if you if an engine
+had to be refurbished or service
+you drop the engine off
+right at one of the repair places
+anywhere in the world
+sometimes you had to go to Munich
+and that plane would be out of service
+what they did their business model is
+and they've been building
+market share is that
+we're building these engines
+where will we place the engine
+so the airplane
+never has to be out of service
+and that's a phenomenal business model
+it's highly profitable
+they work with 600 airlines around the world
+now if you add on
+what's that free option
+right of data centers
+where there's just not enough power
+I think data centers being overbuilt
+but they'll still have power
+even though they're being overbuilt
+then that's the cherry on top
+so the company got down
+to ridiculously low multiple
+in the 150s
+I didn't buy there
+I started buying it in the 160s
+now I already had a corposition
+so I was just adding to it
+and because my trading position
+still gets back to around 200 or so
+Wow even the plane engines
+are getting into data centers
+let's get to some of the calls of the day
+Amgen and United Health
+pushing down higher today
+Wells Fargo upgrades
+Amgen to overweight
+Kerry you've got Amgen
+yes we own it in the Charitable Trust
+and I think the market is realizing
+that it's not just about their
+Glyp1 drug
+it's not just about diet
+it's not just about maritime
+they have many other drugs
+like the path for cholesterol
+they have a great autoimmune drug
+respiratory drug
+and it's been working well
+and we think that's going to continue
+No data center play though
+Not that I know of
+Bank of America is out with a bullish note
+on United Rentals
+Jenny you on that?
+Right so they added this to their contenders list
+and we've owned this forever
+we have like a 1300% return in it
+and we continue to still own it
+because it still has a 3% free cash
+yield it still only trades at 18 times
+but it's really you know
+it's Brad Jacobs who Steve
+has a good relationship with
+it's Brad Jacobs at his best
+where they just roll up
+construction equipment companies
+and business is good
+earning should grow mid 20%
+for the next three years
+their non-residential construction
+business is stable
+equipment rental is growing
+and sorry I had one other really good point
+oh and it goes back to the halo trade
+right this is heavy asset
+they own literal construction
+equipment cranes all of that
+and low obsolescence as the U.S. continues to grow
+and needs infrastructure from data center
+to everything else
+United Rentals is the one for that
+data center there it is
+Goldman Sachs upgrades Phillips 66 to buy
+Joe you own that in Joe T.
+which is the hands-off
+more you know it's the robot Joe
+it's the reflection of
+my investment philosophy
+it's the scoreboard
+you can criticize me
+or you can compliment me
+whatever you choose to do
+I said on Monday is my final trade
+I thought Valero had bottomed
+I think all of these refiners
+actually have
+we maintain positioning in Phillips
+Valero and Marathon
+I think right now you have a great point of reference
+if you don't own these names
+to actually begin to accumulate
+what happens with the Hormuz situation
+as it's reflected in those stocks for you
+I think it's it's more about
+the bottlenecks
+and structural challenges that we
+face here in the United States
+in terms of having the inability
+to increase refining capacity
+when we ultimately need it
+I just think they're in a structural
+tailwind position because of that
+tell me when we are going to actually
+address the antiquated infrastructure
+that benefits these refiners
+yeah gotta fix that plane situation
+the airports first alright now let's hit the futures trade
+gold and silver have both
+been under pressure this year with gold
+setports biggest annual loss
+since 2013 and silver on
+PaySports worst year since
+1881 Joe
+what do you make of the moves
+in the metals yeah I just think it's
+more of a modest
+bounce I think
+we're seeing a secular
+rollover from where we were in precious
+metals at the beginning of
+the year we went parabolic
+both in terms of sentiment positioning
+in particular for silver if you remember
+back in January and February
+that's really all we were talking about is
+no gold at five thousand
+we were talking about silver as well
+the heavy speculation we burst
+that speculative bubble for sure
+I think on the other side of that
+we've seen a precipitous downtrend
+there's nothing that gets me excited right now
+about returning to the precious metals
+other than looking at it and say hey
+for a trade I'm going to get a bounce
+what's the safety trade if it's not precious metals
+if it's not bitcoin which is supposed to be the new gold
+old gold's not working new gold's not working
+people are scared where do they buy it
+apple yeah that's right
+anything else mega caps
+you guys mega caps I mean but that's
+that's the safety trade
+I mean because because apple's
+not spending big on data centers
+is that what distinguishes it absolutely
+for sure and again I think it comes
+back to seeing the
+engagement on the part of
+consumers to the innovation
+to the technology artificial intelligence
+finally seeing what it can do for you
+and everyone is basically sitting there
+with these in their hands and that's a way
+we're going to realize the value
+Jenny what about the miners
+I mean I think that goes to like
+each company's unique right so we own free port
+and then we own Rio and our international
+strategy and one you have iron ore and one you have
+a copper I'm a big fan of copper but
+like broadly the miners I don't have
+I don't have much to say on gold or silver
+but do I want to own a copper miner yes
+copper supplies tight there's endless
+demand for it the stocks relatively
+barely valued huge free cash flow so
+is there volatility in the dividend
+for a lot of those miners so
+the free the free port is in our
+strategy so it's not a dividend company
+there and then the Rio is in our
+international strategy and that's got a
+reasonably steady dividend but part of
+the reason like why I never own southern copper
+for example was because there was a lot
+of volatility in the dividend
+yes so that's never made it into that
+portfolio and I guess you know the copper
+story is part of that whole you know jet engine
+everything else data centers
+construction you got it you got a copper
+electrification of cars like everything
+needs copper there's just endless demand
+so all right well up next options
+action all over reneg is tracking
+some of today's biggest trades stay with
+us let's get to today's
+options action all over reneg
+joins us from SIBO global markets in
+Chicago all of it
+hey John if you're feeling whiplash
+from this market it's for good reason
+the VIX just had one of its biggest
+moves since 1990 after
+hitting a high of forty two Fridays
+days ago VIX was cut in half
+in six days the second
+biggest six-day decline in almost
+forty years according to
+creative plannings Charlie Belalo
+another framing from odd stats
+on X after averaging a low
+point of twenty five the past five
+days VIX fell into the teens
+yesterday first time ever
+what traders do with these stats
+depends on their time frame
+long term the data from Belalo
+add to a handful of screaming
+buy signals from the VIX the past
+two weeks the average return
+after twenty five comparable
+VIX reversals like this one
+yields a four percent edge one
+year out according to his analysis
+but very short term there's a
+case to be made this market might
+be trying to resolve its issues
+too quickly and perhaps why
+in today's options on VIX
+itself according to SIBO
+data put selling
+look like the most frequent trade
+people betting against a lower
+VIX John all right
+thank you final trades coming up
+on half-time we're back with
+best and final trade Steve Weiss
+I'm going with Celeste I bought
+the stock recently CLS is the ticker
+what they do is they make
+the components they for either
+private label them or for like a
+Dell or somebody like that
+a lot of it's for the AI trade
+and it's another like
+recurring value but
+fifty three hundred percent growth
+year over years okay
+I'm going with Schwab which needs no explanation
+whatsoever trades at twelve times earnings
+and market volatility is good for Schwab
+okay thermal fissure this is
+stock that mentioned before it's finally
+come back to where it was after
+post COVID Lull and business
+is going very well Joe you can take your time
+all right another safety trade another
+mega cap Eli Lilly continues
+to move higher all right
+um Jenny last thoughts on one
+you're nice to come back to three seconds
+oh boy um what a guy
+I mean what a guy doesn't
+provide time to stretch
+you've been listening to CNBC's
+halftime report the podcast
+can always catch us live
+weekdays at 12 Eastern
+only on CNBC
+all opinions expressed by the halftime
+report participants are solely their opinions
+and do not reflect the opinions of CNBC
+or its parent company or affiliates and may
+have been previously disseminated by them on
+television radio internet or another medium
+you should not treat any opinion expressed on
+this podcast as a specific inducement to
+make a particular investment or follow a particular
+strategy but only as an expression of opinion
+such opinions are based upon information
+the halftime report participants consider reliable
+but neither CNBC nor its affiliates and
+or subsidiaries warrant its completeness or accuracy
+and it should not be relied upon as such
+to view the full halftime report disclaimer
+please visit CNBC dot com forward slash halftime
+report disclaimer
+time for a quick break to talk about
+McDonald's they say breakfast is the most
+important meal of the day McDonald's
+thinks so too right now get a sausage
+McMuffin with egg extra value meal
+for five dollars including a sausage
+McMuffin with egg hash browns
+and a small coffee that's right just
+five dollars for all of that
+this deal might be the best part of your morning
+save time by ordering ahead in the app
+at participating McDonald's promotion
+pricing may be lower than meal pricing
