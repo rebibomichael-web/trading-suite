@@ -75,9 +75,34 @@ class ParseAndCompare(unittest.TestCase):
         f = F.parse_feed(feed_xml(author("Fundstrat Capital")))
         self.assertFalse(F.author_matches("Fundstrat", f.author))   # no prefix match
 
-    def test_decoration_is_mismatch_by_spec(self):
-        # today's Kaspa Silver case: criteria compare trim+casefold only
-        self.assertFalse(F.author_matches("Kaspa Silver", "Kaspa Silver \U0001090A "))
+    def test_decoration_is_mismatch_without_override(self):
+        # a label with no EXPECTED_AUTHOR entry: trim+casefold only, so a decoration WARNs
+        self.assertNotIn("Wicked Stocks", D.EXPECTED_AUTHOR)
+        self.assertFalse(F.author_matches("Wicked Stocks", "Wicked Stocks \U0001090A "))
+
+
+class KaspaOverride(unittest.TestCase):
+    """Y-4 (b), Mike 2026-12-06: exact expected-author override, Kaspa Silver only."""
+    KASPA = "Kaspa Silver \U0001090a "      # U+0020 U+1090A U+0020 tail, as fetched 12-06
+
+    def test_override_is_kaspa_only_and_exact_string(self):
+        self.assertEqual(D.EXPECTED_AUTHOR, {"Kaspa Silver": self.KASPA})
+        self.assertEqual([hex(ord(c)) for c in self.KASPA[-3:]], ["0x20", "0x1090a", "0x20"])
+        self.assertTrue(set(D.EXPECTED_AUTHOR) <= set(D.CHANNELS))
+
+    def test_override_matches_via_parsed_feed(self):
+        f = F.parse_feed(feed_xml(author(self.KASPA)))
+        self.assertEqual(f.author, self.KASPA)
+        self.assertTrue(F.author_matches("Kaspa Silver", f.author))
+
+    def test_other_authors_still_mismatch(self):
+        for other in ("Kaspa Silver",                 # undecorated: no fallback to trim+casefold
+                      "Kaspa Silver \U0001090a",      # trailing space dropped
+                      "kaspa silver \U0001090a ",     # case differs
+                      "Kaspa Silver \U0001090b ",     # different letter
+                      "Somebody Else"):
+            self.assertFalse(F.author_matches("Kaspa Silver", other), repr(other))
+        self.assertFalse(F.author_matches("Kaspa Silver", None))
 
     def test_missing_author(self):
         f = F.parse_feed(feed_xml(""))
@@ -95,7 +120,7 @@ class RunSummary(unittest.TestCase):
 
         def fake_feed(cid):
             lbl = ids[cid]
-            blk = authors.get(lbl, author(lbl))
+            blk = authors.get(lbl, author(D.EXPECTED_AUTHOR.get(lbl, lbl)))
             if isinstance(blk, Exception):
                 raise blk
             return F.parse_feed(feed_xml(blk).replace("vid00000001", cid[-11:]))
@@ -131,6 +156,19 @@ class RunSummary(unittest.TestCase):
         self.assertIn("8 channels, 1 mismatched (Fundstrat)", out)
         self.assertIn(f"{cid[-11:]}.txt", saved)        # WARN only, still fetch
         self.assertEqual(len(saved), 8)
+
+    def test_kaspa_live_author_is_not_a_mismatch(self):
+        out, err, _ = self.run_main({"Kaspa Silver": author("Kaspa Silver \U0001090a ")})
+        self.assertIn("Roster check: 8 channels, 0 mismatched, 0 unverified", out)
+        self.assertNotIn("channel-mismatch", err)
+
+    def test_kaspa_different_author_still_warns(self):
+        cid = F.CHANNELS["Kaspa Silver"]
+        out, err, saved = self.run_main({"Kaspa Silver": author("Kaspa Silver")})
+        self.assertIn(f"WARN channel-mismatch: label=Kaspa Silver id={cid} "
+                      f"author=Kaspa Silver", err)
+        self.assertIn("8 channels, 1 mismatched (Kaspa Silver)", out)
+        self.assertEqual(len(saved), 8)                 # WARN only, still fetch
 
     def test_missing_author(self):
         cid = F.CHANNELS["Kaspa Silver"]

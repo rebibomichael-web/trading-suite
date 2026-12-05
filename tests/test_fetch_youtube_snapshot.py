@@ -47,7 +47,8 @@ class SnapshotRun:
             if isinstance(r, Exception):
                 raise r
             feed = F.Feed(r)   # Y-4: matching feed author, so no roster WARN
-            feed.author = {v: k for k, v in F.CHANNELS.items()}[cid]
+            lbl = {v: k for k, v in F.CHANNELS.items()}[cid]
+            feed.author = F.EXPECTED_AUTHOR.get(lbl, lbl)   # Y-4 (b): Kaspa override
             return feed
         out, err = io.StringIO(), io.StringIO()
         with mock.patch.object(F, "fetch_feed", side_effect=fake_feed), \
