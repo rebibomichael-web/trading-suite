@@ -2,11 +2,12 @@ name: Halftime Report daily summary
 
 on:
   schedule:
-    # 17:20 UTC weekdays = 1:20pm ET in summer (episode posts ~1:10pm ET).
-    # In winter this is 12:20pm ET; the pipeline polls up to 80 min, so it
-    # still catches the ~1:10pm ET post. No episode on market holidays —
-    # the job exits quietly.
-    - cron: '20 17 * * 1-5'
+    # HOURLY catch-up sweep (2026-12-05). The old once-a-day '20 17 * * 1-5'
+    # fired 1.5-21 h late all week of 11-30 and lost 3 episodes. Each run now
+    # asks `halftime_day.py plan` for the oldest recent show day without a
+    # summary and does that one; with nothing owed it exits in seconds. Any
+    # single run can be late or dropped — the next hour catches up.
+    - cron: '35 * * * *'
   workflow_dispatch:
     inputs:
       date:
@@ -30,63 +31,84 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.11'
-
-      - name: Cache whisper model
-        uses: actions/cache@v4
-        with:
-          path: ~/.cache/huggingface
-          key: whisper-small-int8
-
-      - name: Install dependencies
-        run: pip install --quiet faster-whisper
-
-      - name: Install Claude Code CLI (subscription auth)
-        env:
-          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
-        if: env.CLAUDE_CODE_OAUTH_TOKEN != ''
-        run: npm install -g @anthropic-ai/claude-code
-
       # ONE day key for the whole job (PROV-HTDATE-01, ruled 2026-10-09; class
       # precedent PROV-YTDATE-01): the episode target, audio file, issue title,
-      # archive files and commit message all read HALFTIME_DAY. America/New_York,
-      # the show's calendar — scheduled runs start 21:00–23:11 UTC, when the
-      # Jerusalem (and sometimes UTC) date is already tomorrow. A back-catalog
-      # dispatch date wins.
+      # archive files and commit message all read HALFTIME_DAY. America/New_York.
+      #   dispatch with a date -> that date (back-catalog)
+      #   schedule             -> sweep: oldest owed day, or nothing (skip all)
+      #   dispatch, no date    -> today, with the 80-min poll
       - name: Pick halftime day (America/New_York)
         env:
           INPUT_DATE: ${{ github.event.inputs.date }}
         run: |
           set -euo pipefail
           if [ -n "$INPUT_DATE" ]; then
-            DAY=$(python -c "import datetime,sys; print(datetime.date.fromisoformat(sys.argv[1]))" "$INPUT_DATE")
+            DAY=$(python3 -c "import datetime,sys; print(datetime.date.fromisoformat(sys.argv[1]))" "$INPUT_DATE")
+            MODE=dated
+          elif [ "$GITHUB_EVENT_NAME" = "schedule" ]; then
+            # a queued run's checkout can predate a summary pushed meanwhile
+            git fetch -q origin "$GITHUB_REF_NAME" && git reset -q --hard FETCH_HEAD
+            DAY=$(python3 scripts/halftime_day.py plan)
+            MODE=sweep
+            [ -n "$DAY" ] || echo "sweep: every recent show day has a summary (or is dropped) — nothing to do."
           else
-            DAY=$(python scripts/halftime_day.py day)
-            # loud if GitHub's lag pushed a cron start past the show day's end
-            # (a blank-date manual run has no slot to be late for)
-            if [ "$GITHUB_EVENT_NAME" = "schedule" ]; then
-              python scripts/halftime_day.py late "$DAY" "$GITHUB_RUN_ID"
-            fi
+            DAY=$(python3 scripts/halftime_day.py day)
+            MODE=today
           fi
           echo "HALFTIME_DAY=$DAY" >> "$GITHUB_ENV"
-          echo "halftime day = $DAY (America/New_York unless dispatched; UTC now $(date -u +%FT%TZ))"
+          echo "HALFTIME_MODE=$MODE" >> "$GITHUB_ENV"
+          echo "halftime day = ${DAY:-<none>} mode=$MODE (UTC now $(date -u +%FT%TZ))"
+
+      - uses: actions/setup-python@v5
+        if: env.HALFTIME_DAY != ''
+        with:
+          python-version: '3.11'
+
+      - name: Cache whisper model
+        if: env.HALFTIME_DAY != ''
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: whisper-small-int8
+
+      - name: Install dependencies
+        if: env.HALFTIME_DAY != ''
+        run: pip install --quiet faster-whisper
+
+      - name: Install Claude Code CLI (subscription auth)
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+        if: env.HALFTIME_DAY != '' && env.CLAUDE_CODE_OAUTH_TOKEN != ''
+        run: npm install -g @anthropic-ai/claude-code
 
       - name: Run pipeline
+        if: env.HALFTIME_DAY != ''
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
-          HALFTIME_DATE: ${{ github.event.inputs.date }}
+          # sweep and dated runs fetch that day from the full feed (no poll)
+          HALFTIME_DATE: ${{ env.HALFTIME_MODE != 'today' && env.HALFTIME_DAY || '' }}
+          HALFTIME_SWEEP: ${{ env.HALFTIME_MODE == 'sweep' && '1' || '' }}
         run: python scripts/halftime_pipeline.py
 
       - name: Deliver summary
+        if: env.HALFTIME_DAY != ''
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
           if [ "$(cat summary.md)" = "NO_EPISODE" ]; then
-            echo "No episode for $HALFTIME_DAY (market holiday) — nothing to deliver."
+            if [ "$HALFTIME_MODE" = "sweep" ]; then
+              # one ledger row per miss; `plan` drops the day after 3 rows
+              python scripts/halftime_day.py miss ledger/halftime_no_episode.tsv "$HALFTIME_DAY" "$GITHUB_RUN_ID"
+              git config user.name "halftime-bot"
+              git config user.email "actions@github.com"
+              git add ledger/halftime_no_episode.tsv
+              git commit -m "Halftime no-episode $HALFTIME_DAY (sweep)" || exit 0
+              git pull --rebase origin "${GITHUB_REF_NAME}" || true
+              git push origin HEAD:"${GITHUB_REF_NAME}" || echo "ledger push failed (the next sweep retries the day)"
+            fi
+            echo "No episode for $HALFTIME_DAY — nothing to deliver."
             exit 0
           fi
           DAY="$HALFTIME_DAY"

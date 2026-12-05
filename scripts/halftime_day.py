@@ -24,6 +24,8 @@ and opened a second issue for a second run on one day. Now:
                                                         # issue body / later-run comment
     python scripts/halftime_day.py late DAY RUN_ID      # ::warning:: if the run
                                                         # started after its show day
+    python scripts/halftime_day.py plan [SUMMARIES LEDGER]   # sweep: day to do, or ""
+    python scripts/halftime_day.py miss LEDGER DAY RUN_ID    # sweep: record no-episode
 
 Missed-episode warning (ruled by Mike 2026-10-09, PROV-HTDATE-01 follow-up):
 a scheduled run's SHOW DAY is the latest weekday whose 17:20 UTC cron slot has
@@ -33,11 +35,76 @@ finds nothing and NO_EPISODE exits green. `late` makes that loud instead.
 """
 import datetime
 import os
+import re
 import sys
 from zoneinfo import ZoneInfo
 
 TZ = "America/New_York"
-CRON_UTC = (17, 20)        # halftime-summary.yml schedule '20 17 * * 1-5'
+CRON_UTC = (17, 20)        # the pre-sweep schedule '20 17 * * 1-5' (`late` only)
+
+# Catch-up sweep (2026-12-05, Mike's go): GitHub fired the old once-a-day cron
+# 1.5-21 h late every day of 11-30..12-04 and three episodes were lost. Now an
+# HOURLY scheduled run asks `plan` for the OLDEST recent show day that has no
+# summaries/DAY.md and processes just that one (back-catalog fetch, no 80-min
+# poll). Nothing missing -> the run exits in seconds. A day the feed does not
+# have gets a row in the no-episode ledger; after SWEEP_MAX_MISSES rows it is
+# dropped (holidays, preempted shows), so nothing retries forever.
+SWEEP_LOOKBACK = 5         # weekdays scanned, today included
+SWEEP_MAX_MISSES = 3       # no-episode attempts before a day is dropped
+POST_READY_ET = (14, 0)    # today's episode posts ~1:07-1:50pm ET
+NO_EPISODE_LEDGER = "ledger/halftime_no_episode.tsv"
+
+
+def _miss_counts(ledger_path):
+    counts = {}
+    try:
+        lines = open(ledger_path).read().splitlines()
+    except FileNotFoundError:
+        return counts
+    for ln in lines:
+        if not ln.strip() or ln.startswith(("#", "day\t")):
+            continue
+        day = ln.split("\t", 1)[0]
+        counts[day] = counts.get(day, 0) + 1
+    return counts
+
+
+def sweep_candidates(now=None, have=frozenset(), misses=None):
+    """Recent show days still owed a summary, oldest first. Today counts only
+    once its episode should be up (POST_READY_ET, New York)."""
+    now = now or datetime.datetime.now(datetime.timezone.utc)
+    ny = now.astimezone(ZoneInfo(TZ))
+    misses = misses or {}
+    out, seen, d = [], 0, ny.date()
+    while seen < SWEEP_LOOKBACK:
+        if d.weekday() < 5:
+            seen += 1
+            iso = d.isoformat()
+            ready = d < ny.date() or (ny.hour, ny.minute) >= POST_READY_ET
+            if ready and iso not in have and misses.get(iso, 0) < SWEEP_MAX_MISSES:
+                out.append(iso)
+        d -= datetime.timedelta(days=1)
+    return sorted(out)
+
+
+def sweep_target(summaries_dir, ledger_path, now=None):
+    """The one day this sweep run should process, or None."""
+    have = {f[:-3] for f in os.listdir(summaries_dir)
+            if re.fullmatch(r"\d{4}-\d{2}-\d{2}\.md", f)}
+    days = sweep_candidates(now, have, _miss_counts(ledger_path))
+    return days[0] if days else None
+
+
+def record_miss(ledger_path, day, run_id, now=None):
+    """Append one no-episode row (the feed had no episode for DAY)."""
+    now = now or datetime.datetime.now(datetime.timezone.utc)
+    os.makedirs(os.path.dirname(ledger_path) or ".", exist_ok=True)
+    new = not os.path.exists(ledger_path)
+    with open(ledger_path, "a") as fh:
+        if new:
+            fh.write("day\trun_id\tutc\tnote\n")
+        fh.write(f"{day}\t{run_id}\t{now.astimezone(datetime.timezone.utc):%Y-%m-%dT%H:%M:%SZ}"
+                 f"\tsweep: no episode in the full feed\n")
 
 
 def halftime_day(now=None):
@@ -128,6 +195,13 @@ def main(argv):
     if len(argv) in (4, 5) and argv[0] == "body":      # body MD DAY RUN_ID [--later]
         sys.stdout.write(issue_body(argv[1], argv[2], argv[3],
                                     later=argv[4:] == ["--later"]))
+        return 0
+    if len(argv) in (1, 3) and argv[0] == "plan":       # plan [SUMMARIES LEDGER]
+        summ, ledger = (argv[1], argv[2]) if len(argv) == 3 else ("summaries", NO_EPISODE_LEDGER)
+        print(sweep_target(summ, ledger) or "")
+        return 0
+    if len(argv) == 4 and argv[0] == "miss":            # miss LEDGER DAY RUN_ID
+        record_miss(argv[1], argv[2], argv[3])
         return 0
     if len(argv) == 3 and argv[0] == "late":            # late DAY RUN_ID
         msg = late_warning(argv[1], argv[2])
