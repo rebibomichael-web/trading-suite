@@ -403,3 +403,50 @@ class AudioStripTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class NewChannelBackfillTests(InTempRepo):
+    """Y-5 (Mike 2026-12-05): a newly added channel starts with its latest 5."""
+
+    def _seed(self, roster):
+        with open(D.STATE_PATH, "w") as fh:
+            json.dump({"seen": ["already"], "pending": [], "channels": roster}, fh)
+
+    def test_new_channel_takes_latest_five_three_tonight(self):
+        new = CH[0]
+        self._seed([c for c in CH if c != new])
+        cid = D.CHANNELS[new]
+        # 8 videos, 1..8 days old: only the newest 5 (1d..5d) are taken,
+        # oldest of those first: 5d, 4d, 3d tonight; 2d, 1d wait.
+        md, log = run_digest({cid: [entry(f"n{d}", age_h=d * 24) for d in range(1, 9)]})
+        body = md.split(D.ROSTER_START)[0]
+        for d in (5, 4, 3):
+            self.assertIn(f"Title n{d}", body)
+        for d in (2, 1, 6, 7, 8):
+            self.assertNotIn(f"Title n{d}", body)
+        st = json.load(open(D.STATE_PATH))
+        self.assertEqual([p["id"] for p in st["pending"]], ["n2", "n1"])
+        self.assertIn(new, st["channels"])
+        self.assertIn("new channel — backfilling its latest 5", log)
+
+    def test_new_channel_ignores_the_catchup_horizon(self):
+        new = CH[0]
+        self._seed([c for c in CH if c != new])
+        cid = D.CHANNELS[new]
+        md, _ = run_digest({cid: [entry("old20", age_h=20 * 24)]})   # quiet channel
+        self.assertIn("Title old20", md)
+
+    def test_missing_roster_key_bootstraps_without_backfill(self):
+        with open(D.STATE_PATH, "w") as fh:
+            json.dump({"seen": ["already"], "pending": []}, fh)
+        cid = D.CHANNELS[CH[0]]
+        md, _ = run_digest({cid: [entry("old20", age_h=20 * 24), entry("v6", age_h=6 * 24)]})
+        self.assertNotIn("Title old20", md)          # existing channel: 14-day rule
+        self.assertIn("Title v6", md)
+        self.assertEqual(sorted(json.load(open(D.STATE_PATH))["channels"]), sorted(CH))
+
+    def test_failed_listing_does_not_onboard(self):
+        new = CH[0]
+        self._seed([c for c in CH if c != new])
+        run_digest({D.CHANNELS[CH[1]]: [entry("x1")]})   # new channel's feed raises
+        self.assertNotIn(new, json.load(open(D.STATE_PATH))["channels"])

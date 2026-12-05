@@ -57,6 +57,11 @@ CATCHUP_DAYS = 14            # with state, queue unseen videos back through here
                              # channels' RSS pages go back months, and the
                              # pending cap is what bounds a real backlog.
 PENDING_CAP_PER_CHANNEL = 30  # bound the carry-over backlog so state can't grow forever
+NEW_CHANNEL_BACKFILL = 5     # Y-5 (Mike 2026-12-05): a channel added to CHANNELS
+                             # starts with its latest 5 unseen videos, not the
+                             # 14-day CATCHUP window (which would queue ~10 nights
+                             # of old videos ahead of its fresh ones). Deeper
+                             # history: the manual youtube-backfill workflow.
 YTDLP_LIST_LIMIT = 40        # first page of the uploads playlist is ~30; 40 covers
                              # CATCHUP_DAYS on a channel posting about twice a day
 SNAPSHOT_MAX_AGE_H = 72      # per-channel: a snapshot channel whose feed last
@@ -544,6 +549,11 @@ def main():
         pending_by_channel.setdefault(item.get("channel"), []).append(item)
 
     first_run = not seen and not pending_by_channel
+    # Y-5: the onboarded roster. Bootstrap = today's CHANNELS, so the channels
+    # already followed are not treated as new when this key first appears.
+    if not isinstance(state.get("channels"), list):
+        state["channels"] = sorted(CHANNELS)
+    known_channels = set(state["channels"])
     now = datetime.datetime.now(datetime.timezone.utc)
     # First run stays on the short window. After that, intake is CATCHUP_DAYS
     # rather than WINDOW_DAYS: videos the outage pushed past 4 days are queued
@@ -573,10 +583,20 @@ def main():
         feed_status[channel] = (videos, source, note)
 
         carried_ids = {x["id"] for x in carried}
-        fresh = [v for v in videos
-                 if v["id"] not in seen
-                 and v["id"] not in carried_ids
-                 and v["published"] >= cutoff]
+        if channel not in known_channels and not first_run:
+            # Y-5 new channel: its latest NEW_CHANNEL_BACKFILL unseen videos
+            fresh = sorted((v for v in videos
+                            if v["id"] not in seen and v["id"] not in carried_ids),
+                           key=lambda v: v["published"], reverse=True)[:NEW_CHANNEL_BACKFILL]
+            print(f"{channel}: new channel — backfilling its latest {len(fresh)} video(s)")
+        else:
+            fresh = [v for v in videos
+                     if v["id"] not in seen
+                     and v["id"] not in carried_ids
+                     and v["published"] >= cutoff]
+        if channel not in known_channels:
+            state["channels"].append(channel)   # onboarded once its listing worked
+            known_channels.add(channel)
         for v in fresh:
             v["channel"] = channel
             if note:
