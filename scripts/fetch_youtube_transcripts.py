@@ -61,17 +61,9 @@ import time
 import urllib.error
 import urllib.request
 
-# Keep this list in sync with CHANNELS in scripts/youtube_digest.py.
-CHANNELS = {
-    "Brighter with Herbert": "UC4DBLlq1x0AKmip1QJUcbXg",
-    "Matt Pocius on Tesla Stock & Money": "UCF1iS7Bp9_hsQphNF6o8qwQ",
-    "Fundstrat": "UCcBzKSM4A-pIHMJWSnxmi_g",
-    "Fundstrat Capital": "UCQxFhbPxp6VtAMGEF8OWG5g",
-    "Mr. FIRED Up Wealth": "UCqqHGGPbhISeKkpEx8676sw",
-    "Kaspa Silver": "UCv8-2oyrfqDigJAKjZ_RCzQ",
-    "Wicked Stocks": "UCQSiWKh7o9oRtApc4YjRssg",
-    "Traders Helping Traders": "UCMno7bbQKigk6RxiO0uv78g",
-}
+# Y-4: ONE roster. youtube_digest.CHANNELS is the only literal; the digest
+# workflow runs youtube_digest.py, so cron and workflow resolve the same dict.
+from youtube_digest import CHANNELS  # noqa: E402
 
 TRANSCRIPT_DIR = os.path.join("transcripts", "youtube")
 FEED_SNAPSHOT = os.path.join("feeds", "youtube_feed.json")
@@ -224,7 +216,36 @@ def fetch_feed(channel_id):
     runner's cloud IP (observed 2026-07-14)."""
     url = f"https://www.youtube.com/feeds/videos.xml?channel_id={channel_id}"
     xml = urllib.request.urlopen(url, timeout=30).read().decode("utf-8", "ignore")
-    out = []
+    return parse_feed(xml)
+
+
+class Feed(list):
+    """The feed's video dicts (a plain list to every caller) plus .author, the
+    feed's <author><name> (None when absent) for the Y-4 roster check."""
+    author = None
+
+
+def feed_author(xml):
+    # feed-level only: every <entry> also carries an <author>, so a feed that
+    # lacks its own must read as MISSING, not borrow the first entry's
+    head = xml.split("<entry>", 1)[0]
+    m = re.search(r"<author>\s*<name>([^<]*)</name>", head)
+    return html.unescape(m.group(1)) if m else None
+
+
+def norm_name(s):
+    """Y-4 comparison key: trimmed, whitespace collapsed, case-folded."""
+    return " ".join(s.split()).casefold()
+
+
+def author_matches(label, author):
+    """False when <author> is missing: unverified is not covered."""
+    return author is not None and norm_name(author) == norm_name(label)
+
+
+def parse_feed(xml):
+    out = Feed()
+    out.author = feed_author(xml)
     for entry in re.findall(r"<entry>.*?</entry>", xml, re.S):
         vid = re.search(r"<yt:videoId>([^<]+)</yt:videoId>", entry)
         title = re.search(r"<title>([^<]+)</title>", entry)
@@ -394,6 +415,7 @@ def main():
     skipped = 0
     no_caps = 0
     feed_results = {}   # channel -> (entries | None, error | None)
+    mismatched = []     # Y-4: fetched OK but label != feed <author><name>
     for channel, cid in CHANNELS.items():
         try:
             videos = fetch_feed_with_retry(cid)
@@ -401,6 +423,13 @@ def main():
             print(f"{channel}: feed error {e!r}", file=sys.stderr)
             feed_results[channel] = (None, describe_error(e))
             continue
+        author = getattr(videos, "author", None)
+        if not author_matches(channel, author):
+            # Y-4: WARN only, still fetch (criteria (d)); named in the summary
+            mismatched.append(channel)
+            print(f"WARN channel-mismatch: label={channel} id={cid} "
+                  f"author={author if author is not None else 'MISSING'}",
+                  file=sys.stderr)
         feed_results[channel] = ([
             {
                 "id": v["id"],
@@ -454,6 +483,10 @@ def main():
                   f"renamed/deleted channel id? riding on last-good entries",
                   file=sys.stderr)
 
+    n_unverified = sum(1 for v in feed_results.values() if v[1] is not None)
+    print(f"Roster check: {len(CHANNELS)} channels, {len(mismatched)} mismatched"
+          + (f" ({', '.join(mismatched)})" if mismatched else "")
+          + f", {n_unverified} unverified (feed error)")
     print(f"Done: {len(written)} new, {skipped} already present, "
           f"{no_caps} without captions.")
 

@@ -46,7 +46,9 @@ class SnapshotRun:
             r = outcomes.get(cid, RuntimeError("unscripted"))
             if isinstance(r, Exception):
                 raise r
-            return r
+            feed = F.Feed(r)   # Y-4: matching feed author, so no roster WARN
+            feed.author = {v: k for k, v in F.CHANNELS.items()}[cid]
+            return feed
         out, err = io.StringIO(), io.StringIO()
         with mock.patch.object(F, "fetch_feed", side_effect=fake_feed), \
              mock.patch.object(F, "fetch_transcript", return_value="words"), \
