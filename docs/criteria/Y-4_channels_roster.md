@@ -42,3 +42,22 @@ here may be loosened after the fact without a new dated note.
 
 ## Out of scope
 No channel added, no ID changed, no label renamed, no cron edit, no ROADMAP edit.
+
+## Note 2026-12-06 — Kaspa Silver ruling (b), Mike (append-only; lines above unchanged)
+- Ruling (b): an explicit expected-author override for `Kaspa Silver` ONLY.
+  `youtube_digest.EXPECTED_AUTHOR = {"Kaspa Silver": "Kaspa Silver \U0001090a "}`,
+  stored beside `CHANNELS` (the one roster file). The value is the exact current feed
+  author: `Kaspa Silver` + U+0020 + U+1090A PHOENICIAN LETTER KAF + U+0020 (15 chars),
+  read from the live RSS on 2026-12-06.
+- Amends (b) for override labels only: a label present in `EXPECTED_AUTHOR` matches
+  iff the feed author EQUALS the override string, byte for byte (no trim, no casefold,
+  no fallback to the label). Any other author for that label, the undecorated
+  `Kaspa Silver` included, still WARNs and is counted. Labels absent from the
+  override keep the trim + collapse + casefold rule. (c), (d) and (f) unchanged.
+- Adding a second override is a new ruling + a new dated note, not a code edit.
+- Tests (e) extended: override matches (unit + `main()` run → `8 channels, 0 mismatched`);
+  undecorated / trailing-space-dropped / case / other-letter / other-name / missing
+  authors all still mismatch, and a different Kaspa author WARNs while still fetching.
+  Both interpreters (.venv + system python3).
+- Expected live from the next 04:10 run: `Roster check: 8 channels, 0 mismatched,
+  0 unverified (feed error)` (read-only live check 12-06 already shows this).

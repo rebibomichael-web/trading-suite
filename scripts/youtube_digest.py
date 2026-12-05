@@ -43,6 +43,14 @@ CHANNELS = {
     "Traders Helping Traders": "UCMno7bbQKigk6RxiO0uv78g",
 }
 
+# Y-4 (b), Mike 2026-12-06: explicit expected feed <author><name> for a label
+# whose channel display name is decorated. EXACT string match, no normalising:
+# any other author for that label (the undecorated name included) still WARNs.
+# Labels absent here use the trim+casefold rule. Keep to entries Mike ruled.
+EXPECTED_AUTHOR = {
+    "Kaspa Silver": "Kaspa Silver \U0001090a ",   # trailing U+1090A + space, as fetched 12-06
+}
+
 STATE_PATH = "summaries/youtube/state.json"
 FEED_SNAPSHOT_PATH = os.path.join("feeds", "youtube_feed.json")
 MAX_PER_CHANNEL = 3          # cost guard: videos summarized per channel per run

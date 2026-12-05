@@ -63,7 +63,7 @@ import urllib.request
 
 # Y-4: ONE roster. youtube_digest.CHANNELS is the only literal; the digest
 # workflow runs youtube_digest.py, so cron and workflow resolve the same dict.
-from youtube_digest import CHANNELS  # noqa: E402
+from youtube_digest import CHANNELS, EXPECTED_AUTHOR  # noqa: E402
 
 TRANSCRIPT_DIR = os.path.join("transcripts", "youtube")
 FEED_SNAPSHOT = os.path.join("feeds", "youtube_feed.json")
@@ -239,8 +239,14 @@ def norm_name(s):
 
 
 def author_matches(label, author):
-    """False when <author> is missing: unverified is not covered."""
-    return author is not None and norm_name(author) == norm_name(label)
+    """False when <author> is missing: unverified is not covered.
+    A label in EXPECTED_AUTHOR (Y-4 (b), Mike 12-06) matches ONLY its exact
+    override string; every other label uses trim + collapse + casefold."""
+    if author is None:
+        return False
+    if label in EXPECTED_AUTHOR:
+        return author == EXPECTED_AUTHOR[label]
+    return norm_name(author) == norm_name(label)
 
 
 def parse_feed(xml):
