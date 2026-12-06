@@ -317,6 +317,7 @@
   "OB8ItiTRULM",
   "OEDDbVlm7Go",
   "OImTkN6oB8g",
+  "OItnnh2Xdeo",
   "OJKAH8MFL5Y",
   "OYgL1ws9KUk",
   "OZtIaRfyySw",
@@ -466,6 +467,7 @@
   "_stAmiEmkDo",
   "a-xEKDq6a3U",
   "a0HdCib_iu4",
+  "a86vVGwcWGg",
   "a8VVvySfz94",
   "aAv34aqkoZI",
   "aF40_QBDZqQ",
@@ -549,6 +551,7 @@
   "gT2EE_XoJK0",
   "gTlIFu8iFYg",
   "gV-7O6Rl9CQ",
+  "gV4G0my2inY",
   "gb_XQvs1vpY",
   "gikhXE5Ygn8",
   "gjWvkx9QGGU",
@@ -1179,7 +1182,10 @@
   "aaftTIWcEQs": 2,
   "CtlWfVtMjFE": 1,
   "ECZTn0E1Abc": 1,
-  "OItnnh2Xdeo": 1
+  "OItnnh2Xdeo": 1,
+  "7bLZdM6lKT4": 1,
+  "8wG1v5rfPwA": 1,
+  "MmcLT-U0yk4": 1
  },
  "calls": [
   {
@@ -41865,6 +41871,10 @@
     "14d": {
      "pct": 2.51,
      "win": true
+    },
+    "21d": {
+     "pct": 5.24,
+     "win": true
     }
    }
   },
@@ -41889,6 +41899,10 @@
     },
     "14d": {
      "pct": 2.51,
+     "win": false
+    },
+    "21d": {
+     "pct": 5.24,
      "win": false
     }
    }
@@ -41915,6 +41929,10 @@
     "14d": {
      "pct": 2.51,
      "win": false
+    },
+    "21d": {
+     "pct": 5.24,
+     "win": false
     }
    }
   },
@@ -41939,6 +41957,10 @@
     },
     "14d": {
      "pct": 2.51,
+     "win": false
+    },
+    "21d": {
+     "pct": 5.24,
      "win": false
     }
    }
@@ -41993,6 +42015,10 @@
     },
     "14d": {
      "pct": -7.59,
+     "win": null
+    },
+    "21d": {
+     "pct": -14.76,
      "win": null
     }
    }
@@ -44667,6 +44693,10 @@
     "7d": {
      "pct": 15.67,
      "win": false
+    },
+    "14d": {
+     "pct": 18.75,
+     "win": false
     }
    }
   },
@@ -44687,6 +44717,10 @@
    "outcomes": {
     "7d": {
      "pct": 15.67,
+     "win": true
+    },
+    "14d": {
+     "pct": 18.75,
      "win": true
     }
    }
@@ -44709,6 +44743,10 @@
     "7d": {
      "pct": 15.67,
      "win": false
+    },
+    "14d": {
+     "pct": 18.75,
+     "win": false
     }
    }
   },
@@ -44729,6 +44767,10 @@
    "outcomes": {
     "7d": {
      "pct": 15.67,
+     "win": false
+    },
+    "14d": {
+     "pct": 18.75,
      "win": false
     }
    }
@@ -44751,6 +44793,10 @@
     "7d": {
      "pct": 19.88,
      "win": true
+    },
+    "14d": {
+     "pct": 10.58,
+     "win": true
     }
    }
   },
@@ -44771,6 +44817,10 @@
    "outcomes": {
     "7d": {
      "pct": 19.88,
+     "win": true
+    },
+    "14d": {
+     "pct": 10.58,
      "win": true
     }
    }
@@ -44793,6 +44843,10 @@
     "7d": {
      "pct": 19.88,
      "win": true
+    },
+    "14d": {
+     "pct": 10.58,
+     "win": true
     }
    }
   },
@@ -44813,6 +44867,10 @@
    "outcomes": {
     "7d": {
      "pct": 5.58,
+     "win": true
+    },
+    "14d": {
+     "pct": 5.55,
      "win": true
     }
    }
@@ -44835,6 +44893,10 @@
     "7d": {
      "pct": 5.58,
      "win": true
+    },
+    "14d": {
+     "pct": 5.55,
+     "win": true
     }
    }
   },
@@ -44856,6 +44918,10 @@
     "7d": {
      "pct": 6.99,
      "win": true
+    },
+    "14d": {
+     "pct": 7.55,
+     "win": true
     }
    }
   },
@@ -44876,6 +44942,10 @@
    "outcomes": {
     "7d": {
      "pct": 15.67,
+     "win": true
+    },
+    "14d": {
+     "pct": 18.75,
      "win": true
     }
    }
@@ -46212,7 +46282,12 @@
    "video_title": "Bounce Off Long Term Support. Is One More Pullback Coming?",
    "date": "2026-11-27",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": -0.03,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "SPY",
@@ -46228,7 +46303,12 @@
    "video_title": "Bounce Off Long Term Support. Is One More Pullback Coming?",
    "date": "2026-11-27",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": -0.03,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "LEVI",
@@ -46244,7 +46324,12 @@
    "video_title": "Bounce Off Long Term Support. Is One More Pullback Coming?",
    "date": "2026-11-27",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": -3.32,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "SNDK",
@@ -46484,7 +46569,12 @@
    "video_title": "Neoclouds at the Strongest Buy Zone in My System: $CRWV $NBIS $IREN",
    "date": "2026-11-27",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 13.63,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "NBIS",
@@ -46500,7 +46590,12 @@
    "video_title": "Neoclouds at the Strongest Buy Zone in My System: $CRWV $NBIS $IREN",
    "date": "2026-11-27",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 13.63,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "IREN",
@@ -46516,7 +46611,12 @@
    "video_title": "Neoclouds at the Strongest Buy Zone in My System: $CRWV $NBIS $IREN",
    "date": "2026-11-27",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 6.39,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "CRWV",
@@ -46532,7 +46632,12 @@
    "video_title": "Neoclouds at the Strongest Buy Zone in My System: $CRWV $NBIS $IREN",
    "date": "2026-11-27",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 8.58,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "CRWV",
@@ -46548,7 +46653,12 @@
    "video_title": "Neoclouds at the Strongest Buy Zone in My System: $CRWV $NBIS $IREN",
    "date": "2026-11-27",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 8.58,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "NBIS",
@@ -46564,7 +46674,12 @@
    "video_title": "Neoclouds at the Strongest Buy Zone in My System: $CRWV $NBIS $IREN",
    "date": "2026-11-27",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 13.63,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -46692,7 +46807,12 @@
    "video_title": "$NVDA $AMD $MU $INTC at Major Support: What Confirms the Bottom",
    "date": "2026-11-27",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": -7.76,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "NVDA",
@@ -46708,7 +46828,12 @@
    "video_title": "$NVDA $AMD $MU $INTC at Major Support: What Confirms the Bottom",
    "date": "2026-11-27",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": -7.76,
+     "win": null
+    }
+   }
   },
   {
    "ticker": "AMD",
@@ -46724,7 +46849,12 @@
    "video_title": "$NVDA $AMD $MU $INTC at Major Support: What Confirms the Bottom",
    "date": "2026-11-27",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 6.27,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "AMD",
@@ -46740,7 +46870,12 @@
    "video_title": "$NVDA $AMD $MU $INTC at Major Support: What Confirms the Bottom",
    "date": "2026-11-27",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 6.27,
+     "win": null
+    }
+   }
   },
   {
    "ticker": "MU",
@@ -46756,7 +46891,12 @@
    "video_title": "$NVDA $AMD $MU $INTC at Major Support: What Confirms the Bottom",
    "date": "2026-11-27",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 12.39,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "INTC",
@@ -46772,7 +46912,12 @@
    "video_title": "$NVDA $AMD $MU $INTC at Major Support: What Confirms the Bottom",
    "date": "2026-11-27",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 1.93,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "SOXX",
@@ -46788,7 +46933,12 @@
    "video_title": "$NVDA $AMD $MU $INTC at Major Support: What Confirms the Bottom",
    "date": "2026-11-27",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 2.63,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "SOXX",
@@ -46804,7 +46954,12 @@
    "video_title": "$NVDA $AMD $MU $INTC at Major Support: What Confirms the Bottom",
    "date": "2026-11-27",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 2.63,
+     "win": null
+    }
+   }
   },
   {
    "ticker": "MSFT",
@@ -47492,7 +47647,12 @@
    "video_title": "Wait\u2026 Elon Thinks SpaceX Could Be Worth HOW Much?",
    "date": "2026-11-27",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 2.66,
+     "win": null
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -47508,7 +47668,12 @@
    "video_title": "#TSLA HOLIDAY REBOUND: CAN TESLA BREAK THROUGH $394.57? #Tesla #daytrading",
    "date": "2026-11-27",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 2.66,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -47524,7 +47689,12 @@
    "video_title": "#TSLA HOLIDAY REBOUND: CAN TESLA BREAK THROUGH $394.57? #Tesla #daytrading",
    "date": "2026-11-27",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 2.66,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -47540,7 +47710,12 @@
    "video_title": "#TSLA HOLIDAY REBOUND: CAN TESLA BREAK THROUGH $394.57? #Tesla #daytrading",
    "date": "2026-11-27",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 2.66,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -47556,7 +47731,12 @@
    "video_title": "#TSLA HOLIDAY REBOUND: CAN TESLA BREAK THROUGH $394.57? #Tesla #daytrading",
    "date": "2026-11-27",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 2.66,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -47572,7 +47752,12 @@
    "video_title": "#TSLA HOLIDAY REBOUND: CAN TESLA BREAK THROUGH $394.57? #Tesla #daytrading",
    "date": "2026-11-27",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 2.66,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "SPY",
@@ -48227,6 +48412,70 @@
    "channel": "Wicked Stocks",
    "video_title": "#TSLA MAKE-OR-BREAK FRIDAY: $453 OR $389 NEXT WEEK? TODAY'S CLOSE COULD DECIDE #Tesla #daytrading",
    "date": "2026-12-04",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "short",
+   "kind": "call",
+   "entry": 428.79,
+   "stop": 432.42,
+   "target": 350.13,
+   "horizon_days": 35,
+   "quote": "So you're selling really the upper 420s and you're holding out for the lower 350s and climbing through time if you are a 3 to five week swing trader.",
+   "video_id": "gV4G0my2inY",
+   "channel": "Wicked Stocks",
+   "video_title": "Tesla Stock Price Analysis | Top $TSLA Levels To Watch for December 7th, 2026",
+   "date": "2026-12-05",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "short",
+   "kind": "call",
+   "entry": 404.11,
+   "stop": null,
+   "target": 388.02,
+   "horizon_days": 5,
+   "quote": "Closing below 40411, expect 3882.",
+   "video_id": "gV4G0my2inY",
+   "channel": "Wicked Stocks",
+   "video_title": "Tesla Stock Price Analysis | Top $TSLA Levels To Watch for December 7th, 2026",
+   "date": "2026-12-05",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "long",
+   "kind": "call",
+   "entry": 432.42,
+   "stop": null,
+   "target": 453.4,
+   "horizon_days": 5,
+   "quote": "If we reverse uh Monday, Tuesday, and close above 43242 on Tuesday, Wednesday, by Friday's close, I would expect 34340 uh sorry, 45340.",
+   "video_id": "gV4G0my2inY",
+   "channel": "Wicked Stocks",
+   "video_title": "Tesla Stock Price Analysis | Top $TSLA Levels To Watch for December 7th, 2026",
+   "date": "2026-12-05",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "short",
+   "kind": "call",
+   "entry": 350.13,
+   "stop": null,
+   "target": 270.88,
+   "horizon_days": 60,
+   "quote": "we are aggressive sellers through the rest of the year into later Q1, expecting this descending channel bottom at 270.88",
+   "video_id": "gV4G0my2inY",
+   "channel": "Wicked Stocks",
+   "video_title": "Tesla Stock Price Analysis | Top $TSLA Levels To Watch for December 7th, 2026",
+   "date": "2026-12-05",
    "affiliated": false,
    "outcomes": {}
   }
