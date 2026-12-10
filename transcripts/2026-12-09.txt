@@ -1,0 +1,1142 @@
+I'm Scott Wopner and you're listening to CNBC's halftime report, the podcast, the most profitable
+hour of the trading day.
+We record this live weekdays at 12 Eastern.
+Listen in.
+All right, Sarah.
+Thank you.
+Welcome to the halftime report.
+I'm Scott Wopner, front and center this hour.
+Stock's in the final stretch.
+That Fed hike is looming.
+So are questions about the AI trade.
+Joining me for the hour, Joe Chernova, Liz Thomas, Jenny Harrington, Jim Laventhal.
+Check the markets.
+We're mostly red now.
+We've just turned.
+That's how the picture looks.
+A few hours before we get that, a couple hours before we get the decision, obviously, 25
+basis points.
+Folks, that's what's going to happen today, right?
+Everybody's hand agreement, right?
+I agree.
+Okay.
+We all agree.
+The president doesn't agree.
+He does not agree.
+He doesn't want that.
+And he went to extraordinary lengths to get that message across.
+CNBC is reporting today that President Trump's aide, Natalie Harp, emailed Fed board
+members to demand interest rate cuts than he posted on Truth Social last night.
+Among other things, there is no inflation.
+And even if there is, we shouldn't stifle our growth.
+Now the problem for the president, of course, is there is inflation.
+It's above target.
+We know that.
+The war, his tariffs have obviously played a role in that.
+PCE was 3.8%.
+The target's 2%.
+Enough said.
+Not so fast, right?
+Housing market dumpster fire.
+I don't know what else you can call it.
+Existing home sales data today was horrible, the worst since 2010.
+But Spokes says the Fed's only hiked once after a negative payrolls print like we got
+the other day.
+You get the first crack at this.
+So I think if there's, first of all, I think today is an incredibly important day.
+I think the last several days, we've seen a lot of sideways action, a little bit
+of thinning out in terms of liquidity.
+But going beyond the Fed, you have a lot of events today with Broadcom's earnings
+and the potential 10Q from NVIDIA.
+On the other side of it tomorrow, you have CPI.
+I would expect today, you get the 25 basis points.
+I wouldn't be surprised, though, if you get a little bit of a surprise in tone
+from Kevin, where he's actually a little bit dovish.
+I think he...
+Oh, like a dovish height.
+I think Kevin understands it and having the privilege of speaking with Kevin in
+the past.
+I think Kevin understands markets really well.
+And financial conditions have tight significantly over the last six weeks.
+And I think Kevin understands that, hopefully the board understands that as well.
+And I think if you look into 2027, you ask yourself the question, is there a greater
+propensity for the economy to accelerate or actually begin to slightly moderate some
+of the growth that we're seeing from this continued high cost of private sector borrowing,
+like the housing market basically having a transactional recession, and then a market
+that really has gone somewhat sideways in the fall.
+So I thought that Peter Bukvar's note today that he sends out to his clients and fortunate
+enough to be on the email list as many of us are, I thought laid it out pretty well.
+The case for hikes is kind of obvious.
+You get the PCE and et cetera, et cetera.
+Everybody knows what the story with inflation is.
+It's above target, end of story.
+However, since the last hike, gas prices are down, diesel's down, copper's down, actually
+copper's down, the S&P is down, the NASDAQ 100's down, credit spreads have widened.
+It doesn't really matter by what degree.
+Credit spreads have widened, CDS on Coral Weave Oracle, Nvidia, Google Alphabet have
+widened.
+The semiconductor index is down a lot.
+All growth we know has slowed.
+Earnings estimates are in question.
+So there are a few things that the Fed has to ask themselves, which I am sure they are
+doing.
+Number one, are we committed to our mandate and our mandate only, in which case inflation
+is the problem.
+We are attacking inflation, and that was the message that we heard from Kevin
+Warsh at Jackson Hole.
+We heard it again in September, and then kind of quietly heard it for the rest
+of fall.
+If that's the case, then they hike today.
+And I think the hikes that are priced in for $27 stay priced in for $27.
+You asked the question because you're saying if that's all that's on the table, then they
+have no choice.
+Correct.
+Financial conditions be damned.
+You know what I mean?
+If that were the way that they think about it, I don't think that's the way they
+think about it.
+In more recent times, there is this financial stability report that they look at, and
+they obviously monitor financial conditions.
+At this point, the next question they have to ask themselves is, okay, we're probably
+going to hike today.
+They've already decided that it's voted on at this point.
+Can the economy withstand one more hike?
+I think the answer to that is yes.
+One of the main things that they look at is what's called the near-term forward
+spread.
+It still says the economy can withstand a hike.
+Well, especially because it's already in the market, too.
+Correct.
+This is not a shock.
+Can the market withstand this hike?
+Probably because it's already in the market.
+Can it withstand hikes in 2027?
+That's the key question.
+I don't think that it can.
+I think that January is a strong possibility if nothing changes between now and that January
+meeting.
+But there's a lot of time between now and then.
+I do not think that we're going to see two to three hikes in 2027.
+Okay.
+Now, how about this as well?
+As Torsten Slak of Apollo puts forth today, that the Fed should focus more on
+what's happening with AI capex than with inflation because inflation is going in the right direction
+or it's going to move in the right direction.
+He says bottom line, the Fed should look forward at these leading indicators of a coming
+slowdown in capex rather than backward at elevated inflation.
+You've got NVIDIA, you've got the Blue Wave, you've got the hyperscalar credit
+spreads that I mentioned earlier.
+You've got open source models growing their market share.
+What's the impact going to be on the frontier labs like Anthropoc and then ultimately open
+AI when it becomes public?
+Mounding pressure for AI revenue to justify the capex?
+What do you think, Jenny?
+So I think that interest rate hikes and cuts have long dated impacts on the economy.
+And so what Torsten and what Peter Bukvar are trying to do is they're talking about things
+that are happening in the shorter term.
+And so even when Peter said, and I'll get to Torsten in a sec because by the way, I totally
+agree with him.
+But when Peter says, hey, all these things have changed since the last hike, we need
+to remember that's only four months, a little over four months.
+And so that's ultimately a short period.
+A lot less than that, September.
+Oh, you're right.
+Sorry.
+I was thinking July.
+You're right.
+September.
+September.
+Right.
+So it's only a few months.
+They're not indicators, but they're short term, and let's presume they're going to last
+for a long time.
+And I'm going to make a move that has long term effects.
+So it's really tricky.
+That's a good point.
+But you don't want to be...
+We always talk in investing language of short termism versus long termism.
+The great danger is that the Fed is looking too short term.
+It makes a mistake that affects the long term in a much more negative way.
+Not only for the economy, but for stock market.
+Right.
+And I think that's why it's hard to use the inflation data and all the data points that
+Peter points out just since the last hike to make a decision where Torsten comes in as
+he's like, hey, we need to look really far down the road on these cap exchanges because
+those are going to have huge impacts.
+And that's just hard to do because he's right, but they're also far down the road
+and we don't really know.
+And there's a lot of ambiguity around them.
+No, but Peter would say, I am using so-called short term data to tell you that...
+To tell you what is likely to be the trend.
+I think he's right.
+CDS rising of the oracles of the world and the core weaves and even the hyper scalars, credit
+spreads widening.
+Do you want to really push the button on that and see what happens after the fact?
+You already have a stock market that is undergone some turmoil.
+Right.
+Right?
+It's just hard.
+The Fed's got a particularly difficult job right now, particularly because the AI world
+is really uncharted territory and the cat-backs, they're numbers we've never seen or dealt with
+before.
+Farmer Jim.
+So Scott, I'd like to go on something that you mentioned at the top, but I don't think
+anybody's covered so far, which is the state of the housing market, which is terrible.
+I said it was a dumpster fire.
+Yeah, it is a dumpster fire.
+So decades of historic economic history would say, if you've got a dumpster
+fire, your words, and I agree in the housing market, that we would be teetering
+on the edge of a recession.
+We're not.
+We're not.
+But there is the possibility that if the Fed hikes and if we get this slow down in AI,
+that maybe we can get some life, if that's their only hike, if that's their only hike
+coming up today, then maybe interest rates can come down on the long end a little bit
+and allow the housing market to pick up.
+I want to consider two things here.
+We would have been in a much worse condition if housing was on fire in a good way
+and AI cat-backs was going on.
+We would have had inflation that would have torn our eyeballs out.
+And we need to make sure that we don't get into a situation.
+The Fed, to your comments about short-termism versus long-termism, doesn't get into a situation
+where both sectors, AI cat-backs and housing, are a dumpster fire.
+That is a danger.
+There is a possibility of a handoff here, but the Fed has to handle this carefully.
+One hike today, fine.
+But if they keep going in 2027, they run the risk of both of those sectors being
+in the hurt locker.
+We'll talk a lot more about cat-backs and spending on AI.
+And we wanted to revisit that $500 billion pledge from private equity firms to
+Nvidia that helped finance compute that announcement, as you may recall, was made
+on CNBC.
+Not a dollar though.
+There's the day it happened.
+It was an extraordinary event.
+Not a dollar has been deployed.
+Not one dollar has been deployed.
+There's John Gray of Blackstone, the firm's president.
+He was on that day.
+And we're lucky to have him today.
+He's with our Leslie Picker.
+He's at the Goldman Sachs Financial Services Conference and is going to spend
+some time with us now.
+Let's take it away.
+Hey, Scott, you're right.
+So much has happened since that day in August where you joined the roundtable
+with Jensen Wong talking about the securitization market for Nvidia
+chips and the compute market in general.
+What do you think the recent situation and scandal with Jensen
+Wong and Nvidia?
+What does that mean for the various programs around the AI build out, the
+quest to turn GPUs into collateralized asset classes, the need for residual
+value guarantees to cushion lenders, et cetera?
+Well, I think you've got to start with the fact that this AI is a
+transformational technology.
+And we are still in the early innings of this deployment.
+The issues around Nvidia may slow some things.
+Certainly, Chinese open source companies in Southeast Asia, maybe
+there's a little less financial support for neoclouds and others.
+But overall, I think this continues in a profound way.
+I think Nvidia is still central to AI.
+And so to your question about chip financing, that's going to continue.
+We're working on a number of chip financings today.
+Companies want this technology.
+We're seeing deployment at our businesses.
+Our spend on models at our portfolio companies is up 14 fold in October
+year on year.
+And as long as there are real productivity gains, revenue
+opportunities, companies are deploying the technology, individuals
+with personalized agents, physical AI coming.
+I think the market will find its way through this.
+Yes, can there be temporary setbacks?
+Can things slow for a period of time?
+But as long-term investors, we're focused on the fact that we need
+this technology and we're really focused on investing in this
+infrastructure, in the data centers, in the power, in the chip financing.
+Let's talk more about data centers because Blackstone is the
+largest investor globally in data centers with about 200 billion
+across private funds, joint ventures and real estate.
+You recently said that market sentiment has gotten too negative
+on data centers, post midterms, given the political pushback
+that we saw there.
+Do you think sentiment ultimately trickles down to the real
+fundamentals here?
+Or do you think that the supply and demand that you're seeing
+in real time will ultimately prevail?
+Well, I'd start with the fact that the way we invest in data
+centers is incredibly disciplined.
+We're not showing up and saying, you know, we're going to
+build a data center for $10 billion speculatively.
+We're doing it when we have a long-term contract with one
+of the biggest companies in the world.
+And what I think happens as a result of the political
+pushback that we've seen, we also obviously have challenges
+around power, around chip access, around financing.
+I think it does slow some of this deployment, but I think
+for the best actors, they'll continue to be receptivity
+for data centers being built.
+I think what we're seeing from politicians is a response
+that's saying, hey, look, you can build data centers,
+but they've got to be done in the right way.
+We just had an announcement in Pennsylvania by the governor
+where he said our company QTS in Amazon,
+we're doing it in the right way.
+We're working with labor.
+We're thoughtful about the environment.
+We're giving back to communities.
+We're bringing power.
+We're making sure consumers are protected on electricity
+or getting real benefits in their bills.
+I think if done in the right way, this will happen.
+And in a lot of ways, I think it'll mean the bigger,
+better-capitalized players who are committed to doing it
+in the right way, they'll have more opportunities
+in a lot of ways.
+And also, if the buildout takes longer, it's okay.
+What you worry about in an investment boom
+is you get some sort of big, speculative bubble.
+If what we see here is something that is more disciplined,
+requires more equity capital, really benefits communities,
+creates win-win, I think that's important.
+And we're thinking about AI over a long-term horizon.
+Obviously, it relates to jobs.
+It relates to doing it with communities in the right way.
+But I think you'll see this buildout.
+But some of this pushback will create some speedbacks
+or speed bumps.
+It will create some slowdown.
+And maybe some of that friction is okay.
+In the meantime, cyber has been a huge focus
+here at this conference.
+And almost a year ago, you were flagging concerns
+about AI disruption risk being, quote,
+top of the page for Blackstone.
+How have you seen that risk evolve over the last 10 months?
+And what are you thinking in terms of cybersecurity
+and making sure that your portfolio companies are protected
+as well as all the various exposures you've had?
+Yeah, it's the number one issue now
+for pretty much every company out there.
+This is one of the challenges from AI.
+I do think the technology is going to improve
+to deal with this.
+We're focused on it at our firm.
+We're focused with our portfolio companies.
+We've invested in a number of cyber businesses
+who obviously are seeing very strong demand.
+I think this is a key element.
+Like the data centers where you say,
+we've got to get that right
+in how these data centers are built.
+We've got to get cyber right
+to make sure critical infrastructure,
+financial institutions are protected,
+regular companies, consumers,
+we got to make sure broader AI safety
+is done in the right way.
+And I think we have a little bit of growing pains
+as this industry matures.
+Cyber is now really the tip of the spear.
+It has to be a key area of focus.
+You've got to put the right resources at it.
+This is going to be an ongoing issue.
+On the flip side, I do think it's worthwhile
+saying there'll be some real benefits from AI.
+I mean, what's going to happen in life sciences
+is extraordinary.
+My wife and I spend a lot of time
+around cancer research.
+I think it's going to be transformative there.
+I think for entrepreneurs,
+it'll be amazing the ability to start a business
+for education.
+We're seeing this blue collar job boom.
+So I think there will be some real pluses,
+but again, doing AI in a responsible, thoughtful way,
+super important.
+And again, as investors, this is top of mind for us.
+It's creating a lot of opportunities for us,
+but we're also thinking about the bigger picture.
+We're thinking about other stakeholders.
+Yeah, it's certainly interesting times.
+It's great to have you here.
+$1.4 trillion under management at Blackstone,
+the world's largest alternative asset manager.
+Really appreciate it, John.
+Thanks, Leslie.
+Thanks, Scott.
+I'll send it back to you.
+So good, Les.
+Thank you so much, Adard.
+Thanks to Mr. Gray as well.
+Let's do a little download on that
+because I thought some of the answers
+were super interesting.
+Sentiment to negative on data centers.
+And it's going to likely elongate this whole process.
+And that's okay.
+I thought the idea that by doing that,
+you help prevent potential bubble
+in certain areas of this as well.
+I mean, the hyperscalers have traded
+on the concerns that I think he's talking about.
+Sentiment around data centers.
+No question about that.
+Alphabet's down 30% from its high.
+Microsoft's down 16 and a half.
+Meta's down 15 and a half.
+Amazon's down 10 and a half.
+How do you see that?
+I think when sentiment recalibrates
+and it is properly doing so
+because it is going to be a slower journey
+than we previously anticipated,
+you have to moderate your expectations
+and the market is rightfully taking that action.
+It's been doing that really since the second quarter
+for the majority of the AI universe
+when most of these stocks were parabolic.
+So if you think about the hyperscalers
+and you think about the neoclouds
+and you say, okay, where are we
+on overall capital spending?
+What's the increase going to be in 2027?
+Well, coming into Labor Day,
+that figure was running somewhere about 40% growth.
+You now have to take that number
+and probably cut it in half.
+And the market's doing a good job of understanding that
+and repricing the equities accordingly.
+Well, what happens if you cut it in half, as Joe says,
+but you take the half and then disperse it
+longer out on the tracks?
+Right.
+Right.
+So the train just travels farther.
+Travels farther.
+Just takes a little longer to get there.
+Travels more broadly.
+And I think what the most important thing
+that Jonathan Gray said was
+he immediately goes to who are the beneficiaries?
+My wife and I are very into cancer research.
+Cancer research is going to be completely transformed.
+And that's the reminder that we need to have
+that some of the biggest beneficiaries
+aren't going to be the trade that we go to automatically.
+No, but to your point, and it's a good one,
+the length of time it takes
+to have some of those transformative results
+in especially healthcare seems to be a little bit longer
+than the Amadeus talked about on the day of the IPO.
+I think David Ricks of Lilly has talked about that.
+Fine, but the lens is going to start to shift.
+Others have as well.
+The lens is going to start to shift,
+and we know money moves into things years before.
+Sometimes the revenues show up,
+or sometimes the profits show up from those.
+So I think what you do is I think you adjust the lens
+and you broaden it and you look at like in our portfolio,
+we own Pfizer, Bristol Myers, GSK, Roche.
+We own things like Albertsons, right?
+The grocery store chain.
+They'll be benefited.
+So I hear you that it's longer dated.
+UPS, UPS.
+I'm not saying it's a negative.
+It's just, you know, you will have debates on the timeline.
+I would say it's more dependable
+that those kind of companies
+are going to be huge beneficiaries
+than precisely which memory stock.
+You know, in this morning we heard more
+on like NAN and NAN memory
+and why those stocks are down so much.
+We have no idea how that really plays out.
+But what I do know for sure
+is that cancer research will be made better in the future.
+So whoever's in that space
+is a very highly likely beneficiary.
+So all of the things that we've discussed, Liz,
+and that John Gray mentioned during the interview
+are going to be top of mind
+as we look ahead to next year's returns in the markets.
+I thought what you posted on X yesterday
+teed us up for a perfect conversation
+looking at the targets that are out there.
+Let's just take the Wall Street firm part of this
+starting with Deutsche Bank, 9,000,
+along with Ed Yardeni is kind of the top.
+The implied return of some 24%.
+You're looking at what you say
+is meaningfully above the historical average return
+of 10 to 12%, at least on the,
+geez, I mean, at least top two thirds of this list.
+Well, even the median of that list
+is meaningfully above the average return.
+And I'll say the median of that
+is implying a 17% return in 2027.
+That implied 17% return is more than double
+what it usually is.
+It's skewed a little bit too.
+I just want to be clear again,
+this includes a number from Zach's
+on the top of the list, which is like 9,500.
+I'm just talking about the Wall Street firm.
+So the average is a little bit lower.
+The point is still well made and well taken though.
+Yep.
+So when we looked at what happened since 2021,
+so 2021 through 2026,
+the median price target implied about a 7% return.
+Now, most of the time that was way underestimated.
+The market did much better than that.
+This is, this looks almost the opposite, right?
+This looks like the implied return
+is much higher than it's been in years past
+into a year when we've got a market facing,
+I think, more risks than the last five years.
+Is that justified?
+Let's keep that up there, guys, the five year.
+How should we judge those five years,
+especially when you look at what's really been the last three
+because of the whole AI boom?
+How do we judge that?
+There are debates in the market as to whether that,
+right there, has, is a bubble.
+It's abnormal.
+It's fair enough.
+Earnings were up 32% this year.
+It ran up into the anticipation of that.
+You know, the market's trading at what?
+Right, but the question, your point's good,
+but the point though, are we delusional now
+in thinking that the growth rate of earnings
+is gonna sustain something that looks, if not that,
+close to it?
+I think that, that five years that you're showing us,
+I think that's fair enough.
+And what we interpret from it was that, you know,
+investors knew those earnings were coming.
+The market ran up into it, fair enough.
+To your point, looking forward into Liz's point
+seems a little, seems a little overly cheery, doesn't it?
+Doesn't sit well.
+I don't know, look, and what else do you notice there, Jimmy?
+Every pullback was a V.
+Yeah.
+Everyone, some larger than others,
+but nonetheless, the trend has been just that.
+Are we in another environment where that little pullback
+you see now, which little,
+because the market recovered a lot pretty quickly
+from that disastrous day,
+whether this is gonna be another V
+as you get into 2027.
+Well, it's shaping up that this correction,
+which is what we believe it is at Serity Partners,
+and what I personally believe it is,
+is longer than the V-shaped recoveries
+that we've gotten used to over the last few years.
+This is a real correction that takes a few months
+to get through.
+Not something that we bounced off of like Liberation Day
+or the April lows on the war with Iran.
+But as you have that chart up there,
+or the five-year chart that you had up there,
+I'll tell you what was on my mind, Scott,
+was what's been going on with balance sheets,
+both within technology and outside of technology,
+because Jenny's right, the earnings supported that run.
+And what happened with those earnings
+outside of technology, balance sheets got cleaned up.
+They did.
+Think about airlines, for example.
+Think about energy companies.
+Think about a lot of industrials where debt went down.
+Now you've got it flipping,
+where those companies are in great shape
+from a balance sheet point of view,
+but the debt has moved to technology.
+So I think this is why the rotation
+that we've seen over the last year, year and a half,
+out of technology into the,
+whatever you wanna call it, the other 493,
+may continue as because balance sheet strength
+has actually happened outside of technology.
+Nvidia is probably going to have something to say
+about the answer to the question that I posed.
+Whether that, on the end of your screen to the right,
+looks like another V.
+Whether that stock is able to recover.
+Now it's recovered a bit today.
+Remember, it was moving back towards
+the so-called Jensen resigns low.
+Now it's back above 130.
+You'll get a good test today as well with Broadcom,
+which reports after the bell.
+You need to hear from companies like that right now.
+Yeah.
+Yeah, you do, but I also think,
+when you look at that five year chart, 23, 24, 25,
+you had no rate hikes.
+You had your first rate hike in September.
+That's incredibly important to the marketplace.
+This AI trade, the nutrition of it,
+is the ability to borrow
+at low private sector borrowing costs.
+If you think about the reason
+why we are energy independent, Scott,
+it is because those wells were funded
+with really cheap debt.
+And you need the AI trade,
+that innovation to have a similar type of outlook.
+So we're gonna hear from Broadcom tonight.
+They're gonna give you 90% revenue growth
+and they're gonna talk about moving forward,
+how orders look particularly strong
+and they're gonna talk about their target
+of 230 billion in 2028.
+That's great.
+We know the story.
+We understand that.
+What's the reaction gonna be?
+Because the reaction of the last two quarters
+has been awful.
+If there is one thing about Broadcom
+that is interesting,
+is that stock is actually up 6%
+since the NVIDIA News,
+while the SMH is actually down 10%.
+So somewhere in the market, there's this belief
+that now trading at 15 times Broadcom
+is a beneficiary of the troubles for NVIDIA.
+Yeah, well then AMD was in the same conversation.
+We'll see.
+We'll take a quick break.
+We'll come back.
+We need to talk about the banks
+because we're coming off seven straight down days
+for the KBE.
+That's the ETF that tracks.
+It's the longest since late September.
+Got a lot to talk about when we come back.
+Stock banks, I mentioned going into the break,
+the KBE ETF off seven straight down days.
+There's your one week look.
+Relevant, of course, you see the slide.
+Citigroup expects a 10% drop
+in fourth quarter investment banking revenue.
+That's according to the CFO.
+You already declared this, I think,
+that it's on watch
+or whatever the terminology you used
+with me the other day.
+Expand on that.
+The watch was because I really didn't like
+what happened with their UK subsidiary
+where they had an accounting,
+I'm gonna call it an error
+in terms of their regulatory capital.
+That really made,
+that was a mistake that they really should be behind
+having cleared things up over the last five years.
+The quarterly decline in investment banking revenue
+doesn't throw me.
+I'm not happy about it.
+We know that the IPO market
+has been both open and closed.
+Like Schrodinger's cat applied
+to the investment banking world.
+I do think that's going to improve
+as we get into 2027 and volatility, hopefully declines.
+But a bad quarter in one segment of their business
+isn't negative enough, Scott,
+to get me to sell this stock,
+which has been an absolute gem for many years now,
+not just the last year or two.
+I mean, the last three years
+and almost five years that's outperformed its peers,
+including Goldman Sachs,
+including Morgan Stanley.
+JP Morgan is neck and neck with on a five year basis.
+I'm not going to sell it on this news.
+Okay.
+Wells Fargo reiterates Goldman Sachs overweight,
+990 is the target.
+You personally own this name?
+Yeah, look, it's a best and breed name.
+I've owned this name now for the better part
+of the last three years.
+I'm not going to stay with it.
+I think 300 bucks off, it's high, isn't it?
+Yeah, it is.
+And I think it's indicative of the environment.
+When I think about ownership of the banks,
+it's interesting because a lot of people will say,
+when market's correct, that's your time
+to diversify into other sectors,
+the way for technology,
+you want to go into healthcare and energy and financials.
+The financial sector in particular, the banks,
+they need an accelerating bull market
+for them to join the party.
+Otherwise, you get the type of muted return
+we have so far in 2026.
+Goldman Sachs is down, I think, 7% on the year.
+Overall, if you look at the most recent quarter,
+you have financial struggling on the year.
+Financials are basically up 2%.
+So you need a better overall
+capital markets environment for banks to work.
+Lizzie?
+Yeah, I think, to Joe's point,
+banks should be the thing that confirms or denies a rally.
+So this bounce that we've had since November 20th,
+you want the banks to participate in that.
+But again, to a point made earlier,
+we're in a hiking cycle now
+and we've got a Tuesday and spread that's in the teens.
+This is a different environment,
+it's a different backdrop,
+and it's a tighter environment.
+So I think the bar is higher for banks
+to really impress investors
+and we do need some sort of confirmation
+that there's cyclical expansion
+happening in the economy for the next 12 months.
+I just don't think investors believe that yet.
+Wells goes, JPM overweight.
+They just reiterate that too.
+385 on JPM, so 312 right now.
+Jimmy?
+Well, I'm a firm believer that investing 101,
+whatever sector you're gonna be in,
+own the best company in the sector.
+And I would say that's JPMorgan.
+So I start with that, I wanna be in JPMorgan.
+I also wanna overweight the banks
+for all of the reasons that we're talking about here.
+But again, to centralize,
+investment banking, capital markets picking up in 2027.
+So start with JPMorgan,
+but give yourself some Citigroup,
+give yourself some BlackRock too.
+Wait a minute, hold on a second.
+Go ahead.
+I'm sorry, but I'm gonna come back at you on that.
+How can you tell people to get yourself some Citigroup
+when you yourself declared the other day
+that it's on watch in your own portfolio?
+That doesn't sound like it squares very well in my head.
+Okay, I mean, let me be, I'm not selling it, okay?
+I know, but you said it was on watch
+as if you were now skeptical
+and you said you might if things don't get better,
+but yet you just literally told people
+to get yourself some Citigroup.
+And I agree with that.
+And if bad news comes out that makes me change my mind,
+you Scott will hear about it first.
+I will either be on the desk with you,
+you will call me in, we know how this works.
+But Citigroup is in the Jimmy Labanthal portfolio, period.
+New money comes in today, a new account.
+I am buying Citigroup.
+Okay.
+There was some cloudiness on the banks
+and I don't think this is significant.
+The cloudy are ready.
+Okay, more cloudiness.
+So with all the cyber stuff that we've heard about
+in the past two weeks, when it first started coming out
+and we first started hearing the warnings,
+my brain went to above any other sector
+who's going to have the biggest headache from this
+and who's going to have the biggest costs
+of increasing their technology budgets,
+how much are they going to spend?
+So at Gilman Hill, I threw that out there
+and right away, we went through
+what the cyber budgets are, what if they double,
+how much is that really to earnings?
+It's not hugely impactful yet,
+but I think that there's risk in the bank stocks
+and I think that what if there's like a huge hack at one,
+and who knows which one it's going to be,
+but I think that does keep a cap on valuations
+and I think it keeps a cap on enthusiasm.
+I don't think it is just about the normal cyclical effects
+and the normal interest rate effects that there have been.
+I think there's a new game at hand.
+We still own Schwab and Columbia Bank shares
+and American Express and we're holding those,
+but there's risk at all of those too.
+Like one big hack could really unnerve the markets overall.
+Okay.
+Dom Chu has our CNBC news update.
+Hey Domino.
+All right, good afternoon Scott.
+The Academy and the American Academy of Pediatrics
+is recommending that some infants get early doses
+of the measles vaccine.
+The updated guidance applies to babies
+between six and 11 months old who will be traveling
+on buses, trains or planes.
+Children typically receive their first dose
+between 12 and 15 months old.
+The change comes less than a month after the U.S.
+lost its measles elimination status
+amid a large multi-state outbreak.
+British counterterrorism police say they will not charge
+four of the five men arrested near an air base in September.
+It comes after a judge ordered two other men
+connected to the security incident
+to stand trial next year.
+The arrest prompted the U.S. to withdraw
+its B1 bombers from the base.
+There are few details about what happened,
+but the U.K. has linked the incident to Iran.
+And a little holiday cheer for all the audiobooks fans out there.
+Spotify subscribers who pay for audiobooks plus subscriptions
+now have access to an unlimited free library
+of more than 10,000 titles.
+Those books will not count
+toward their monthly audiobook hours.
+The catalog includes popular titles like The Housemade,
+Fourth Wing and The Lord of the Rings.
+So Scott, get those earbuds charged up.
+I'll send things back over to you.
+All right, Domino, thank you.
+Appreciate that.
+That's Dom, too.
+All right, calls of the day.
+I've got two Jenny stocks on a cell, a cell.
+Let's do some calls of the day.
+So Jenny, Verizon, oh, he was laughing.
+Verizon downgraded, because you know what's coming.
+Verizon downgraded, I'm sorry,
+to underperform at BMP Paribas.
+Okay, the target goes to 40, it's at 48.
+They cite fading turnaround momentum
+and underappreciated competitive risks
+from SpaceX and Starlink Mobile.
+Which is interesting,
+because I mean, I think that's been talked about
+in the market as a risk for a little bit.
+I don't know how underappreciated it is.
+Nonetheless, fading turnaround momentum
+is probably enough to justify their move in their eyes.
+I guess, but I didn't really buy that
+half of the argument either
+because their post-paid phone ads
+are significantly healthier now than they were a year ago.
+They're expected to add 1.1 million new,
+whatever, phones this year.
+So here you've got a company,
+and even if it is,
+even if they're arguments based on SpaceX,
+that's pretty long-dated
+and with a lot of Elon-esque things,
+like you don't really know
+if they're going to show up when they're expected to.
+So here you've got a company that's up 18% year-to-date.
+That doesn't even include the dividend,
+which is at another 6%.
+Which is the reason why you want the stock to begin with.
+Totally, and it trades at 9.2 times earnings.
+So there's not any great hope or expectation in it,
+and earnings are expected to grow mid-single digits
+for the next three years.
+And I think those are very reliable earnings,
+which is what I like here.
+So this is a downgrade that I'm just kind of like,
+all right, whatever.
+All right, what about the one to Uber?
+Uber, Uber?
+Research says sell it.
+Yeah. Autonomous vehicle competition
+and a separate concern about mobility bookings growth.
+I mean, this stock,
+back this guy's up year-to-date
+because it obviously has not traded well.
+I mean, just look at the chart.
+Yeah, it's traded horribly.
+I mean, we bought it originally at 22, so we still own it.
+And we've trimmed it a little bit over the years
+when it's gotten too large a position.
+But I actually used it, Scott,
+last week on a CNBC pro pick that I did.
+And I used Uber because it's down 24%.
+And the thesis on that was
+that the fear over autonomous driving
+is wildly overblown.
+These guys are minting $12 billion plus
+in free cash flow a year.
+If there comes a time where they want
+to build up their own autonomous driving fleet,
+they're better positioned than anyone
+because they've got the cash rolling in.
+And unlike the hyperscalers,
+they're not burning up their cash to build out data centers.
+They just get to collect it.
+They get to buy back shares in the meantime.
+You know, EPS growth is supposed to be 64% next year,
+27% the year after that.
+It has a 9.7% free cash flow yield.
+It trades at 14 times earnings right now.
+So I just think like, you know,
+it's the platform that matters.
+They have the best platform undoubtedly.
+If they need an autonomous fleet,
+they can buy it themselves.
+I don't, I don't look at that
+as a long-term competitive threat or problem.
+I look at it as an opportunity.
+Okay.
+You want to do a Zimmer?
+Sure.
+Upgraded.
+Upgraded, yeah.
+Two downgrades and an upgrade.
+Dutch to buy.
+Right.
+City does it.
+And 126 is the price target.
+So hips and knees, right?
+Hips and knees replacement.
+So they've got the demographic wins at their back.
+It's a nice upgrade to $126 a share.
+It's trading at 107 right now.
+It's got a 7.1% free cash flow yield.
+It's up 20% this year, but it's still cheap.
+It trades at 12 times earnings.
+They've got like mid-single-digit earnings growth ahead too.
+But here's another one where there's no,
+there's no negative from AI.
+If anything, AI improves like the way they research
+and the way they develop and the way they run their business.
+So if anything, you know, they're AI-aided
+and it's very reliable earnings
+with the demographic wind at their back.
+Okay.
+We'll take a break.
+Mike Santoli's Market Memo is up next.
+I want to welcome you back
+and give you a news brief that NBC is now reporting.
+And there's Mike Santoli, of course,
+overtime co-anchor.
+Give me a second, Mike.
+I just want to get this news out.
+It's that Senator Josh Hawley
+is set to propose a one-year ban
+on building AI data centers.
+Again, that's according to NBC,
+but certainly now picked up by other news organizations.
+The legislation would ban data centers
+or the upgrading of existing ones
+unless five stipulations are met
+according to what NBC is reporting.
+Those stipulations include covering utility costs,
+compensating landowners,
+holding public forums for local community input,
+publicly disclosing all financial incentives
+and prohibiting non-disclosure agreements.
+So here you may have the first piece
+of actual legislation coming to the floor of the Senate,
+which is obviously control is gonna change hands
+at the beginning of the year,
+but nonetheless, this just goes to where sentiment
+is undoubtedly moving.
+And we'll continue to follow that.
+What's interesting, of course, too,
+we're waiting on the arrivals
+of some of the major CEOs at the White House
+for this afternoon's roundtable on AI.
+And if we see anybody of note that's going to be there,
+we'll try and get you the pictures.
+Our Aiman Javuz is outside the White House as well,
+and we'll do all of that as we see.
+I've got a live picture of the arrivals here
+and keeping my eye on that
+as I bring Mike Santoli back in for your market memo.
+This, I don't wanna move away
+from this story necessarily that quickly, Mike,
+because it just plays into all of the issues
+that are around the AI trade
+as we do move into this new year.
+Yeah, and just hearing about it,
+I mean, the industry would say
+that most underway projects
+probably meet most of those criteria
+that you just laid out there.
+And Omeda recently just said
+they're no longer gonna do these non-disclosure agreements.
+So it feels as if that's sort of a set of
+best practices you'd like to see,
+clearly a bill that's gonna completely choke off
+data center construction probably doesn't
+win the president's signature.
+So I don't know if the market is gonna
+overdo it here in terms of pricing
+the likelihood of this,
+but what's interesting is you've seen
+on even a day-to-day basis,
+sometimes it's the slowdown in AI trade
+that seems to have ascendance.
+And I think that means Microsoft and hyperscalers
+and anybody who would benefit
+from kind of a take a breather type approach,
+and that's at the expense of the weakest part
+of this market, which is the infrastructure
+or hardware maker.
+So we're still, I think, playing that game
+to a degree, figuring out exactly,
+whether we're gonna play the rapid build out
+or the protect us against what happens
+once it's built out trade.
+Yeah, and just to put a button
+on what you said at the outset,
+of course you do have the ability
+of Congress to override a presidential veto.
+And certainly given where sentiment is
+that if there's anything that appears to be bipartisan,
+it's around the issue of data centers
+at least publicly, we're not so sure privately.
+What do you think's riding on Broadcom
+speaking of this afternoon, Mike?
+Yeah, I mean, I think it's,
+I think the market really wants to be validated
+in this idea that the AI semiconductor trade
+has broadened out, that the custom chip business
+is actually where the juice is right now.
+And that would be Broadcom
+as a big beneficiary synopsis we had the CEO on
+yesterday after the close.
+They had a great quarter.
+It's exactly where they're playing too.
+As mentioned earlier, I mean,
+Broadcom's outperformed in video
+over most past time periods, you know, up to five years.
+So it's kind of remarkable.
+And that says that being said,
+NVIDIA did have a bounce today
+and it's all very, very long-term support.
+So I am keeping one eye there to suggest
+maybe you're having enough for now type of moment.
+Who knows if we get the 10Q,
+but it feels as if people want to maneuver
+in the event that in fact,
+that does end up being a little bit of a box check.
+All right, good stuff.
+I'll see you a little bit later.
+Yep.
+Again, as we're going to get the Fed decision
+and of course speak to Jeffrey Gundlach,
+all that going on as well.
+We also have Adobe earnings.
+The results are in overtime.
+We're going to play some options action
+in Chicago on that name next.
+All right, Farmer Jim's Adobe reports in overtime.
+Oliver Renick's watching the options market.
+How should Farmer Jim be feeling about this, Ollie?
+Not great, Scott.
+It's been the poster child of AI disruption and software
+down 60% the past two years.
+Options right now are pointing towards a 9% move
+after today's report.
+More than double the median move the past year.
+Over the past two years,
+the average reaction was bigger,
+but about six of those eight last reports
+led to sell-offs.
+And that's pretty clearly in Trader's minds today,
+it seems, with almost twice as many put trading
+versus calls on big volume.
+More than four and a half times the 30 day average
+options flow in Adobe today.
+The most popular contract to buy has also been bearish.
+The 200 strike puts expiring Friday.
+That's right in the meaty part of the implied move.
+So these are almost $6 contracts
+that need a 7% drop by the weekend to pay off, Scott.
+Okay, Oliver, thank you.
+That's Oliver Renick in Chicago.
+I can confirm to Oliver that I don't feel great
+about Adobe.
+You're right, Oliver.
+I mean, this is, look, I'm gonna do this again for you.
+He can read the room, I mean, he knows.
+Dude, I mean, this stock just is horrible.
+The last 20 quarters, it has outperformed estimates
+on earnings and revenue.
+The last 20 quarters of those 20 quarters,
+15 of them have had a markedly negative response
+after earnings and the day after earnings.
+Look, what are we expecting here?
+10% revenue growth, 15% earnings per share growth,
+the stock trading at eight times.
+When is enough for the selling of this stock?
+I mean, we're still seeing a growing top line
+and operating leverage and buyback of shares,
+but it's beyond frustrating, beyond frustrating.
+Sure, the top line may be growing,
+but where's the growth rate?
+What was the growth rate and what is it now?
+So your point is well-made.
+It is decelerating in its growth
+from roughly 15% a few years ago to now 10% now.
+But I'm simply saying to you, at 10% top line growth,
+15% earnings per share growth quarter,
+this quarter over last year, at eight times,
+I just find it hard to sell this here.
+Now, I've been a fool.
+I've been a fool.
+There's no other way to describe it,
+but I'm gonna continue holding it for now.
+All right, we'll do finals after this break.
+Double lines, Jeffrey Gunlock joins us
+right after Chair Wars finishes his news conference
+as usual, see what he has to say
+about the markets are gonna do from here.
+We'll do finals as well.
+Joe was disappointed I didn't pick-
+But you're a flinching farmer.
+I'm not flinching, and I bought back my Google.
+Joe was disappointed, I didn't name Disney
+as my final trade yesterday, so I do it today.
+Oh, okay.
+Nicely done.
+Amcore, 6% yield, 11 times earnings
+with oil prices down 20%,
+resin comes down and they have huge synergies
+from the berry merger coming up.
+LT.
+My stance on Fed Day is usually not to trade,
+but if I must, equal weight S&P.
+Micron with a 650 stop.
+Okay, up 10%, nice day.
+All right, I'll see you after the Fed, the exchange is now.
+You've been listening to CNBC's
+Halftime Report, the podcast.
+You can always catch us live weekdays at 12 Eastern,
+only on CNBC.
+All opinions expressed by the halftime report participants
+are solely their opinions and do not reflect the opinions
+of CNBC or its parent company or affiliates,
+and may have been previously disseminated by them
+on television, radio, internet, or another medium.
+You should not treat any opinion expressed on this podcast
+as a specific inducement to make a particular investment
+or follow a particular strategy,
+but only as an expression of opinion.
+Such opinions are based upon information
+the halftime report participants consider reliable,
+but neither CNBC nor its affiliates
+and or subsidiaries warrant its completeness or accuracy,
+and it should not be relied upon as such.
+To view the full halftime report disclaimer,
+please visit cnbc.com forward slash halftime report
+disclaimer.
