@@ -1,0 +1,1004 @@
+I'm Scott Wopner and you're listening to CNBC's halftime report, the podcast, the most profitable
+hour of the trading day.
+We record this live weekdays at 12 Eastern.
+Listen in.
+All right, guys.
+Thanks so much.
+Welcome to the halftime report.
+I'm Scott Wopner, front and center this hour, the more volatile market, another wild
+week for stocks wrapping up.
+We discuss and debate it with the investment committee as always.
+Joining me for the hour is Stephen Weiss, Kevin Simpson, Rob Siech and Josh Brown.
+Check the markets, decent day, obviously trying to get a little back from what happened yesterday.
+One of those ugly days that we've had, 10 years down, that's noteworthy, got to figure that
+the turmoil, and I think we would all agree on this, is due to fears that the Fed is
+going to over tighten and that AI is overdone, overspent and overexposed to a drawdown.
+Steve Barclays today says there's little incentive to buy the dip.
+They use the 2018 analog, which many people are pointing to, when you had a really hawkish
+Fed, you had growth slowing, you had a 20% there about equity drawdown.
+This time around, what they say, with the Fed's pain threshold hard to gauge and the
+U.S. economy running hot, it's indeed difficult to see what might entice investors to catch
+a falling knife.
+What do you think?
+I think I agree with that.
+I completely agree with it.
+The primary reason is that you really can't measure what's cheap and what's not cheap,
+because we don't know what's going to happen in terms of data center build-out, obviously
+it's on pause or it's, say, clearly it should be on pause, and other issues that
+impact it, including tighter controls, et cetera.
+But where I find some light, and I'm already in these companies, is a meta alphabet even
+though it's down today.
+An alphabet I do have some concerns about, which is that they continue to lose share.
+When I think of how many times I use Quad versus how many times I use Chrome, it's definitely
+a share issue.
+But in terms of the others, the hyperscalers, they may not be able to spend the CapEx budgets
+they've set aside to spend.
+That remains to be seen.
+Right.
+By the way, Michael Hartnett-Rob at Bank of America says, you got the Fed hikes,
+you got wider tech spreads, that threatens an AI-related credit event until the hyperscalers
+cut CapEx.
+Is that what we're at risk of?
+Because that's another conversation altogether, whereas before it used to be like they better
+not cut CapEx.
+Now I'm wondering if some see them cut CapEx and say, okay, that's actually a smart move
+in this environment.
+It takes a little bit of the perspective boil off of this stew.
+Yes and no, because there's been haves and have-nots, and it looks like the major hyperscalers
+have been continuing to spend, and so that's been supportive of at least parts of the ecosystem.
+I do think you come into an environment where if they did that, some of the weaker marginal
+players, there's going to be a little shake out there.
+You've got to be cautious with what you wish for.
+Already kind of is.
+Right.
+But I think it could exaggerate.
+I think if you take a more balanced view at it and you kind of look at this as a likelihood
+at extending the CapEx cycle, I think that actually creates a healthier environment because
+one of the things that has been pushing the Fed is the massive spend in this space.
+And I think if that starts to decelerate a little bit, maybe that takes a little ease
+off the boil there.
+I think in the year end, though, you've got to be cautious.
+We bought the last dip.
+You got a text from me the morning of 11.20 saying, I thought it was peak pessimism.
+I'm going to step in, and we are going to start buying some of these.
+I still think that could be the level where we see a double bottom, but I'm totally willing
+to acknowledge that the Fed getting more aggressive right at the time we're having
+all these concerns, and you have year-end tax selling, and you probably have some
+earnings cuts coming.
+You could have a set up into year-end that's not as friendly.
+However, what that does is it sows the seeds for 27.
+I think to be a little easier going into that year.
+I think you have all these worries that are ultimately going to clear a little bit.
+Maybe not all of them, but definitely maybe we separate Jensen from the business.
+Is the Fed fear going to separate at some point?
+I think that's going to clear to use your word.
+I don't think in the current state, however, I think it requires the market to sell off
+a good bit.
+I don't think they need to pivot, but I think the rhetoric needs to change.
+Remember, the rhetoric's been pretty hawkish as well.
+No question.
+That's what this is all about.
+Coming off the meeting, coming off the meeting, Kev, there is fear that the Fed
+is going to make a mistake, that the Fed's behind the curve, and that they're going
+to over-tighten conditions which they already say are tight.
+They may not be tight across the board, but they are tight in certain places.
+That's the fear in the market, undoubtedly what's led to some of the big selling that
+we've seen this week.
+Pretty much everything we were hoping for yesterday from an optimistic point of view
+came in the exact opposite.
+We didn't want to see any AI headlines.
+We had N-scale.
+We had Jensen Wong testimony behind closed doors in Congress.
+We had a CPI print that to no surprise wasn't anything that would give the Fed
+a life raft, and then certainly the comments from the Fed, and to whatever extent
+you might put into the dot plots.
+I don't know that you should put too much, but there was definitely a more
+hawkish tone with the expectations of more rate hikes and certainly no pause.
+Going back to the heart net note, just real quick, JP Morgan put out a report
+that I thought was interesting with the big hyperscalers having spent $900
+billion last year and projections of $1.7 trillion next year.
+I thought that was incredible.
+I know it's a forecast, but I found that really surprising, shocking.
+And it goes to your point earlier, some of these companies, if they pull back
+because they're forced to, or they just want to get more fiscally responsible,
+I think the market will reward them, unlike punishing them for not overspending.
+Maybe the first one that comes to mind is meta.
+Whenever they tighten the belt, they seem to be rewarded by the stock market.
+This is, Josh, a sort of perfect, not storm, but mix of concerns for the market.
+It's that the Fed is going to inevitably make an error if they
+haven't already by misreading certain parts of the situation.
+And then, as we said, the end scale news spooked the market.
+There's no question about that as we try and get our arms around both of those
+and how they're going to impact stocks in the months ahead.
+Yeah, the end scale news should spook the market.
+And I think what we're thinking about right now is not all of these projects
+that people are really excited about in the first half of this year
+are going to be viable.
+I think we all knew that.
+We just didn't know which ones, where people had a strong suspicion
+that neoclouds would probably be the most speculative edge of the AI trade.
+And that ended up being a prescient.
+That's exactly how it's playing out.
+And so to Steve's point, who's really set up in an environment
+where capital for these projects becomes more scarce
+and what compute is already built or in the process of being built
+is more valuable.
+It's the Metas, it's the Amazons, I think it's SpaceX.
+And I think certainly it's Alphabet and maybe to a lesser extent
+because it's a more complicated story of Microsoft.
+And that's sort of playing out.
+And the good news is you can buy that basket of Mac 7s at 19 times
+forward earnings.
+This is the lowest valuation you've been able to buy these names from 2018.
+And the S&P is 17 and a half.
+So you're not even really paying up for the best businesses in the market.
+And I don't know what's going to happen with the end scales
+in the core weaves of the world.
+The good news is nobody is forced to have exposure to that part of the market.
+You're definitely feeling it, the pain in semis and in memory.
+If we have less potential buyers,
+you're feeling the pain in the Dell computers and the whole server trade.
+And of course the electrification names and Caterpillar
+and some of the AI driven industrials, they're feeling the pain.
+But a lot of those stocks have had a huge amount of risk come out of them
+just by virtue of the multiple compression.
+And so I sort of like the setup here.
+Look at the sell-off in oil, look at the things
+that are driving the inflation memory prices
+and how they feed through to the cost of a laptop or a phone.
+And then the price of oil, which feeds into everything
+from apparel to food to manufactured goods.
+Like if those things are going to continue to come down,
+that'll give Warsh the opportunity to possibly push off those two rate hikes
+for next year or maybe not even do them at all.
+So I like where we are, I like the setup.
+Doesn't mean I want to like plow into every stock that's down.
+I'm much more focused on the stocks that are holding up well.
+Like the Spotify's and the Live Nations, Cintas Uniform.
+You know, we've got a whole list of stocks that are not part of the AI trade.
+And I think that's where people should be focused.
+You know, you said something interesting, Josh.
+I just wanted to come back on for a moment where you say
+investors aren't forced to have exposure to some of these stocks.
+But the problem with the market is NVIDIA has exposure
+to some of the more acute pain points.
+And I think that's driving sentiment more than anything else.
+Because of end scale.
+I mean, Mizzouho's trading desk today says,
+this is the first real sign that the Bank of NVIDIA
+is officially closed.
+The Wall Street Journal.
+The warning signs flashing red about America's under,
+excuse me, unprecedented bet on AI.
+Wells Fargo, credit risk beginning to translate
+into project delays.
+UBS, AI investment cycle, faces greater near term challenges.
+Right, this is not just, you're correct, of course.
+You don't have to own anything that you don't want to own.
+But if the heart of the entire trade
+has some arteries that are getting a little clogged,
+you got a potential problem.
+That's what the market's worried about, too.
+Yeah, it's more than clogged arteries.
+It's a heart attack.
+NVIDIA is a heart attack.
+And look at the drawdown that we've seen already.
+I know there are people that think it's going to get worse.
+It's going to go to 50.
+They're going to have to restate three years worth of earnings.
+There's going to be a treason.
+Sure, I understand all the bare arguments.
+My point is, we had a massive reversal in momentum
+in the middle of this year.
+All of these chip stocks topped in July.
+NVIDIA was probably the last man standing.
+And now, it's the epicenter of the crisis.
+But my point is, as an investor,
+you don't have to sit there and say, OK,
+is now where I catch the falling knife in NVIDIA, or in AMD,
+or in Dell, or SandDisk.
+Who the hell is telling you you have to play that game?
+I'm not playing that game.
+There are plenty of stocks very far removed
+from the data center trade.
+Some of them are AI beneficiaries, companies
+that are reporting better than expected earnings
+as a result of AI investments.
+Why not focus your attention there?
+So that's the point that I'm making.
+I don't know how long it takes for the core weaves,
+the end scales, for that whole component of this trade
+to work itself out.
+I don't even have those tickers on my screen.
+I don't need to.
+No one else does either.
+You don't want to.
+We do, right there.
+There's one of them.
+Yeah, I mean, look.
+First of all, I'd say that the political landscape
+is changing dramatically.
+That's fair.
+Nobody's mentioned that.
+And that's going to have impact
+on the market because of the uncertainty that's
+going to create, right?
+So are we going to really increase the budget
+through Medicare for all?
+I don't think that's even a possibility,
+but it's going to be a narrative that comes out.
+Data center, is that going to be a complete stop or pause?
+I mean, Senator, you're talking about Senator
+Hawley, a Republican, wants a bill for a one-year pause
+on data center projects.
+Everybody's worried about, oh, the Democrats are taking over.
+Again, if there ever was a bipartisan issue,
+politicians are a lot of things.
+They're not necessarily stupid when
+it comes to understanding where to play the game.
+They know that it's a popular issue right now
+to be against data centers.
+And they want to be identified with it.
+But I'll make two predictions for next year.
+Number one is that I don't think
+Jensen is going to stay through with NVIDIA next year.
+I think that he's going to have to leave.
+You don't think, and you really think that?
+I really think that.
+I really believe it.
+And I believe it's the right move,
+because the security issues, Democrats
+going to come in as they should
+and investigate international security issues and the corruption.
+Let's not go there.
+The other prediction is that the AI trade's
+not going to be revived.
+Because of Jensen right now, even if he stays there,
+he's backstopping well over $1 trillion worth of deals.
+So a lot of the underwriting has been based upon NVIDIA backstopping.
+That's why the Bank of NVIDIA whole thing has even invented.
+He coined by some, I think Josh was
+said the Fed chair of AI.
+So you cannot count on any of those deals right now.
+Number one.
+Number two, you've got others that are in the market.
+We know about AMD.
+We know about Metta.
+We know about Apple.
+We know about Google.
+We know about Broadcom.
+They're all competing and will have chips that are some of them
+competing now.
+So that'll bring down prices.
+So that'll be a good thing.
+But that also will not at NVIDIA's market share.
+And then finally, you've got all the big institution players
+like BlackRock, et cetera, Blackstone.
+And their investors, I'm sure, are pressing them on now,
+particularly Blackstone, which has incredible exposure
+to AI data centers.
+And they're not all that worried either, by the way.
+John Gray was on.
+No, they can't come out and say they're worried
+because they've got so much money there.
+So I think they can.
+I don't think you can believe the hype
+on what's going to get people, has gotten people into office
+and actually how they act when they're in office.
+It's the economy, stupid.
+The reality of it is, is that is
+what's going to drive the decision.
+You start to get a bunch of unhappy people
+because the feds pushed us into a recession.
+The economy's tanking, jobs are tanking.
+You bet your sweet $8 that there is going to be a pivot
+on this and all of a sudden everything that we were worried
+about, the brakes were completely on.
+Well, maybe we should do that.
+That sounds like a good idea.
+That must be why as you look at the power space
+which you've already been invested in.
+And don't forget Caterpillar's name yesterday was crushed.
+You take a look at that, a direct recipient of end scale pain.
+The stock's trying to rebound today,
+but there's your week to date down more than 9%.
+So you bought more Vistra.
+You bought more monolithic power
+and you bought comfort systems.
+So all these are derivatives of that same space, right?
+That have been hit and really focused
+on the ultimate bottleneck of AI needing to come online.
+The stocks are down on financing fears.
+Let's remember their utilities are down on rate fears.
+They're down on news flow that's coming out of Texas.
+I think you're getting these episodes of peak pessimism.
+What I think is while we're waiting for this year to end
+and I do think there's enough noise
+to wait through the year then you can identify places
+where you can take tax losses.
+We sold in Netflix, we'll talk about it later,
+but it was a tax loss sale.
+It's not like we hate the business,
+but we wanna redirect that into areas
+that we have confidence in.
+Tech has re-rated tremendously.
+This whole AI ecosystem has re-rated tremendously.
+And I think there's gonna be some mean reversion next year.
+Well, the debate, that's the debate.
+Yes, it's corrected tremendously to use your word.
+Some make the argument that it's not corrected enough
+that earnings estimates are just,
+they're bound to come down.
+When I talk to companies.
+They're still way too optimistic.
+When I talk to companies,
+yes, we've had a history of company management
+missing price leading the business going down.
+Price of the stocks leading the business going down.
+But when I talk in the private equity communities,
+the investors in this communities,
+which by the way, have to get it right.
+They're not the management teams.
+They have to get it right.
+And they look at the demand for their businesses
+that are servicing this ecosystem.
+Who has to get it right?
+Investors. Investors in these businesses.
+The same people who got it right around software loans?
+And those people?
+By the way, sometimes.
+I mean they have to get it right.
+They have to get it right.
+Otherwise they're gonna be returning capital
+and not raising anything in the future.
+I can promise you,
+they're making discerning decisions
+about the things they're going into.
+They're having intelligent structures.
+We're investors in end scale.
+Right now, privately,
+in the form of a convertible note
+that is completely protected, intelligently designed,
+and unless the company goes tapioca,
+which I don't believe it is,
+we are gonna be fine in that investment.
+I'm certain about it, okay?
+So when I think about this space,
+there are gonna be people that come in
+in the financing of this
+that are maybe not the bank of Nvidia,
+but when you have higher attractive forward returns,
+let me tell you what that does.
+It attracts capital.
+And capital finds the place
+and the build out will take longer.
+The margins will compress,
+but I still think this space grows at an above average rate
+to the rest of the market.
+And when you have a Fed hitting on the brakes
+the way they're hitting on the brakes, God,
+you don't wanna rather own the rest of the market.
+You looked at how these stocks have performed
+when the Fed is talking about raising rates.
+What are the outperformers?
+The AI ecosystem,
+that's what's outperforming in that environment.
+I'll give you another side of that.
+Go ahead.
+Because I own Caterpillar
+and I like the trade that you made,
+but I think it's worth noting
+that the financing doesn't change,
+whether Jensen's in place or not,
+or what happens with the politics.
+So my only concern is that if we see
+interest rates under more pressure,
+the Fed can control the short term rate,
+but they can't control what these businesses
+are paying for capital.
+So a company like EndScale that's under pressure right now,
+think about it, they have this deal from Anthropic.
+I mean, that's a huge opportunity
+and yet they can't attract the financing at the moment.
+Why do you think the financing doesn't change,
+different business?
+I think the financing gets worse
+because of the cost of capital.
+Yeah, I agree to you say it didn't change, I agree.
+Okay.
+I don't think that Jensen helps or hurts it.
+I think it gets worse either way.
+I do think he does, I do think he does.
+Because if you've got a term sheet
+from Jensen saying X
+and their favorable terms,
+because he's got different motivations,
+his motivation is to drive his business.
+So he's not purely a financial investor.
+If you've got the Fed raising rates,
+this is why I think it gets worse.
+Well, he also has a mom and dad looking
+at the credit card bill now.
+Right.
+So he can't just go out and spend money
+at force for will.
+So you feel decent about where Caterpillar is?
+I mean, it got a target cut at JPM today
+to 8.80 from a thousand bucks.
+Well, that'd be wonderful.
+8.80.
+I think the stock's already been cut in half
+from where it was earlier this year.
+All I seem to do every week is come on here
+and talk about stocks that we get stopped out of
+for underperformance.
+We haven't been stopped out of Caterpillar
+and maybe I wish we had,
+but the lesson-
+I tried to stop, yeah.
+It worked, it worked.
+The lesson that I would present
+is that we keep a maximum position size.
+So the whole way up when it got to a thousand,
+we kept trimming, trimming, trimming, trimming.
+Now that it's down,
+I imagine that you'll see us adding to it
+because I do believe in Rob's thesis
+on these ecosystem-adjacent companies
+and it's not just the data center
+that makes Caterpillar a buy at this level.
+I think there's a lot of other things,
+industrial-wise, mining.
+Kevin, how much of the growth for,
+how much of Caterpillar's projected earnings growth
+for 2027 is coming from the data center build-out
+based on what the analysts have been looking at
+during the course of this year
+because I know the earnings estimates for next year
+have actually been rising up until recently.
+Is it like half the growth?
+Is it a third?
+I don't even know.
+19% is from industrial and mining,
+so I have to guess, and I don't know this for fact-checking,
+that it's more than half, Josh, which is scary.
+I don't think we're gonna see a one-year halt
+on data centers.
+If so, I'm totally wrong on this trade
+and I'll have to eat more crow
+and I'll get stopped down a bit.
+I just think that,
+I don't think that this issue
+is going to take a more positive turn
+with the populace of this country anytime soon.
+Agreed.
+Scott, I think that's the key.
+And then, so then what do you do with your portfolio?
+If Scott is right, and I think he is.
+So the answer is, well, okay, here's the thing then.
+All of a sudden, the companies
+that have locked up their supply of compute
+and the companies that are now in a position
+where they are renting compute,
+which is probably gonna be more scarce
+than we thought it would be six months ago
+when private credit was shooting a fire hose of capital
+and anyone with a shovel.
+Okay, so now what is the, I think it's Amazon.
+Give me AMZN really quickly.
+Like the market is telling you,
+look at the stability of this stock
+during the events of the last two or three weeks.
+The market is telling you
+that this is now where you wanna be.
+I'm not saying the stock's been screaming higher,
+but it's literally giving nothing back
+and it's hanging in there fairly close to its 52-week highs.
+Eventually, this is gonna punch through
+because Amazon has the compute.
+I'm sure they'd love more.
+And then, if you tell me we're gonna take
+a double-barrel politically able to spend next year,
+well, guess what happens?
+Free cash flow starts to recuperate
+in Q2 and Q3 and Q4,
+and then maybe the earnings estimates are too low.
+So like, I feel like that's the signal.
+Meta, Amazon, Alphabet, the market is telling you,
+you wanna belong the companies
+that don't have to borrow more money for compute
+and if they can't borrow more money,
+their earnings are gonna look better than we think today.
+I made the statement that I made
+just because how many people did we hear,
+I'm sorry, on this desk, not necessarily all of you,
+but certainly people who funneled through the desk here.
+Oh, just get through the election
+and then everything will be different.
+Well, now you're hearing about cyber attacks
+all the time as well,
+so you expect people who were worried about their power
+and their water bills going up,
+now they're worried about their bank account being ripped, right?
+Bill Gates on the network with Andrew Oswarkin today,
+talking about of cyber attacks,
+quote, there'll be something happening every week.
+Well, that's really gonna calm the-
+Yeah, it's certainly gonna sound like peak is-
+That's really gonna turn people's opinion towards AI.
+Dario Amade is gonna go on 60 Minutes this weekend, by the way.
+And talk to his book.
+And he's speaking to the broadest, most general audience
+that you could find in this country.
+And they're gonna tune in and come away saying,
+I don't trust this crap anymore than I did before.
+So I sit in the board of a red team cyber company,
+red team cyber, test the vulnerability networks,
+what news does.
+And I can tell you business has never been better.
+So that's a good thing.
+The bad thing is, it is destabilizing to the market.
+You still haven't seen the real attack.
+The attack on the airlines was nothing.
+And, you know, or the FAA and they said,
+that was the fault of L3.
+But it's happening more and more.
+These are just tests, getting ready for a big one.
+I don't know when that is.
+I'm not saying it's gonna be tomorrow.
+I'm not gonna say it's gonna be in a year.
+But clearly this is rehearsal.
+And I think if you read, everything comes out on it
+from government sources, they're saying the same thing.
+So, but I want to go back to,
+I'm not saying don't invest in any AI companies.
+I'm saying just be selective.
+I think we could all agree.
+I think we all agree on that.
+I mean, peak media fear, Y2K.
+I remember celebrating New Year's Eve
+when we were having these same conversations.
+And guess what?
+The world didn't end.
+Sure, but that was a binary thing.
+People were worried about a singular date,
+nothing happens or everything went back.
+This is a sliding scale.
+So much better, you want to know why?
+Because we can adjust to it along the way.
+It's not a point in time.
+We can read and react.
+I'm not a raging, I'm saying you gotta pay attention to this.
+I believe in cyber, I believe in security.
+We're investing in it.
+We're doing all the things we should.
+However, I think we seem like peak pessimistic narrative
+around this whole thing.
+And I think a lot of it's priced into the stocks.
+We do have some news crossing on Netflix.
+Alex Sherman, who covers sports
+and money for us, which means this has to do something
+with sports, doesn't it?
+Sure does, Scott.
+Netflix will be the exclusive carrier
+of the 2030 and 2034 World Cup in the United States.
+This is a huge deal for Netflix
+as they just keep increasing their footprint
+into the American sports landscape.
+Netflix will be paying, I'm told,
+about $3.8 billion combined for the 2030
+and the 2034 World Cups.
+Obviously this past World Cup, for any of you watching,
+a huge rating success, but there are some time difference
+concerns for 2030 and 2034, 2030 largely taking place
+in Europe, 2034 in Saudi Arabia.
+Still, just a massive bet by Netflix
+that they will be able to entice US subscribers
+by having them come and subscribe to the service
+if they're not subscribed already to watch the World Cup.
+Now, Fox is already out with a statement.
+FIFA has not made this official yet.
+So this is just based on my reporting,
+but Fox has released an official statement
+already calling out their disappointment
+that the World Cup will be behind a paywall.
+You can see their statement there.
+Obviously Fox is a broadcast station
+and in the statement, Fox was touting,
+look, this last World Cup was such a huge success.
+We had record ratings.
+It is disappointing to have this now pulled away
+from broadcast TV.
+This is an even bigger discussion than just the World Cup
+because Fox will be bidding and in fact,
+trying to renew its NFL rights
+and a likely competitor for those rights
+will be Netflix and of course,
+various other streaming services.
+So this idea of broadcast versus broadband
+is going to be a huge discussion point
+in the entire sports media landscape
+with Netflix arguing that way more people these days
+have a broadband subscription than a digital antenna.
+And so many people already subscribed to Netflix
+that's simply putting the World Cup on Netflix
+even though it's a subscription service
+and not over the air may be more fan-friendly
+than Fox's approach to the last World Cup
+and anyone moving forward
+where there's a variety of different combination of ways.
+That's right, for sure.
+So look, Fox is on cable.
+Cable is a paywall.
+You may have to subscribe to Fox One.
+That's another subscription service.
+And of course, you could do it the old-fashioned way
+which is free, but simply way more people
+watch Netflix these days than watch Fox over the air
+and we're talking about four years from now in 2013.
+I love the way you put it, broadcast versus broadband.
+It's a massive story.
+There's just no other way to say it.
+Alex, thank you.
+That's Alex Sherman.
+You want your Netflix sale back?
+Mr. Siechin?
+I was just gonna say, isn't that great?
+Yeah.
+The perfect time to take a tax-out sale.
+What was that line in airplane?
+Pick the one.
+Stop sniffing blue.
+I am telling you, that is what I was waiting for forever
+to not sell it in the day we sell.
+I don't know if it was the day.
+You bought it.
+You bought it and ticked it.
+I did.
+Josh, let me give me your opinion on this.
+I mean, this is a massive story.
+I'm gonna buy more stock after the show.
+Listen to me.
+Listen to me.
+Netflix is the only company that really could have done this
+because these numbers are huge numbers.
+But the thing that people are not saying enough
+and I'm actually getting frustrated by it.
+Look at what Paramount did to itself.
+It was at $15 billion in total debt.
+Now they did the deal, became Skydance, et cetera.
+They're like $80 billion in debt.
+They couldn't do this deal if they wanted to.
+Take them out of the equation.
+Disney does not make as much money as Netflix makes
+in cash flow from its, they may someday,
+but right now it's not even close.
+I think Netflix makes triple the amount in profit
+that Disney makes from its streamer.
+So really, this is Netflix's game to lose
+and we know the problem with Netflix.
+They had a content problem.
+They were making a lot of cheap stuff
+that people lost interest in.
+They got rid of Bella Bajaria.
+They brought in somebody to focus more
+on the quality of the movies and TV shows.
+But then the other thing they're missing,
+they don't have a lot of IP
+and they needed more live events
+to basically force people to become subscribers
+and not churn out.
+And that's what the sports deals do for them.
+And that's exactly.
+So look, I got analysts cutting the price target today
+before this news came out.
+Yeah, Piper Sandler did.
+I got Robbie Siege.
+Yeah, I got Robbie Siege puking it up below.
+I'm telling you right now, I wanna own more Netflix.
+I wanna be in the Netflix business for 27, 28.
+And this is a company with $17 to $18 billion in debt
+since 2021.
+They've never raised their debt.
+And all they do is find ways to generate more cash flow.
+They're not getting credit for that.
+And I understand why it's competitive business,
+but the truth is this company's $9 billion in cash
+versus $17 billion in debt on the balance sheet.
+And they're gonna do $15.75, according to the street,
+$15.75 billion in free cash flow a year from now.
+I think the stock has just been overly punished
+for the competitive dynamics.
+And I like seeing them go on offense.
+As a long, I like it.
+Are you quite literally going to buy some
+after the show or the end of the day, like you said?
+Yeah, I think I am.
+All right, we're at the highs of the date.
+Give me a real quick comment
+because you own it and then we're gonna bounce.
+But this is your big story.
+I agree with everything Josh said.
+The only thing he forgot to mention
+is what this will do for advertising globally.
+So we've got till 2030 for them
+to just kick up the advertising.
+And that's been a problem almost as bad as content.
+Great move by Netflix.
+Okay.
+So Rob's Netflix sale is not the only move that he has.
+We've got other moves too on the desk.
+We'll do them coming up.
+And we also still have best stocks in the market,
+according to Josh Brown coming up.
+Got all that ahead after this break.
+All right, welcome back.
+You bought Humana.
+I did.
+So you add that to UNH, right?
+I'm adding to UNH.
+Okay, why did you buy this stock?
+You know, I've been looking at it for a number of months.
+You had a new CEO coming a year ago
+and he has done an amazing job turning things around.
+So they've not missed a quarter since he came in.
+Numbers look good.
+I think you're at maximum negativity,
+at least for now anyway, on healthcare.
+And I do think you'll add back
+some Medicare lives and some Medicaid lives.
+Now, of course, it'll get kind of touchy
+when Democrats take over,
+when Bernie Sanders is the last person
+you want has been leading voice on this from any party,
+even though he's independent, he lines with Democrats.
+So there'll be more volatility.
+But overall, if you look out six months,
+look out a year, stocks are very cheap stock.
+You bought more Ab-Vee?
+Our themes moving forward are definitely biotech and pharma.
+This is a stock that was under a lot of pressure
+as to how it would replace Humera.
+It's done so dramatically with SkyRizzy Revoke.
+I love the company and I think that this is a position
+that we're going to own for a long time.
+Another tax loss bounce, a helmet.
+This is also just a missed time purchased during the year.
+We bought it, the stock is up for the year,
+but we bought it at the wrong time,
+rotating out of something else and flowing into year-end
+had a pretty big loss.
+Not a bad company, great aerospace company,
+but the reality of it is there's a lot of taxable gains
+this year with repositioning
+and you got to whittle some of that down.
+You sold a little ADM.
+Yeah, well, it wouldn't be a week
+if I didn't get stopped out of something.
+So ADM, Marcher Daniels was a food play.
+We really liked the numbers, top line, bottom line,
+just using very tight stops here in a volatile market.
+We got stopped out at 66.
+It's down under 63 today.
+We still had a little bit,
+but there's just risk management.
+Frank Holland has a CNBC news update for us.
+What do you got, Frank?
+Good afternoon, Scott.
+President Trump says Russia has agreed
+to a holiday ceasefire in its war with Ukraine.
+In a post on True Social,
+he said he spoke with President Vladimir Putin
+who said Russia would pause hostilities
+from December the 31st through January the 2nd
+and then again from January the 6th to January 8th.
+He says both sides are still considering
+an additional temporary truce from December the 24th
+through the 26th.
+A winning court today for Democratic Senator Mark Kelly
+and his challenge over the Pentagon's attempt
+to punish him for participating in a video
+telling troops to resist illegal orders.
+A federal appeals court found the government
+legally overreached and violated the retired
+Navy captain's First Amendment free speech rights
+when trying to downgrade his rank and his pension.
+And President Trump reportedly invited Israel's
+new prime minister to the White House for talks.
+According to the AP, he extended that invitation
+during a call yesterday with Gotti Eisenachat.
+He was sworn in yesterday after Israel's parliament
+approved a new government in a boat
+that ousted Benjamin Netanyahu.
+Scott, back over to you.
+All right, Frank, thank you.
+Frank Holland, coming up, Josh Brown.
+Has his best stocks in the market coming up
+and a new name that just hit the list.
+Best stocks in the market according to Joshua Brown.
+And a new name has made the list.
+It is what?
+Scott, do you or a loved one suffer
+from bond market volatility?
+On occasion, four out of five Americans
+are currently dealing with this scourge.
+But I have to tell you, there is a solution
+and that solution is TradeWeb, ticker symbol TW.
+This is an institutional bond
+and fixed income trading platform.
+This is not retail.
+This is not the Robin Hood crowd.
+This is where institutions trade bonds every day.
+They trade swaps, they trade ETFs,
+money market products, et cetera.
+And basically, because it's an exchange,
+directionally, it almost doesn't matter.
+What matters is volatility and activity.
+And every time someone places a trade, they get paid.
+That's why the stock is acting so well.
+We're really in the midst of this insane moment
+where if you told me in January the Fed was cutting,
+I would say, I totally get it.
+If you told me they were raising again,
+I'd say, yeah, I kind of understand that too.
+And because nobody knows what's gonna happen
+and every day, a fresh set of headlines
+changes the picture, TradeWeb is absolutely thriving.
+Third quarter revenue grew 15% to $584 million
+while average daily volume rose 22% to 3.2 trillion.
+That's in the quarter.
+Adjusted EBITDA margins for this company are at 54%.
+It has like tech stock level margins
+and it's got explosive growth
+because of what's happening in fixed income.
+So the idea that there's always a bull market somewhere,
+well, there's a bull market in bond market, anxiety,
+and this is the play.
+So we wrote it up as basically a situation
+where traders can use 122 as a very tight stop.
+That's the rising 50-day moving average
+and it's also the November 2nd and 3rd lows.
+A close below there, if you're a swing trader,
+you might say, okay, it's not gonna break out.
+I'll wait for it to reset.
+Investors can use 117, which was the October 28th low
+that sits just below an unfilled gap from October 20th.
+In either case, what I would do here
+is take a half position right now
+and then I want the second half
+as the stock breaks out to a new 52-week high,
+I would use a buy-stop limit order.
+So in case you're in the men's room
+or you're in a meeting, you don't miss it,
+that order would go at 136
+would be officially a stock breaking out.
+At that point in time,
+you'd have a lower cost average than the breakout
+and you could ride it higher with a trailing stop.
+I like this idea.
+Not a lot of people know about this company.
+I know the people on the desk do
+because we're in the institutional business,
+but it's a wake-up call.
+People are making money on bond market volatility.
+All right, take a break.
+We'll come back to Santoli on the other side
+with his market memo.
+Market's commentator and the overtime co-anchor,
+Mike Santoli has his market memo rewriting about.
+Look, I mean, market trying to kind of nurse its wounds
+and escape the week without further pain.
+Nothing today, aside from the fact
+that you're allowing volatility to drain away somewhat,
+is probably gonna change the story of the week.
+I know you can kind of turn yesterday's
+real comprehensive washout upside down
+and say, finally, that's good.
+You have kind of hope escaping the market
+on a short-term basis.
+Whatever you thought about the comeback
+from the November lows,
+you kind of have to reload that story.
+It has to prove itself again
+because you did not get much convincing action.
+There's damage to the trend.
+I do think you're starting to be able to make the case
+that the AI negativity and the looking at the downsides
+has gotten pretty saturated at this point
+or you've rebuilt kind of risk premiums
+in the market for that.
+That might be able to offset what you're getting
+in terms of 3% real yields and treasuries.
+I think that's the game we're playing right now.
+Financial conditions are tighter.
+We know the earning story.
+It has not helped you for six or seven months
+necessarily to be trading on that.
+But now maybe you've had enough of a reset
+but the taper really has to prove it from here.
+All right, I'll see you this afternoon, Michael.
+Thank you.
+Up next, options action.
+Oliver Renick, he's standing by.
+He's got bullish activity today actually
+in one high-flying committee stock.
+He'll tell us which one next.
+All right, Oliver's got options action
+from the Sebo Global Markets in Chicago.
+Mr. Renick, where are you looking today?
+Airlines, Scott crudes down big.
+That means airlines up big.
+The JET's ETF, 9%, 8% right now
+but it's positive again for the year
+and options volume is seven times higher than normal.
+It's about two calls for each put
+with the chunkier trades happening
+in the 31-strike call expiring in June.
+A two-and-a-half dollar bet that the airline ETF
+will rally 13% the next six months.
+There's a lot of action in each airline too.
+Southwest stands out with more than four times
+typical volume and 85% of it in calls.
+A little more now if you look at the dollar amount.
+American Airlines, AAL, also very busy.
+More than twice as many calls
+bought versus puts in that one.
+But for a standout trade, look at Delta.
+Someone there today spent $400,000 plus
+buying more than 1,692-and-a-half strike calls.
+$2.50 each expiring Jan 15th
+needs a 10% rally in Delta
+in about a month to pay off, Scott.
+Oliver, thanks.
+I'll see you later this afternoon as well.
+Oliver Wrennick, Josh Brown, you're in Delta.
+I am.
+I like the stock.
+When you look at what's going on with energy,
+I think it tells most of the story
+because his company's fundamentals have not changed.
+They've been great all year.
+Oil down to 77 is the lowest we've seen since August.
+The House of Representatives voted on a resolution
+to stop the war.
+There's a new prime minister in Israel.
+Maybe that whole thing calms down in any case
+if you're going to own an airline.
+This is the one I like the best.
+All right, we'll do finals after this break.
+All right, we'll see you on closing bell this afternoon.
+Chris Farone, Stephanie Link, Stephanie Aliaga, Jim Bullard too.
+Former St. Louis Fed president.
+Did the Fed make a mistake?
+We'll ask him that very question.
+Josh Brown, your final trade today is what?
+Breakout in progress, new 52-week highs, Spotify.
+Look at this platypus.
+They cannot get it down.
+Robbie.
+Metta is still one of the chiefest names in the space.
+Abby, their two biggest drugs are growing at 20%.
+Can be short Bitcoin.
+All right, I'll see you guys at three o'clock.
+The exchange is now.
+You've been listening to CNBC's
+halftime report, the podcast.
+You can always catch us live weekdays
+at 12 Eastern, only on CNBC.
+All opinions expressed by the halftime report
+participants are solely their opinions
+and do not reflect the opinions of CNBC
+or its parent company or affiliates
+and may have been previously disseminated by them
+on television, radio, internet or another medium.
+You should not treat any opinion expressed on this podcast
+as a specific inducement to make a particular investment
+or follow a particular strategy
+but only as an expression of opinion.
+Such opinions are based upon information
+that halftime report participants consider reliable
+but neither CNBC nor its affiliates
+and or subsidiaries warrant its completeness or accuracy
+and it should not be relied upon as such.
+To view the full halftime report disclaimer
+please visit cnbc.com forward slash halftime report disclaimer.
