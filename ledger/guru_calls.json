@@ -15,6 +15,7 @@
   "0f1S5zeU1oQ",
   "0gockFfU0y0",
   "0lT7rVq3Lc4",
+  "0qUwxARtlTk",
   "0w07vrFPre0",
   "0y2rmiqAxfU",
   "0yxGj6jcTE4",
@@ -103,6 +104,7 @@
   "6JiCk6cVtV0",
   "6QhoxDNCPn4",
   "6bAJl2Sv-38",
+  "6gCzKkrN3VU",
   "6jl_sva-nck",
   "6mA3nuKZ31c",
   "6s97PDNRe8w",
@@ -358,6 +360,7 @@
   "POVK0h1M4M4",
   "PPe7-OPEp_c",
   "PY2ClDNfGWs",
+  "PdpCtSjCcIA",
   "PikwXhsyaSs",
   "PoSbevMKZlA",
   "Pr91CO05Wx0",
@@ -415,6 +418,7 @@
   "UCURRxaO_Bo",
   "UJ59CDS6bD4",
   "UMNFZ089-Lw",
+  "UTnyfksk3DU",
   "U_E75_RJ4zw",
   "U_qTZhaPDZw",
   "UbvtgrDsV5M",
@@ -491,6 +495,7 @@
   "_XEk_4PH02c",
   "_YJ5YwGcmV0",
   "_bP0huIx4z4",
+  "_kdlNTXnDhY",
   "_lH9IeWPQFo",
   "_qCZv_el3J8",
   "_stAmiEmkDo",
@@ -561,6 +566,7 @@
   "f7DvSdweLK0",
   "f8_gYl-u3Bo",
   "fBQ8-WnyRog",
+  "fBr_5luht60",
   "fOMlh1gq33g",
   "fY4cZgqgdPo",
   "fZLqJgYGFOQ",
@@ -680,6 +686,7 @@
   "nWMFp4TcEAA",
   "nXK1cSEbW54",
   "neFi8Y8AE5U",
+  "neWqt6gw-S4",
   "neZVWRIwnnQ",
   "nhk_hwem5UI",
   "ni8gLpkuTPA",
@@ -1228,7 +1235,9 @@
   "7jPhXlSFKCA": 2,
   "JCnJTkBZFYc": 1,
   "6gCzKkrN3VU": 1,
-  "UTnyfksk3DU": 1
+  "UTnyfksk3DU": 1,
+  "S1HZzEmBjc0": 1,
+  "V7dMf_7m_MU": 1
  },
  "calls": [
   {
@@ -45300,6 +45309,10 @@
     "14d": {
      "pct": 18.75,
      "win": false
+    },
+    "21d": {
+     "pct": 0.97,
+     "win": false
     }
    }
   },
@@ -45324,6 +45337,10 @@
     },
     "14d": {
      "pct": 18.75,
+     "win": true
+    },
+    "21d": {
+     "pct": 0.97,
      "win": true
     }
    }
@@ -45350,6 +45367,10 @@
     "14d": {
      "pct": 18.75,
      "win": false
+    },
+    "21d": {
+     "pct": 0.97,
+     "win": false
     }
    }
   },
@@ -45374,6 +45395,10 @@
     },
     "14d": {
      "pct": 18.75,
+     "win": false
+    },
+    "21d": {
+     "pct": 0.97,
      "win": false
     }
    }
@@ -45400,6 +45425,10 @@
     "14d": {
      "pct": 10.58,
      "win": true
+    },
+    "21d": {
+     "pct": 1.59,
+     "win": true
     }
    }
   },
@@ -45424,6 +45453,10 @@
     },
     "14d": {
      "pct": 10.58,
+     "win": true
+    },
+    "21d": {
+     "pct": 1.59,
      "win": true
     }
    }
@@ -45450,6 +45483,10 @@
     "14d": {
      "pct": 10.58,
      "win": true
+    },
+    "21d": {
+     "pct": 1.59,
+     "win": true
     }
    }
   },
@@ -45474,6 +45511,10 @@
     },
     "14d": {
      "pct": 5.55,
+     "win": true
+    },
+    "21d": {
+     "pct": 2.24,
      "win": true
     }
    }
@@ -45500,6 +45541,10 @@
     "14d": {
      "pct": 5.55,
      "win": true
+    },
+    "21d": {
+     "pct": 2.24,
+     "win": true
     }
    }
   },
@@ -45525,6 +45570,10 @@
     "14d": {
      "pct": 7.55,
      "win": true
+    },
+    "21d": {
+     "pct": 5.28,
+     "win": true
     }
    }
   },
@@ -45549,6 +45598,10 @@
     },
     "14d": {
      "pct": 18.75,
+     "win": true
+    },
+    "21d": {
+     "pct": 0.97,
      "win": true
     }
    }
@@ -47137,6 +47190,10 @@
     "7d": {
      "pct": -0.03,
      "win": false
+    },
+    "14d": {
+     "pct": -3.16,
+     "win": false
     }
    }
   },
@@ -47158,6 +47215,10 @@
     "7d": {
      "pct": -0.03,
      "win": true
+    },
+    "14d": {
+     "pct": -3.16,
+     "win": true
     }
    }
   },
@@ -47178,6 +47239,10 @@
    "outcomes": {
     "7d": {
      "pct": -3.32,
+     "win": true
+    },
+    "14d": {
+     "pct": -9.64,
      "win": true
     }
    }
@@ -47494,6 +47559,10 @@
     "7d": {
      "pct": 13.63,
      "win": true
+    },
+    "14d": {
+     "pct": -5.78,
+     "win": false
     }
    }
   },
@@ -47515,6 +47584,10 @@
     "7d": {
      "pct": 13.63,
      "win": true
+    },
+    "14d": {
+     "pct": -5.78,
+     "win": false
     }
    }
   },
@@ -47536,6 +47609,10 @@
     "7d": {
      "pct": 6.39,
      "win": true
+    },
+    "14d": {
+     "pct": -11.39,
+     "win": false
     }
    }
   },
@@ -47557,6 +47634,10 @@
     "7d": {
      "pct": 8.58,
      "win": true
+    },
+    "14d": {
+     "pct": -7.7,
+     "win": false
     }
    }
   },
@@ -47578,6 +47659,10 @@
     "7d": {
      "pct": 8.58,
      "win": true
+    },
+    "14d": {
+     "pct": -7.7,
+     "win": false
     }
    }
   },
@@ -47599,6 +47684,10 @@
     "7d": {
      "pct": 13.63,
      "win": true
+    },
+    "14d": {
+     "pct": -5.78,
+     "win": false
     }
    }
   },
@@ -47767,6 +47856,10 @@
     "7d": {
      "pct": -7.76,
      "win": false
+    },
+    "14d": {
+     "pct": -15.26,
+     "win": false
     }
    }
   },
@@ -47787,6 +47880,10 @@
    "outcomes": {
     "7d": {
      "pct": -7.76,
+     "win": null
+    },
+    "14d": {
+     "pct": -15.26,
      "win": null
     }
    }
@@ -47809,6 +47906,10 @@
     "7d": {
      "pct": 6.27,
      "win": true
+    },
+    "14d": {
+     "pct": -1.0,
+     "win": false
     }
    }
   },
@@ -47829,6 +47930,10 @@
    "outcomes": {
     "7d": {
      "pct": 6.27,
+     "win": null
+    },
+    "14d": {
+     "pct": -1.0,
      "win": null
     }
    }
@@ -47851,6 +47956,10 @@
     "7d": {
      "pct": 12.39,
      "win": true
+    },
+    "14d": {
+     "pct": 16.97,
+     "win": true
     }
    }
   },
@@ -47872,6 +47981,10 @@
     "7d": {
      "pct": 1.93,
      "win": true
+    },
+    "14d": {
+     "pct": -4.79,
+     "win": false
     }
    }
   },
@@ -47893,6 +48006,10 @@
     "7d": {
      "pct": 2.63,
      "win": true
+    },
+    "14d": {
+     "pct": -0.24,
+     "win": false
     }
    }
   },
@@ -47913,6 +48030,10 @@
    "outcomes": {
     "7d": {
      "pct": 2.63,
+     "win": null
+    },
+    "14d": {
+     "pct": -0.24,
      "win": null
     }
    }
@@ -48817,6 +48938,10 @@
     "7d": {
      "pct": 2.66,
      "win": null
+    },
+    "14d": {
+     "pct": -12.71,
+     "win": null
     }
    }
   },
@@ -48838,6 +48963,10 @@
     "7d": {
      "pct": 2.66,
      "win": false
+    },
+    "14d": {
+     "pct": -12.71,
+     "win": true
     }
    }
   },
@@ -48859,6 +48988,10 @@
     "7d": {
      "pct": 2.66,
      "win": false
+    },
+    "14d": {
+     "pct": -12.71,
+     "win": true
     }
    }
   },
@@ -48880,6 +49013,10 @@
     "7d": {
      "pct": 2.66,
      "win": true
+    },
+    "14d": {
+     "pct": -12.71,
+     "win": false
     }
    }
   },
@@ -48901,6 +49038,10 @@
     "7d": {
      "pct": 2.66,
      "win": true
+    },
+    "14d": {
+     "pct": -12.71,
+     "win": false
     }
    }
   },
@@ -48922,6 +49063,10 @@
     "7d": {
      "pct": 2.66,
      "win": true
+    },
+    "14d": {
+     "pct": -12.71,
+     "win": false
     }
    }
   },
@@ -49611,7 +49756,12 @@
    "video_title": "Elon Just Told Tesla Holders The Real Business",
    "date": "2026-12-04",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": -14.97,
+     "win": null
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -49711,7 +49861,12 @@
    "video_title": "#TSLA MAKE-OR-BREAK FRIDAY: $453 OR $389 NEXT WEEK? TODAY'S CLOSE COULD DECIDE #Tesla #daytrading",
    "date": "2026-12-04",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": -14.97,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -49727,7 +49882,12 @@
    "video_title": "#TSLA MAKE-OR-BREAK FRIDAY: $453 OR $389 NEXT WEEK? TODAY'S CLOSE COULD DECIDE #Tesla #daytrading",
    "date": "2026-12-04",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": -14.97,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -49743,7 +49903,12 @@
    "video_title": "#TSLA MAKE-OR-BREAK FRIDAY: $453 OR $389 NEXT WEEK? TODAY'S CLOSE COULD DECIDE #Tesla #daytrading",
    "date": "2026-12-04",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": -14.97,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -49759,7 +49924,12 @@
    "video_title": "#TSLA MAKE-OR-BREAK FRIDAY: $453 OR $389 NEXT WEEK? TODAY'S CLOSE COULD DECIDE #Tesla #daytrading",
    "date": "2026-12-04",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": -14.97,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -51470,6 +51640,438 @@
    "channel": "Wicked Stocks",
    "video_title": "Tesla Stock Price Analysis | Top $TSLA Levels To Watch for December 11th, 2026",
    "date": "2026-12-10",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "neutral",
+   "kind": "opinion",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "horizon_days": null,
+   "quote": "Tesla has developed FSD, which I think part of that, this universal vision coder is is a machine language to allow machines to understand the world in the same way you and I do.",
+   "video_id": "0qUwxARtlTk",
+   "channel": "Brighter with Herbert",
+   "video_title": "SpaceX Hasn't Said A Word About This",
+   "date": "2026-12-12",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "XLK",
+   "direction": "long",
+   "kind": "opinion",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "horizon_days": 180,
+   "quote": "I think the best risk reward right now is to to bet on what's going to drive earnings, which is tech.",
+   "video_id": "6gCzKkrN3VU",
+   "channel": "Fundstrat",
+   "video_title": "Is This Market Correction Almost Over?",
+   "date": "2026-12-11",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "long",
+   "kind": "call",
+   "entry": 352.94,
+   "stop": 345.34,
+   "target": 376.79,
+   "horizon_days": 5,
+   "quote": "Closing above 352.94 is a go long strategy through the rest of the week. If you haven't been bottom picking the mid340s, you're buying a settlement today above 352.94.",
+   "video_id": "PdpCtSjCcIA",
+   "channel": "Wicked Stocks",
+   "video_title": "Tesla Stock Price Analysis | Top $TSLA Levels To Watch for December 14th, 2026",
+   "date": "2026-12-12",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "long",
+   "kind": "call",
+   "entry": 345.34,
+   "stop": null,
+   "target": 397.3,
+   "horizon_days": 14,
+   "quote": "Until then, you can bottom pick this mid340s because this is meaningful near to midterm support. And from here, we can round up yet again into the 420s.",
+   "video_id": "PdpCtSjCcIA",
+   "channel": "Wicked Stocks",
+   "video_title": "Tesla Stock Price Analysis | Top $TSLA Levels To Watch for December 14th, 2026",
+   "date": "2026-12-12",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "long",
+   "kind": "call",
+   "entry": 352.94,
+   "stop": null,
+   "target": 420.17,
+   "horizon_days": 35,
+   "quote": "within a couple of weeks, 39730 to 58 Fibonacci and within 3 to 5 weeks back to 420.17.",
+   "video_id": "PdpCtSjCcIA",
+   "channel": "Wicked Stocks",
+   "video_title": "Tesla Stock Price Analysis | Top $TSLA Levels To Watch for December 14th, 2026",
+   "date": "2026-12-12",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "exit",
+   "kind": "call",
+   "entry": null,
+   "stop": 345.34,
+   "target": 321.71,
+   "horizon_days": 5,
+   "quote": "if we close today below 34534 I think you should exit any long position you have because I do think the very real risk this week is down to low that down to 32171 by Friday's close.",
+   "video_id": "PdpCtSjCcIA",
+   "channel": "Wicked Stocks",
+   "video_title": "Tesla Stock Price Analysis | Top $TSLA Levels To Watch for December 14th, 2026",
+   "date": "2026-12-12",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "short",
+   "kind": "call",
+   "entry": 345.34,
+   "stop": null,
+   "target": 297.38,
+   "horizon_days": 21,
+   "quote": "closing below 34534 is a 2 to 3 week sell signal back to 29738. That is the July low.",
+   "video_id": "PdpCtSjCcIA",
+   "channel": "Wicked Stocks",
+   "video_title": "Tesla Stock Price Analysis | Top $TSLA Levels To Watch for December 14th, 2026",
+   "date": "2026-12-12",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "short",
+   "kind": "call",
+   "entry": 346.78,
+   "stop": null,
+   "target": 269.49,
+   "horizon_days": 60,
+   "quote": "if we close Monday Tuesday below 34534 and we settle out the week itself below 34678 we have a clarified clear sell signal to 26949 within a couple of months",
+   "video_id": "PdpCtSjCcIA",
+   "channel": "Wicked Stocks",
+   "video_title": "Tesla Stock Price Analysis | Top $TSLA Levels To Watch for December 14th, 2026",
+   "date": "2026-12-12",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "MSFT",
+   "direction": "short",
+   "kind": "call",
+   "entry": 453.14,
+   "stop": 453.14,
+   "target": 350.6,
+   "horizon_days": 90,
+   "quote": "I think playing the short side is the way to go here below 45314.",
+   "video_id": "_kdlNTXnDhY",
+   "channel": "Wicked Stocks",
+   "video_title": "MU, META, SPCX: Where Big Opportunities Are Emerging | Wicked Market Leaders",
+   "date": "2026-12-12",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "MSFT",
+   "direction": "long",
+   "kind": "call",
+   "entry": 477.83,
+   "stop": null,
+   "target": null,
+   "horizon_days": null,
+   "quote": "closing above 477.83 last week's high is an outright reversal.",
+   "video_id": "_kdlNTXnDhY",
+   "channel": "Wicked Stocks",
+   "video_title": "MU, META, SPCX: Where Big Opportunities Are Emerging | Wicked Market Leaders",
+   "date": "2026-12-12",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "META",
+   "direction": "long",
+   "kind": "call",
+   "entry": 679.6,
+   "stop": null,
+   "target": 805.45,
+   "horizon_days": 75,
+   "quote": "So being long now above 67960 is the play.",
+   "video_id": "_kdlNTXnDhY",
+   "channel": "Wicked Stocks",
+   "video_title": "MU, META, SPCX: Where Big Opportunities Are Emerging | Wicked Market Leaders",
+   "date": "2026-12-12",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "MU",
+   "direction": "long",
+   "kind": "call",
+   "entry": 527.88,
+   "stop": null,
+   "target": 992.5,
+   "horizon_days": 75,
+   "quote": "527.88 88 is this base if tested still an area to buy into",
+   "video_id": "_kdlNTXnDhY",
+   "channel": "Wicked Stocks",
+   "video_title": "MU, META, SPCX: Where Big Opportunities Are Emerging | Wicked Market Leaders",
+   "date": "2026-12-12",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "MU",
+   "direction": "long",
+   "kind": "call",
+   "entry": 752.3,
+   "stop": null,
+   "target": 992.5,
+   "horizon_days": 35,
+   "quote": "Closing this week above 75230.",
+   "video_id": "_kdlNTXnDhY",
+   "channel": "Wicked Stocks",
+   "video_title": "MU, META, SPCX: Where Big Opportunities Are Emerging | Wicked Market Leaders",
+   "date": "2026-12-12",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "SPCX",
+   "direction": "long",
+   "kind": "call",
+   "entry": 137.34,
+   "stop": 137.34,
+   "target": null,
+   "horizon_days": 35,
+   "quote": "You're long SpaceX expecting the low 180s.",
+   "video_id": "_kdlNTXnDhY",
+   "channel": "Wicked Stocks",
+   "video_title": "MU, META, SPCX: Where Big Opportunities Are Emerging | Wicked Market Leaders",
+   "date": "2026-12-12",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "GOOGL",
+   "direction": "long",
+   "kind": "call",
+   "entry": 252.95,
+   "stop": 252.95,
+   "target": 292.63,
+   "horizon_days": 14,
+   "quote": "you're buying 25295 on weakness or you're buying strength with a settlement above 29263.",
+   "video_id": "_kdlNTXnDhY",
+   "channel": "Wicked Stocks",
+   "video_title": "MU, META, SPCX: Where Big Opportunities Are Emerging | Wicked Market Leaders",
+   "date": "2026-12-12",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "GOOGL",
+   "direction": "long",
+   "kind": "call",
+   "entry": 292.63,
+   "stop": null,
+   "target": 332.57,
+   "horizon_days": 21,
+   "quote": "closing this week above 29263 does set up 33257 by the end of January or sooner.",
+   "video_id": "_kdlNTXnDhY",
+   "channel": "Wicked Stocks",
+   "video_title": "MU, META, SPCX: Where Big Opportunities Are Emerging | Wicked Market Leaders",
+   "date": "2026-12-12",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "AMZN",
+   "direction": "long",
+   "kind": "call",
+   "entry": 239.45,
+   "stop": 239.45,
+   "target": 309.1,
+   "horizon_days": 120,
+   "quote": "it is an area to go long because holding above 23,945",
+   "video_id": "_kdlNTXnDhY",
+   "channel": "Wicked Stocks",
+   "video_title": "MU, META, SPCX: Where Big Opportunities Are Emerging | Wicked Market Leaders",
+   "date": "2026-12-12",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSM",
+   "direction": "long",
+   "kind": "call",
+   "entry": 291.48,
+   "stop": 291.48,
+   "target": null,
+   "horizon_days": 60,
+   "quote": "I do see long-term bottom picking opportunity at 29148.",
+   "video_id": "_kdlNTXnDhY",
+   "channel": "Wicked Stocks",
+   "video_title": "MU, META, SPCX: Where Big Opportunities Are Emerging | Wicked Market Leaders",
+   "date": "2026-12-12",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "PLTR",
+   "direction": "long",
+   "kind": "call",
+   "entry": 184.45,
+   "stop": null,
+   "target": 207.52,
+   "horizon_days": 21,
+   "quote": "if we do close this week above 18445, we're just a few weeks away from reaching this 20752 to 20958 area",
+   "video_id": "_kdlNTXnDhY",
+   "channel": "Wicked Stocks",
+   "video_title": "MU, META, SPCX: Where Big Opportunities Are Emerging | Wicked Market Leaders",
+   "date": "2026-12-12",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "INTC",
+   "direction": "long",
+   "kind": "call",
+   "entry": 60.12,
+   "stop": null,
+   "target": 84.75,
+   "horizon_days": 45,
+   "quote": "in terms of buying Intel now as we move into the first quarter, I think that's signaled with a settlement this week above 60.12.",
+   "video_id": "_kdlNTXnDhY",
+   "channel": "Wicked Stocks",
+   "video_title": "MU, META, SPCX: Where Big Opportunities Are Emerging | Wicked Market Leaders",
+   "date": "2026-12-12",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "INTC",
+   "direction": "short",
+   "kind": "call",
+   "entry": 56.94,
+   "stop": null,
+   "target": 51.28,
+   "horizon_days": 5,
+   "quote": "This area can be sold on a short sale anticipating 5128 for 3 to 5day swing traders.",
+   "video_id": "_kdlNTXnDhY",
+   "channel": "Wicked Stocks",
+   "video_title": "MU, META, SPCX: Where Big Opportunities Are Emerging | Wicked Market Leaders",
+   "date": "2026-12-12",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "AVGO",
+   "direction": "long",
+   "kind": "call",
+   "entry": 353.58,
+   "stop": null,
+   "target": 390.43,
+   "horizon_days": 5,
+   "quote": "Opening above 353.58 does set up 390.43 within 3 to 5 days",
+   "video_id": "_kdlNTXnDhY",
+   "channel": "Wicked Stocks",
+   "video_title": "MU, META, SPCX: Where Big Opportunities Are Emerging | Wicked Market Leaders",
+   "date": "2026-12-12",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "AVGO",
+   "direction": "long",
+   "kind": "call",
+   "entry": 390.43,
+   "stop": null,
+   "target": 495,
+   "horizon_days": 90,
+   "quote": "And if we get that, that is a significant buy signal.",
+   "video_id": "_kdlNTXnDhY",
+   "channel": "Wicked Stocks",
+   "video_title": "MU, META, SPCX: Where Big Opportunities Are Emerging | Wicked Market Leaders",
+   "date": "2026-12-12",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "AMD",
+   "direction": "long",
+   "kind": "opinion",
+   "entry": null,
+   "stop": 387.88,
+   "target": null,
+   "horizon_days": null,
+   "quote": "AMD maintains uh an upward trend framework um through Q1 above 38788.",
+   "video_id": "_kdlNTXnDhY",
+   "channel": "Wicked Stocks",
+   "video_title": "MU, META, SPCX: Where Big Opportunities Are Emerging | Wicked Market Leaders",
+   "date": "2026-12-12",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "GOOGL",
+   "direction": "long",
+   "kind": "call",
+   "entry": 290,
+   "stop": null,
+   "target": 410,
+   "horizon_days": 540,
+   "quote": "I think that basically buying anything under $290 for the next 12 to 24 months is absolutely amazing.",
+   "video_id": "neWqt6gw-S4",
+   "channel": "Traders Helping Traders",
+   "video_title": "Why GOOGL Could Be the Best Buy of 2027",
+   "date": "2026-12-12",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "GOOGL",
+   "direction": "long",
+   "kind": "opinion",
+   "entry": null,
+   "stop": null,
+   "target": 410,
+   "horizon_days": 365,
+   "quote": "if I wanted to own Google and I wanted to own it not for the next couple of weeks, but for the next 6 to 12 months, this is basically one of the best buying opportunities that we are going to get.",
+   "video_id": "neWqt6gw-S4",
+   "channel": "Traders Helping Traders",
+   "video_title": "Why GOOGL Could Be the Best Buy of 2027",
+   "date": "2026-12-12",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "GOOGL",
+   "direction": "neutral",
+   "kind": "opinion",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "horizon_days": null,
+   "quote": "So until we can flip back to a bullish trend and the BX can turn green, much like what we saw here in May of 2025, short-term, there's no reason to be a buyer.",
+   "video_id": "neWqt6gw-S4",
+   "channel": "Traders Helping Traders",
+   "video_title": "Why GOOGL Could Be the Best Buy of 2027",
+   "date": "2026-12-12",
    "affiliated": false,
    "outcomes": {}
   }
