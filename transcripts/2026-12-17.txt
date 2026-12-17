@@ -1,0 +1,1447 @@
+I'm Scott Wapner and you're listening to CNBC's halftime report, the podcast, the most profitable
+hour of the trading day.
+We record this live weekdays at 12 Eastern.
+Listen in.
+You're listening to Halftime Report in Progress.
+Outside of everything, you would say, of course we should do the affiliate rule.
+We wrote the affiliate rule.
+The entire administration agreed with it, published it and put it into effect.
+And the Chinese trade team led by Scott Besant and Ambassador Greer traded that away in exchange
+for the fact that the Chinese said, I'm sending no rare earths to America anymore, right?
+Senator McCormick.
+And if you don't do that in a complex lattice, you don't understand the risk to work.
+Secretary, Senator McCormick.
+Mr. Secretary, it's been a long day already.
+I think I'm the only person on this panel that actually was the under secretary responsible
+for BIS.
+I know the complexity, got a lot of love and respect for the folks at BIS, and I know you.
+I know you're a committed American.
+And I felt personally firsthand at Pennsylvania, the rebuild efforts that you're doing.
+I want to focus specifically, though, on the export or access of our most advanced
+chips to China.
+And we're both business people.
+I just want to outline the facts, as I understand them.
+The president's made clear that on Blackwell chips in particular, no.
+They shouldn't have them.
+They won't get them.
+We're not going to give them access.
+You and your Senate testimony in April said we are not selling or giving access of our most
+advanced chips of Blackwell chips under any circumstance.
+If you look at the facts, though, mega speed and subsidiaries have imported more than 68,000
+Blackwells by November 2025.
+And independent researchers, not the press, multiple independent researchers have concluded
+that hundreds of thousands of NVIDIA Blackwell GPUs have made their way into mainland
+China.
+And of course, if you add the remote access, more than half as Senator Kennedy had said of
+the compute capacity and the AI model support in China is from the video chips.
+And they're reaching entities like the PLA through Alibaba and Tencent and others.
+And then final comment is the State Department cable that we just saw recently, the commentary
+there that, I guess, BIS supported that those finders.
+Sorry, it was BIS's cable.
+They just were marketing it, but it was BIS's cable.
+It said in an, I quote, no export and control enforcement, end of quote, and systemic industrial
+scale diversion.
+So just stepping back, if you look at your statement, the President's statement, aren't
+we as the United States government failing at the goal that the President said, that
+you said, in terms of making sure these most advanced chips don't get in the hands
+of the Chinese and particularly these entities tied to the PLA.
+Smuggling is happening.
+We have 290 law enforcement officials, right?
+We need to put more power on the companies to protect it, right?
+But we need better rules, right?
+We need, we need better rules.
+And the rule needs to be that what I think is that Nvidia or companies like that
+have to put on their software a restriction that it can't go to China or just turns
+it off.
+With the affiliate decision, I want to come to that in a minute, and with the remote access
+decisions up until this point, and we're just smuggling.
+And we now have a situation where the very thing that the President said we shouldn't
+have happened and you said we shouldn't have happened has happened in large degree.
+China has been the beneficiary of these most advanced chips, not in modest exempt,
+but at scale.
+But I wrote, I wrote the affiliate rule, right?
+You know, I wrote the affiliate rule.
+We published it.
+I know, and it was a good rule.
+But do you agree with just the outcome?
+The outcome for us as Americans is that we're more vulnerable than we should be based on
+a series of decisions that were made for a bunch of reasons.
+Well, I think nothing's going to stop some level of smuggling unless the software doesn't
+let the chip done.
+Of course.
+The fact that crooks are going to steal it.
+We have hundreds of thousands.
+Hundreds of thousands of black walls.
+Which the crooks are going to steal.
+Like drugs are going to steal.
+Let me come to the crooks.
+You know that.
+Mr. Secretary, let me come to the crooks.
+So enforcement, I want to go to enforcement for a second.
+I noticed that your enforcement investigations or visits have gone up, which was two.
+Way up.
+The indictment's way up.
+The penalty's way up.
+I think 2000 in 2026.
+Of those 2000, how many of the findings on the onsite investigations were unfavorable?
+Do you have numbers on that where the unfavorable is going up?
+Way up.
+Okay.
+If that's the case, go back to the entity list.
+I want to come to the affiliates part, but why isn't the entity list growing?
+So you've got investigations going up and you've got, I think the number was seven new
+entities going on.
+Is it this interagency process that's not putting what are potential bad guys on the
+list?
+Why is that happening?
+So we said more than 100 is informed letters, right?
+So that's again another private entity list kind of thing.
+KYC is informed letters.
+And on the list was left to the trade team to decide because they were interfacing with
+China and they chose not to put people on the list.
+Okay, fair enough.
+But I'm not even trying to assign blame.
+I'm just trying to say the result of that is we're more vulnerable.
+And the same is true.
+The result of that is we had a good relationship with China.
+You might say we're more vulnerable, but because we didn't put names on the list.
+Well, they have more.
+The overall scheme was made a decision by the trade.
+It is beautiful.
+Not us.
+I'm not saying who made the decision.
+It's indisputable.
+They have hundreds of thousands of the Blackwell chips as a result of these decisions.
+And the third point is the affiliate rule.
+You and I talked about this.
+Let's say the point that Senator Moreno made.
+You've got a thousand Chinese entities on the entity list.
+If there's 20,000, say 10,000 affiliates, it's basically insignificant.
+The 1,000 on the entity list don't matter if any entity can have affiliates.
+You agree with that?
+I do.
+The entity list without the affiliate clause is really ineffective, right?
+It's ineffective.
+So we've listened to everybody say, put Megaspeed on the list.
+Put Megaspeed on the list.
+You realize a corporate lawyer could call it MS, and they would still be there.
+But then the point is we're just worried about the national security of America.
+The entity list without the affiliate list is a big deal.
+It's ineffective.
+When the president or Secretary Besin or others made that decision, were they aware of the
+consequences of that decision in terms of leaving that?
+I think they put it in the whole lattice of the relationship, and I was not in the room
+when that happened.
+Mr. Secretary, I have one more question.
+May I ask one more question, Senator?
+Certainly.
+I'll be very brief.
+And I want to give you the chance.
+A number of suggestions were made here about the benefit to your firm or the benefit
+to your family of NVIDIA and your position in commerce.
+I just want to give you the opportunity to answer that question as a final question.
+Do you know of any situation where your firm or your family got any beneficial financial
+benefit from your position in the government or your association with NVIDIA?
+Is there any situation you know of where there is any benefit to your family?
+Absolutely not.
+Absolutely not.
+And each action that I've taken, if you actually judge them against NVIDIA, I block
+the H20, and I blocked the free sale of the H200, which he was hoping to sell without
+restriction by putting that license on it.
+He wrote me a text saying $40 billion gone.
+So we took actions that he did not want.
+And so I would say he was no fan of my actions.
+In lieu of closing comments, the Ranking Member will ask a final six minutes' worth
+of questions, and I will do the same.
+But thank you very much, Mr.
+Chairman. I just want to reiterate something important that the chairman said right
+at the beginning, and that is that Republicans and Democrats on this committee
+are trying to get the bottom of a massive national security scandal.
+And it is a massive scandal because under your watch, China's military
+got its hands on billions of dollars' worth of advanced chips.
+And that puts our security at risk.
+So I have a question, Secretary Lutnick, and I just like to clarify this.
+Yes or no.
+Do you agree that the Department of Commerce is the primary federal agency
+responsible for managing export controls?
+With respect to China, the President of the United States,
+the President of the United States said the China trade team led by Secretary
+Besant would be charge of China export control policy.
+And I am an implementer.
+He was in charge and ambassador degree or charge of export control policy
+given to them directly by the United States.
+Many, many words, but you can't add up just what the law itself says
+that commerce is the primary agency responsible.
+And the reason I'm asking that was shown just in the answer you gave.
+We've been sitting here for nearly three hours.
+We have asked you questions about what you have been doing because this
+investigation, we got to get people in here, see what each one of them has been
+doing, what have you been doing in your job over the last two years?
+And your response has been to whine and complain.
+You've said that the questions are mean.
+You've pointed out fingers at everyone else in the administration,
+including President Trump, saying they are all responsible for your failures.
+You even said, quote, the fact that you're blaming me for it seems patently unfair.
+But here's what you did.
+You did.
+You delayed the affiliates rule, cracking down on Chinese subsidiaries,
+trying to get chips.
+And here's what you told Senator Tillis and Secretary Ricketts was responsible.
+You said the trade team, which is made up of Secretary Besson and Ambassador Greer.
+You delayed putting mega speed on the government's blacklist for months.
+Secretary Besson said so himself, but you told me that Besson was wrong.
+You authorized the sale of advanced H 200 chips to China.
+You told Secretary Tillis that this was something, quote, the president was
+positive for you also said the departments of defense and energy, quote, also
+approved the licenses.
+You told Senator Cortez Masto in reference to your approving H 200 licenses for
+all four companies on the Pentagon's Chinese military list, that the Pentagon,
+quote, saw the license.
+We work together as a team.
+And you said the State Department was touting your department's work to crack
+down on chip smuggling to China, when in fact the State Department's own cable
+warned, quote, no US export control enforcement, no fear.
+So obviously it's inconsistent.
+So let me ask you a second question.
+You keep saying that the administration works as a team.
+Are you on that team?
+Are you responsible for anything that that team does?
+Or do you just sit at the kitty table?
+With respect to Chinese export, China related export control policy.
+I'm a coordinator and implementer.
+The president of the United States run the hostess, the president runs it
+and the trade team makes decisions.
+They chose and you provide the refreshments.
+I'm a coordinating member of the team.
+I did the Taiwan deal.
+I did the Japan deal.
+I did the Korea deal.
+I did the Europe deal.
+I did the UK deal.
+So if it turns out the trade deal is run by the trade team, it was given
+to them by President Trump at the end of April 20, 25, and I support them.
+And they've done a job.
+So that's the problem we've got today.
+Your testimony today under oath has blamed the president, blamed
+Secretary Besant, blamed Secretary Rubio, blamed Secretary Hegseth and has
+blamed Ambassador Gru.
+I want to know if you have any responsibility for the fact that we
+have seen industrial scale, advanced chip diversion to China.
+Not everybody else.
+We're here to ask you those questions, the commerce secretary.
+And whether or not you just sit around your office while other people
+do your job for you.
+You seem incredibly ignorant about what your own agency is responsible
+for and what it is doing, particularly on national security.
+You testified today that at best you sat around waiting for someone else
+to suggest putting mega speed on the blacklist for chip sales.
+About 10 different senators have told you that Nvidia's private decision
+not to sell chips to mega speed is completely different from the
+commerce department doing its job and blocking any chip sales to mega
+speed under criminal penalties.
+But over and over, you keep repeating the same lie that the commerce
+department has no responsibility to enforce the law.
+If you get a pinky promise from a CEO, not to let these chips go to China.
+I just want to say, do you think it is really acceptable for the Secretary
+of Commerce to have no idea how the export control laws work
+and to have no idea whether his own agency is enforcing that law in the
+middle of the biggest national security scandal in decades?
+I agree with Secretary Kennedy.
+You seem to be a liability to our national security.
+And I do not understand why you are still Secretary of Commerce.
+I am very glad this is an ongoing investigation.
+The entity list is one company in one name and it's ineffective.
+So any company can just create another entity and another entity and another
+entity and a corporate lawyer can do it in five minutes.
+And the answer is, Nvidia must enforce its own rules.
+The entity list needs to have a billion laws.
+Nvidia does not have the legal responsibility you do.
+And if you're telling me it is too hard for you, if this job is too hard
+for you, why don't you move over and let somebody take the job and do it?
+That's just false.
+Many members of this committee have raised valid points about the consequences
+of suspending the affiliates rule.
+You've talked about it, I think more than half the committees talked
+about the importance of the affiliates rule.
+I frankly share their concerns.
+Had this rule been in place from the beginning, we could have prevented
+smuggling through these web of shell companies.
+Following this hearing, I will introduce legislation to codify
+and enforce the affiliates rule alongside stronger know your customer requirements.
+This is a straightforward way to address a widespread smuggling challenge.
+Building on a measure the administration has already used.
+I invite my fellow committee members to join me in co-sponsoring this legislation.
+Second point I'd make is our chairman of the Intel committee,
+Senator Tom Cotton, has sent you several, several letters with no response.
+I would encourage you to communicate with our head of our Intel.
+Hearings are for sharing information.
+Documents and depositions are for uncovering information.
+What is clear today, this committee needs all relevant documents from you, Mr.
+Secretary, as it relates to your personal devices, your official phone,
+any text, emails, any information that you have disseminated about NVIDIA,
+about just smuggling, we need all relevant information.
+We also need, frankly, from my perspective, to hear from Secretary Bassett.
+And I believe that we need to hear from Ambassador Greer as well.
+We talked earlier about sending letters out to the NVIDIA board.
+We sent letters to Mr.
+Teeter, we have sent letters to Mr.
+Kessler, I am now going to joint author a letter to Secretary
+Bassett and frankly, Ambassador Jameson Greer to have them come before the
+committee as well.
+I think the more information we have, the easier we are to piece together
+this very important issue that really has put our national defense in a
+quagmire pit from this committee's perspective.
+I think that would be incredibly helpful for us to do so.
+My final thoughts are simply this, thank you for coming.
+I think this has been an illuminating conversation and hearing about the
+importance of our national security.
+I'm not sure that many of us are completely confident that we have all
+the information, frankly, I'm very confident that we don't have all the
+information and that's why there will be follow on questions that will
+be prepared, sent to you.
+We'll need all those questions from our committee members submitted by noon.
+Christmas Eve, Secretary will have, unfortunately for our members, we'll
+have to continue to work.
+That's what we get paid to do.
+The Secretary will have 45 days from when we receive all those letters
+in questions for the record to respond to those.
+When I adjourned this hearing, Capitol Police have requested that the
+audience remain in their seats until the Secretary adjourns.
+So stay where you are, let the Secretary and his folks leave the room
+and then after the Secretary has left, the rest of us or the rest of you
+all will be able to adjourn.
+With that, this committee is adjourned.
+Okay, the Commerce Secretary defending his and his department's role today in
+the NVIDIA chip smuggling scandal.
+Welcome to the halftime report.
+I'm Scott Wopner.
+It was a hearing that was at times defiant, fiery exchange, several of
+them in fact with Senator Warren and other with Senator Kennedy and
+others, Secretary Lutnick calling every critical media report about him
+or his agency, quote, fake news reports that in many ways took
+this story from the shadows into the spotlight stories with multiple
+sources from multiple news outlets, all reporting key details of this
+still as you can clearly tell developing story.
+He also said Treasury Secretary Scott Besant was quote wrong when
+he claimed on this very network that Secretary Lutnick delayed
+adding mega speed to the ban list.
+I never stopped anyone from being on the list.
+He said he tried to suggest others were responsible for China trade
+and the export policy Ambassador Greer, the trade representative,
+Secretary Besant himself.
+Our Megan Cassella is on the hill with more.
+You're in the skybox watching all this.
+What's your big takeaway?
+Absolutely, Scott.
+You can see things wrapping up still just behind me.
+Now you hit a lot of the high points there.
+One of the biggest pieces of news, in my opinion, came right at
+the start of this hearing when Secretary Lutnick says that he
+believes that Alice Wong and her associates sometimes introduced as
+her husband, Kang Wei, that they will be indicted.
+He believes very, very soon.
+Major news for him to say that and also highly unprecedented for
+a government official to preview an indictment like that,
+especially given that that would be the Justice Department's
+purview and not the Commerce Department's.
+He was pushed on this several times by multiple senators.
+He emphasized that it was his expectation.
+He appeared to say he had gotten clearance to say that
+not that he had any specific information that it was coming,
+but that he believes it will be coming very, very soon.
+Democratic Senator speaking with CNBC in the hallway,
+did say they thought this was toothless, really sort of too
+little too late.
+Lutnick trying to cover himself here by saying that more was
+coming, especially since Alice Wong is expected, is believed
+to be in China and would not then be extradited to the
+United States.
+But overall, Scott, the biggest theme here was absolutely
+the shifting of blame.
+Secretary Lutnick repeatedly said that the trade team,
+he named Secretary Besant and Ambassador Greer as the ones
+who would have made the decision to put China on the
+entity list and that they didn't.
+He said several times he's simply a coordinator of that
+policy, but they weren't the only ones that he blamed.
+He spoke about the State Department.
+He said President Trump supported some moves.
+He spoke about career staff at BIS that were reviewing
+things, so always shifting blame in that way.
+Senator Kevin Kramer in the hallway at one point said,
+I think he did a pretty good job of defending himself.
+And Scott, the other piece here is that he says also
+that because NVIDIA had put mega speed on its stop
+ship list that that was part of the reason why commerce
+did not put it on the entity list sooner.
+This is going to get a lot more attention and it got a lot
+of attention in today's hearing because senators
+repeatedly disputed that and said it is, of course,
+much more aggressive if commerce were to do this
+because it impacts other companies, it impacts
+intermediaries and it would carry the weight of the law.
+Then finally, Scott, it's very clear that we're just
+at the beginning of this, Senator Tim Scott saying so,
+right at there at the end.
+But during the hearing, we saw letters put out from
+Senator Scott and Senator Warren requesting much more
+public testimony.
+They're hoping in January from NVIDIA's General
+Counsel, Tim Teeter from the BIS undersecretary,
+Jeff Kessler, as well as four members of the board,
+including the chairman, Harvey Jones.
+And as he announced at the end, they're also going
+to call on the Treasury Secretary and the trade
+representative to testify as well.
+So much more, much more to come, Scott.
+This story goes on.
+Megan Cassella, thank you so much for your
+reporting today.
+Seema Modi is covering the NVIDIA angle of all this,
+a stock that's having a big day, a commerce secretary
+who said, quote, I don't believe Jensen Wong knew
+mega speed with smuggling chips.
+I don't think he should be indicted, but we also
+heard at times the secretary trying to distance
+himself from Mr.
+Wong. That's exactly right, Scott.
+Secretary Lutnick largely defending NVIDIA and CEO
+Jensen Wong, saying Wong does not present a national
+security risk.
+And to your point, also saying he does not think
+Wong should be indicted, but there were limitations
+on how far Lutnick would go to defend Wong in
+conversation with Senator Banks.
+Lutnick saying that in terms of whether Jensen
+Wong should be investigated, Lutnick responding
+sure and whether NVIDIA CEO was in on it.
+That is working with Alice Wong to divert
+ships to China.
+Lutnick saying that I truly don't know.
+Lutnick also detailing conversations that he
+had with Jensen Wong over text message and
+acknowledging the fact that Jensen Wong did not
+like export licenses and those laws in place
+saying I would tell you I got a text from Jensen
+Wong that said $40 billion of sales have gone
+because of your licenses.
+So that will be really fascinating, especially
+once Lutnick releases communications he's
+had with Jensen Wong and what those
+communications tell us about how much Jensen
+Wong was pushing for favorable export laws and
+whether he injected China in those
+conversations with the head of the
+Commerce Department.
+Scott, now these these conversations will
+continue to Senate Banking Committee did send a
+letter asking for testimony from NVIDIA's
+General Counsel Tim Teeter, a few board members
+of NVIDIA that have oversight of national
+security as well as the chair Harvey
+Jones.
+So that just tells you this saga and
+this investigation into understanding how
+these chips were smuggled into China that
+continues into 2027.
+I would say just taking a step back and
+looking at the timeline that was presented
+by Lutnick on mega speed that largely
+is in line with what Jensen Wong
+provided in front of Congress two weeks
+ago and that's perhaps why the stock is
+moving in a bit of a credibility
+credibility boost here for Jensen Wong.
+OK, Seema Modi.
+Thank you very much for that.
+You can see NVIDIA shares up some 10 percent.
+We'll continue to follow that story.
+The committee is here.
+I've got many NVIDIA owners on this
+desk today. Josh Brown owns the stock.
+Bill Baruch does Jim Laventhal as well.
+Malcolm Ethridge recently sold it,
+but we'll kick this around.
+Stock was down about 50 percent in
+some 50 days getting a much needed
+rebound. Your thoughts as we take in
+this hearing. Think about what might come
+next for not only Mr. Wong, the company,
+the secretary, but also the stock.
+Scott completely exonerated.
+As you could see, I don't I don't think
+that the stock is pricing in anything
+other than no new shoe drop today,
+right? Like that would be my take.
+The statement comes out.
+People get a sense of, all right,
+Lutnick's not going to flip the hat
+around and go after Jensen to save
+himself and no new revelations coming
+out, at least in the prepared statement.
+I thought Howard Lutnick handled
+himself pretty well.
+Quite frankly, it's not an easy thing
+to do. I would say if Jensen was
+a four, Lutnick was an eight or nine,
+and that's why he got the bounce in the stock.
+I don't know if it lasts beyond today.
+I'd love if it would.
+You still have a company that the sales
+for next year are an open question
+on the street. Are we going to see
+people start taking numbers down
+because the level of scrutiny
+on sales into Asia and remote data
+centers and all of the different
+things that were talked about.
+I think that's more likely than anyone
+taking numbers up.
+And so I wouldn't look at this and say,
+all right, the nightmare is over.
+Let's get back to NVIDIA being a
+market leader.
+I just don't think we're going
+to get that sort of an all clear.
+Let me add one detail to what you're
+saying, Josh, which is that the stock
+was up 5% in the pre-market
+at 6.30 this morning before Lutnick
+even appeared at the capitol.
+So yeah, it's up 10% now and
+probably some of that was Lutnick's
+seeming exoneration of Mr. Wong.
+But it was up before then.
+And I think there may be a little
+bit more to this than just the
+testimony today.
+The G20 just finished.
+There's talks about the China
+trade truce being extended.
+There's talks about Trump and
+President Xi talking about
+chip sales.
+So there might be something a
+little bit fundamental underneath
+the testimony.
+I do want to make one comment
+on the testimony for all of us
+as investors.
+You just saw a preview of what
+2027 is going to be like.
+There are going to be, to use
+your words, Scott, fiery debate
+in front of Congress from many,
+many of the executive branch
+of the government.
+Maybe you could also say that
+the stock bounces due to
+nothing more than a stock that
+got hammered too much
+and the market itself is
+bouncing.
+So this would, as well,
+or the fact that the stock was
+trading at its lowest forward
+P.E. since 2002.
+Yeah.
+Yeah, I mean it was a
+trade at eight.
+I mean the average multiple is
+33.
+Take a step back.
+The moat of the business is
+there.
+The software is there.
+The tech is there.
+The company has 235 billion
+and buybacks authorized.
+The free cash flow nearly
+doubled last quarter
+and it's expected to do so
+over the next 12 months.
+I think there's some great
+statistics to lean on.
+The order book, 12 to 36
+months of solid growth
+is very probable.
+But when you take a step back,
+what does the company need to
+do?
+It needs to regain the trust.
+And I think, you know,
+Josh, you said something there
+it's not going to be the
+staple that it was
+within portfolios.
+The new legit operators
+need to join the board.
+We need to see a real effort
+to maintain
+an evidence of maintaining
+compliance on their exports.
+Those things need to come
+into place and the company
+needs to prove that in order
+to regain the trust.
+But again, within that,
+the moat, I can't emphasize
+enough, the moat from the
+software and the tech is there.
+The growth is there.
+And then as Jim also,
+you talked about,
+trying to trade truths
+and other things that are
+also propelling tech higher
+right now.
+And I like the way the setup
+really looks.
+Don't you think?
+Just real quick, though,
+don't you think the deeper
+issue has nothing to do with
+what was talked about today?
+Export controls,
+the deeper issue is about
+the entirety of the AI trade.
+Because again, as I pointed out,
+Nvidia was in a 50% drawdown,
+but so was Dell.
+And Michael Dell is not
+testifying anywhere.
+So I almost feel like,
+all right, great.
+Jensen's not going to get
+indicted or be accused
+of working with China.
+Or OK, that obviously helps
+the stock.
+But all of these other
+question marks around the
+neoclouds and the financing
+and the actual demand
+and the competition
+from chips coming out
+of the hyperscale, like none
+of that goes away,
+which is why I'm hesitant
+to be like, all right,
+that was awesome.
+We bottomed.
+You know what I mean?
+Like that's to me the deeper
+issue and we didn't resolve
+any of it today.
+I'll let you address that
+in a minute.
+I want to get back to Megan
+though, on the hill with
+more Megan.
+Scott, we just heard
+from Attorney General Todd
+Blanche making some news
+around Commerce Secretary
+Lutnik's assertion
+that he said he believed
+that Alice Swong would be
+indicted very soon.
+Blanche was speaking
+to a reporter roundtable
+that included our colleagues
+from MSNOW.
+He declined to comment
+on that specific assertion.
+But he said that he didn't
+authorize anyone
+to discuss potential DOJ
+charges.
+He also declined to say
+that the company and its
+CEO, meaning NVIDIA,
+with regard to potential
+chip diversion to China,
+he declined to say
+that there was no national
+security risk there.
+The quote here, he says,
+I haven't said there is no
+national security problem
+here.
+I don't think anybody
+should say that.
+He also went on to say
+that he was not ruling out
+that investigators could
+find evidence of criminal
+conduct by Jensen Huang
+or any other NVIDIA employees.
+He said, quote, if we learn
+that an NVIDIA employee,
+whether it's Jensen Huang
+or a low-level trader,
+violated the export laws,
+they will be indicted.
+So Scott, not getting
+into the news here
+that Secretary Lutnik had
+made about Alice Swong's
+pending indictment, but
+also very clear
+that there is much more to come
+with in regards to an NVIDIA
+investigation and that
+indictments could be merited
+there if there is criminal
+wrongdoing found.
+Scott.
+The AG aside and this
+reporting to the side
+for a moment, based
+on your own observations
+and your experience,
+it's rather extraordinary
+in and of itself
+that you have two
+of the highest-profile
+cabinet members,
+Secretaries Lutnik
+and Besant, now publicly
+blaming each other
+for various parts of this scandal.
+Absolutely.
+They are pointing their fingers
+at each other.
+We expect to hear
+from Secretary Besant
+and Ambassador Greer
+at some point.
+Both are public figures.
+We often see them on TV networks.
+We expect now to see them
+before senators as well,
+even if we have to wait
+until January for that.
+So they will make their side
+of the story known.
+And it's made all the more
+remarkable, Scott,
+because there had been
+reporting in the lead-up
+to this hearing.
+Of course, that Secretary Lutnik
+was calling around
+to Republican senators
+and beginning to preview
+this argument of pointing the blame
+at Secretary Besant.
+But we'd also seen reporting
+that the White House didn't like
+this sort of circular firing squad
+going on,
+that Stephen Miller,
+the White House Chief of Staff,
+had asked Secretary Lutnik
+to sort of stand down on that.
+And based on the opening statement
+from Secretary Lutnik today,
+we had thought
+that he was going to focus more
+on his own record,
+on enforcement at the department,
+on what he saw as victories
+throughout the Commerce Department.
+And he had sort of previewed that
+in social media posts
+throughout the week as well.
+Very clearly,
+that didn't happen at this hearing.
+It seemed like right at the start,
+maybe he was going to lean that way.
+But as soon as the questions
+started getting tough,
+as soon as there started
+being more fireworks from the senators,
+we saw Lutnik very quickly
+start shifting the blame.
+At one point, about two hours
+into the hearing,
+I just searched in our running transcript
+how many times had he said the word
+trade team, or the phrase trade team.
+And it was about 30 at that point.
+I don't know the final running tally,
+but it was obviously where he wanted
+all of the senators
+and everybody else to be focused.
+Okay, Megan, thank you.
+And you'll let us know if you have anything else.
+Megan Cassella, down in the hearing room,
+just above it.
+I'll let you address the issue
+that Josh brought up,
+whether you believe in this or not,
+the AI trade at large
+is certainly under indictment itself.
+Yeah, I mean, Josh has made a great point.
+NVIDIA is not the only name down 50%.
+NVIDIA is at the forefront
+and it's a black, swanish type event
+around NVIDIA
+that's causing this sort of
+de-leverage with an AI,
+questioning the AI super cycle.
+If you take a step back,
+and you look back to last Thursday,
+every single major index was down more than 3%.
+That starts to talk about capitulation to me.
+I mean, I think it starts to scream capitulation.
+If you look at it as well,
+everything this market has thrown at it,
+not just the de-leveraging of AI,
+but the hawkish Fed,
+the midterm elections that were a surprise
+also had went to AI.
+I have to start looking for signals
+of when is their seller's exhaustion,
+not only the selling exhaustion in technology,
+but when are we going to start to see
+the buyers show up in technology?
+The S&P made it a slight new low,
+a little bit of a double bottom earlier in the week.
+Well, I'll show you that chart
+because I wanted to get there anyway,
+as I let Malcolm get into the conversation too.
+I mean, some are pointing to what they say
+is a double bottom in the stock market.
+Do we have that?
+Because I wanted to show that to folks
+who suggest that the selling's running out of steam.
+Now, I don't know if this is what's happening today.
+There it is, thank you.
+Representative enough, the bullishness
+and the thrust in the market that's higher today
+is good enough to back what some say that chart suggests.
+Malcolm, I'll let you, of course, if it holds,
+but I'll let you address where you think this market
+is after now some follow through
+and significant follow through from yesterday.
+I think realistically what we're trying to determine,
+well, one, can we separate the company in Bidia
+and everything else that's surrounding it
+at the moment that will probably continue
+to surround it for a while,
+can we separate that from the broader AI trade?
+Up to this point, it has been the bellwether
+for the trade itself,
+and so we've been able to look directly at NVIDIA
+and say, well, as Jensen and NVIDIA go,
+so goes the rest of it.
+I'm not so confident that the answer is yes,
+but we're gonna all find out together.
+The more important thing that we're watching right now
+and part of the reason that we've been watching
+this sort of slow motion car crash in the markets
+the last few weeks is because investors,
+we all know as observers of this
+who have seen these kinds of trends in the past,
+the way that this ends is with us
+overbuilding one way or another.
+It's a question of have we gotten close enough
+to overbuilt now at this point
+where it's time to start pulling back on these stocks
+that we own because we expect that the hyperscalers
+who are doing the spending are likely to start
+to bring down those capex expectations
+in the second half of next year,
+or can we reasonably assume that those numbers
+are gonna stay the same or increase
+in the back half of next year
+and that's the decision that we're trying to make.
+That's really where the AI trade is,
+you're on one side or the other.
+All right, well, you're gonna find out
+maybe what side the market's on tonight
+when Micron reports, right?
+Thank you very much for the timing of that.
+Stock's currently under five times.
+It's down 36-ish percent from its highs,
+having another nice day.
+Again, yesterday was strong too.
+What do you think about this stock as you own it?
+And Jimmy, I'll hear from you two.
+Yeah, this is a name I've loved for a long time
+and the story has evolved terrifically.
+I mean, they've cut out the cyclical part of their business.
+I mean, and they've really leaned into
+that the providing the hyperscalers,
+the high bandwidth memory,
+they have unlocked the buybacks here
+because there was a restriction on the buybacks
+through December 9th.
+That's one of the reasons why this stock
+has rallied so significantly.
+It's about 20% in the last few days,
+but I expect to see more buybacks.
+How big is the authorized buyback right now?
+30 something, 32.
+But they're gonna put it up to 100.
+They're gonna put it up to 100.
+30 billion?
+Yeah, I think it's 33.
+What's the market cap?
+Like 600, something like that.
+All right, so it has to go up.
+But it's gonna, look, they're free cashflow.
+I'm sorry, Bill.
+The free cashflow in the coming 12 months
+is gonna be $100 billion plus.
+And we know that from the contracts
+that have been put in place
+and nobody's backing away from those contracts.
+They've said they're going to distribute
+100% of free cashflow.
+I mean, it couldn't be more telegraphed than this.
+So they've got closer to 150
+in free cash they're expecting next year.
+Something like 12%.
+And they're doing this at four times.
+Worry about, you worry about,
+I know there's different types of memory,
+but you worry about some of the Chinese capacity
+coming online to feed the memory market.
+I'm glad you asked.
+Well, very good at this.
+Yeah, well, you know, we've had a tell this week.
+He's learned from the best.
+Yeah, well, no.
+I've been sitting next to the king for 15 years.
+Wait, let's do this,
+because we've had a tell this week
+and I don't think we've given enough attention
+to what Oracle did.
+Think about this for a second.
+Oracle's quarter closed November 30th.
+When they closed that quarter,
+they took out a meaningful chunk, Josh,
+of China revenue.
+They took it out.
+They said, hey, we don't think we're going to get it.
+And in the ensuing month, not month, I'm sorry,
+like two weeks after the quarter closed,
+they put that all back.
+From who?
+The likes of alphabet, anthropic.
+I mean, the question that you asked is a good question
+and it has been answered.
+Can we switch to the banks for a moment?
+Because I think it's really important
+to look at this trade,
+which has been horrible to say the least.
+It broke its 13-day losing streak,
+which was a record.
+And they're rebounding today.
+They need to continue that.
+I think we all agree on that.
+So like in video.
+You can have a great market
+if the banks are bad.
+JP Morgan addresses it today,
+says in our view, large bank stocks
+have been overly penalized.
+The valuation seems attractive.
+With the recent sell-off,
+there could be some recovery in the stocks
+with earnings as the next catalyst.
+Of course, you got to wait a little bit
+for the earnings, but nonetheless,
+some look at the charts and say,
+are you kidding me?
+It's 100% right, Scott.
+You cannot have a bull market continue
+when the financials go from a 52-week high
+to a 52-week low in a week.
+This is very distressing behavior.
+You literally can't have it.
+And I don't like the message
+that I'm getting from Capital One's chart.
+And I don't like the message
+I'm getting from Bank of America's chart.
+This is not Wall Street.
+You look at Capital One, that's America.
+That's Main Street.
+That's the consumer writ large.
+And it's very ominous.
+So if you tell me we're gonna V-shape,
+recover all of what's been lost in these banks,
+okay, fine, I'm willing to look past it.
+But unless and until that happens,
+I'm sorry, I'm paying closer attention now
+to this sector and what it's telling me
+than I have had to do
+for probably most of the last three years.
+And that's a different environment, guys.
+Would you be honest?
+I have a question for you.
+Would you say that the banks are telling you
+right now that the Fed is making a mistake?
+No.
+The banks are reacting to the hacking,
+which is now a daily occurrence.
+The 401K platform at Principal Financial Group
+was shut down for almost two full weeks.
+This is unheard of.
+They finally have access back.
+And I am telling you, no.
+I think you're both right.
+So I have to be honest with you.
+The banks are making more money
+as a result of higher short-term rates, not less.
+So that's not the fear here.
+The fear here is very simple.
+Rates have been going down.
+Listen, the dollar is a wrecking ball.
+That's affecting the banks too.
+But I'm telling you that-
+Well, the Fed's mistake is the dollar.
+I would point out the dollar for sure right now.
+The dollar is a six-team-month high.
+It's a wrecking ball.
+But listen, guys, this is really, really important.
+JP Morgan was buying back stock
+at the rate of like $8 billion a quarter.
+And they have pulled that back.
+And the reason why
+is because none of these banks are now sure
+whether or not they're going to have to go through
+a massive capex cycle of their own
+to be ready for a post-quantum world
+or a world in which advanced AI
+is so potentially dangerous
+that none of them are secure enough.
+That's what's in the prices of these stocks.
+So you're thinking that these hacking events
+are going to show up in the earnings of JP Morgan
+and Bank of America?
+100%.
+They've got to spend a lot of money.
+They're all going to have to talk about it.
+They've got to spend more money.
+I think it's a confluence of money
+because of everything.
+It's just been a nasty-
+A stew of things.
+One playing maybe a larger role than the next
+in trying to figure out what's going on.
+But the issue of a Fed mistake,
+I think, is front and center in this market.
+And I don't think anybody would disagree with that.
+On that note, our Steve Leesman
+had the Minneapolis Fed president,
+Austin Goolsby, this morning.
+He asked him directly
+what role an upset stock market
+and parts of credit may play in the Fed's decision.
+I want you to listen to this.
+Let's remember Paul Volker's old thing
+of our job is to act
+and the market's job is to react.
+And let's not get the order mixed up.
+So if you get into the hall of mirrors
+where we're going to determine the Fed action
+based on what the market thinks
+the Fed action is going to be,
+you could be in a problem.
+Okay.
+The moment I heard that in real time,
+I was like, well, that's interesting
+because it sounds exactly at odds
+with how the Fed share himself views the dynamic
+between the stock market and the Fed
+or at least the stock market and the economy.
+At least that's how it used to.
+I told you this yesterday, December 16th of 2018.
+Eight years ago yesterday,
+the Kevin Wars and Stan Druckenmiller op-ed,
+if you missed it, the title, Fed tightening, not now,
+quote, US financial market indicators also signal caution.
+Market prices may be showing their true colors
+for the first time since QE's expansion.
+These indicators aren't foolproof,
+but they have a better track record than economists.
+This is a time for choosing.
+We believe the US economy can sustain
+strong performance next year,
+but it can ill afford a major policy error
+either from the Fed or the rest of the administration.
+I bring that up because
+there seems to be a difference of opinion.
+If you listen to, is the market telling you
+you're on the precipice of an error?
+Yeah, if you look at the dollar right now,
+you know, the dollar index is relative to other currencies.
+So right now you're seeing the euro and the pound
+just get obliterated because
+they're looking at only one more hike
+and you're seeing the Fed try to price in,
+what, two more hikes that I don't think
+they're going to get.
+And so you're starting to see this separation.
+There's also a dollar supply issue
+and you're seeing, which is some sort of plumbing issue
+that we've had similar to late 2018.
+That's what's taking place around
+the dollar has just been on a warpath higher,
+but it's because the, it's pricing in,
+the Fed being more hawkish than its peers at this point.
+And that's a mistake in and of itself.
+Malcolm?
+I get that the overhang matters.
+I think that the Fed is probably going to make a mistake.
+One, because we're more likely to have a mistake scenario
+than not because we haven't had one.
+Like the soft landing that we came through
+that got us here and now we have a Fed that
+seems to be still trying to figure out
+what his stance is actually going to be.
+We're stripping away the data that folks rely on.
+We're not adding more data into the mix.
+I think that it's likely that the Fed does make a mistake,
+but I also don't think necessarily that that is
+the thing the market is only going to focus on.
+Oh, it's been one of the things that it's been focused on.
+I think that it will matter into 2027, but I don't think.
+What I think is important, I want your take on this,
+that you have arguably a Fed share more than any other
+in the history of that seat,
+who seems to be more in tune with the market
+and the messages of it than anybody else prior.
+He said as much in 2018.
+The question is, does the 2026 version of Kevin Warsh
+still believe what the 2018 version of himself did?
+Malcolm, you first and Josh.
+Well, I think, yes.
+And I think you also have a president
+who has also been very in tune
+with what the stock market is doing
+and has basically bookmarked his entire presidency,
+the successes of it to whatever the S&P 500 is doing.
+And so I think the tandem is going to try
+and message to the market, which is again,
+where I think the mistake is going to come from,
+because the wealth effect of folks
+who are watching their 401k balances go down,
+the folks who are watching their brokerage accounts go down,
+their favorite stocks and everything else,
+that is going to be impacted,
+that is going to impact the spending
+that does or does not happen in 2027.
+And so again, I think that it's more likely
+that the Fed does too much, not too little.
+Warsh's job is impossible, basically,
+from this point forward,
+because there are two types of American households.
+There are stock market Americans,
+and then there are regular Americans.
+Stock market American actually benefits from higher rates.
+I know we all have drilled into our head,
+the Fed gets easy,
+and we get a big stock market bubble.
+It's actually not how it works.
+How it works now is we have trillions of dollars
+sitting in everything from treasury bonds
+to private credit to corporate bonds.
+Rates are higher.
+Everybody ends up making more money
+so long as there aren't a wave of defaults
+because the interest rates on people's cash go up,
+and those people then go to Delta
+and say there's not enough first-class seats.
+Actually, can you just make the whole plain first-class seat?
+That's a stock market American response to higher rates.
+We've been living with it for three years.
+I work with 4,000 households.
+You could trust me, you could take my word for it.
+High rates do not curtail economic activity
+for the stock market American household.
+Who they really hurt are people with debt,
+people with credit cards,
+and people who are struggling
+with things that just continue to cost more
+as we raise the meter that's running
+on their outstanding liabilities.
+The issue from that.
+And I don't know what Warsh does about it,
+to be honest with you.
+That is that you have,
+why this whole issue matters maybe more than it ever has,
+you have more Americans invested in the stock market
+than you probably have ever had.
+Correct.
+From what you probably have seen from your own data
+with your own clients as we learned last week
+from some of the new data that came out,
+you have a greater percentage of people's 401Ks
+in equities than ever before.
+There was data that backed that up last year,
+especially among the older cohort.
+They have increased their exposure to equities,
+which is why the wealth effect plays a larger role,
+arguably today than it-
+Can I tell you what actually happened?
+They didn't increase their exposure to equities.
+Equities went up.
+The stock market went up.
+The NASDAQ went up 600%.
+And they own Apple, and they own NVIDIA,
+and they own Broadcom,
+and they own these stocks that have gone up 500%,
+1,000%, and they're being compensated in equity.
+They have also seen the stock market go up
+by tremendous amounts
+and wanted to have a greater exposure to that.
+So what was barely over 50%,
+two handfuls of years ago is now 60%
+of that cohort's portfolios,
+their retirement funds in the stock market.
+That's why we debate this issue to begin with.
+That's the point I was making
+about how we get to making a mistake, though.
+Because those folks that you're talking about
+that are riding high because they're seeing those balances
+at all-time highs again and again and again,
+that spending pulls back very quickly
+when that's no longer the case.
+And I don't think that the Fed can respond fast enough
+to actually catch that on the other side.
+And so you will have a misalignment.
+Is it very quickly?
+In 2022, we had a 35% correction in the market in Nasdaq
+and over 20% of the S&P 500.
+And really the consumer was the thing
+that kept the economy alive
+while business spending pulled back.
+Different Fed, different consumer.
+Well, no show amount of spending made it high
+because of inflation at the time.
+But what I would say is the Fed is,
+you talked about spending,
+but the housing prices,
+I mean, hiking rates is not gonna bring down housing
+and housing itself is 1.37% of the 3.67% CPI number.
+Ghanar reminded us how bad housing is.
+Everybody, he gets that story.
+We are gonna take a break.
+We're gonna come back.
+Farmer, Jim.
+I don't know if I'd call it a flinch.
+Look, I have good days and I have sad days.
+I'm flinching, Jimmy.
+All right, let's do some of these moves.
+I'm glad we have time to get to these.
+And maybe this was a question of when not if.
+So, the doping.
+Yeah, had to.
+I mean, first off, the catalyst was the earning Scott last week
+where they dialed growth down for next year
+from 10% to 3%.
+And that laid bare the fears that everybody,
+including me, had that at some point that would slow down.
+As I evaluate this trade,
+obviously this is a terrible trade.
+I've owned it for 18 odd months and it's down 50%.
+I do wanna just for a second talk about
+the mode of a long-term investor,
+which is to be patient.
+And just like any style of investing,
+you do not bat a thousand.
+So for every Cisco or Delta Airlines or Citigroup,
+you're gonna have a big punch in the face
+and you're gonna look stupid like I look right now
+and frankly, like I feel right now.
+But I gotta get it out and taking the money,
+moving it to where there is growth.
+And that is Oracle already mentioned earlier
+some positive things about it.
+Wanna point out that their cloud business
+was up over 100%.
+They're done raising capital
+and they only have $5 billion of CapEx
+left in the next six months.
+So as I look at this, I'm moving from weakness to strength.
+Listen everybody, this was a mistake in Adobe.
+There's no way to put it,
+but I have to also just point out,
+you make mistakes in this business.
+And if you're not willing to make mistakes,
+you shouldn't invest.
+Okay.
+Like I said, bought June 25 down 52% since then.
+The writing seemed to be on the wall for a while.
+Yep.
+I guess you just get into not you,
+but it's really hard to,
+I would assume at times when you buy a stock,
+you've held it for a long time,
+you see it lower, lower, you're like,
+I feel like this is a falling knife,
+but I don't really wanna get out of it.
+Now, I think it's being unfairly punished.
+Think you made the point several times
+you thought it was that things maybe didn't look
+as dire under the hood as people were assuming
+related to the disruption of AI, right?
+I mean, that's, I'm sorry if I'm interrupting you.
+That's exactly it.
+Was this question in my mind is the market overdoing it?
+There was a little bit of seduction, Scott,
+from the buybacks which are prolific.
+And by the way, the EPS estimates
+or their guidance for the coming years
+way above what was expected.
+So even though they dialed down top line growth
+because of the buybacks,
+their earnings per share are gonna be much higher
+than expectations.
+Honestly, as I just said, that is seductive.
+But we're at the end of the year
+in which we've got a lot of gains.
+I wanna take this loss.
+And also just to be really blunt,
+I don't wanna think about this stock anymore, all right?
+It's really gives me a lousy feeling.
+Now you took some of the money
+or maybe you took all the money
+and you bought more Oracle.
+Yes, yes.
+So that's been questionable in and of itself until late.
+Yeah, well, as I said earlier, the earnings report,
+I have an analyst, he gave it an A.
+He's a hard grader and I looked at the earnings report
+and I also saw an A.
+You know, as much as there's been hate on the stock,
+the overall top line for Oracle grew 38% year over year.
+I mean, that's gangbusters.
+They're done fundraising.
+I know you and I have talked about this, Scott.
+I think you and Mike were talking about it yesterday.
+They're done fundraising for the next four years.
+Their CAPEX is going down.
+And more importantly than for Oracle,
+like if I'm Amazon Web Services,
+I'm looking at what Oracle just put up
+and I'm saying I wanna lean in.
+So anybody who's worried about CAPEX going down on AI,
+you look at Oracle, I don't think so.
+The signal there is you keep spending.
+No, it was a confirmation of sorts
+for the overall infrastructure trade.
+And maybe that's in part why we look better in that trade
+represented by that stock getting into that.
+CAPEX will peak in 27 is what Oracle, Amazon and Alphabet
+and I think and Meta,
+that sort of looks like the guidance that CAPEX
+this year that we're going into will be the highest
+and it'll still be extremely high.
+They'll still be cashflow negative
+but significantly less so into 28.
+And that's what we're all now thinking about.
+We're not, you know, at this time of the year,
+we're thinking a year ahead already.
+So Malcolm, you bought more service now.
+Yeah.
+Bill owns that.
+The target didn't get cut today from 110,
+from 140 at Morgan Stanley.
+Why this now?
+From 77, I mean 110 is even, you know,
+your lips to God's ears.
+I'm looking at this one actually
+as a underappreciated cyber place.
+So I know that you don't think of service now
+and think cyber security,
+but right now at a time when the likes of CrowdStrike
+are having to say to would be new customers
+who are coming in the door after an incident,
+after a breach and saying,
+hey, we need help.
+And they're having to say, sorry,
+we don't have capacity to triage your problems
+and help you.
+I look at a company like ServiceNow,
+which through acquisitions has started to build
+the ability to triage and actually help you
+with your cyber incident response.
+Not only take the codex or Claude code response
+and say, hey, here's where your problem is.
+Here's where your problem came from.
+Now go forth and conquer,
+but actually help to spin up the solution
+to that problem.
+And right now through its Charlotte AI tool,
+CrowdStrike is able to do that.
+There's not a lot of others
+that actually have the capability right now.
+There's only so much business CrowdStrike can do.
+So I see what ServiceNow is doing right now,
+trying to remake itself into a leader in cyber.
+And I think at this price of 20 times forward,
+basically it's traded down to at this point,
+it looks like an attractive opportunity to me.
+All right, good stuff.
+A quick break, finals after that.
+And we'll do a move from Josh, too.
+Black Rock Trick Reader is gonna join me today
+at three o'clock.
+How timely that conversation is,
+we can't wait to have him.
+All right, so you bought more Delta?
+That was your first deal.
+Yeah, the median analyst target on the street
+for Delta is 103 or 104.
+I don't understand why the stock has a seven handle.
+I don't think it's gonna last for long.
+All right, and then you wanted to highlight
+just something else real quick.
+What's up Welltower at CNBC Pro?
+This is a name that we did on the air a year ago.
+It's up 38% making a new all-time high right now.
+Raise the roof.
+All right, great stuff.
+Malcolm, what do you got?
+I'm going chubb.
+Josh is worried about cyber incidents.
+I think that means he'll increase his premiums.
+All right, Bill.
+Go ahead.
+Fiber optic infrastructure
+at the tip of the spear in the AI buildout,
+breaking a downtrend line today looks great chart.
+Ain't no flinching from the farmer today.
+Hey man, I'm leaning in.
+JP Morgan, capital markets
+are gonna open up nicely in the first quarter.
+All right guys, I'll send it to the exchange.
+I'll see you at three.
+You've been listening to CNBC's Half Time Report,
+the podcast.
+You can always catch us live weekdays at 12 Eastern
+only on CNBC.
+All opinions expressed by the Half Time Report participants
+are solely their opinions and do not reflect the opinions
+of CNBC or its parent company or affiliates
+and may have been previously disseminated by them
+on television, radio, internet, or another medium.
+You should not treat any opinion expressed on this
+podcast as a specific inducement
+to make a particular investment
+or follow a particular strategy,
+but only as an expression of opinion.
+Such opinions are based upon information
+the Half Time Report participants consider reliable,
+but neither CNBC nor its affiliates
+and or subsidiaries warrant its completeness or accuracy
+and it should not be relied upon as such.
+To view the full Half Time Report disclaimer,
+please visit CNBC.com forward slash
+Half Time Report disclaimer.
