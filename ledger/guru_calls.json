@@ -222,6 +222,7 @@
   "EK-pzp-0BAc",
   "EKDxBJxZ_YQ",
   "EM9Mm9OzGdY",
+  "ENVqs61ZszA",
   "ENbGHy15eFE",
   "ENmu-qymY54",
   "ETA62z5jBKE",
@@ -311,6 +312,7 @@
   "LQcXcDqC5pY",
   "LS1qIac-X_8",
   "LXg1ak1uY0Y",
+  "Lcd5DxSHu5g",
   "LdDfZ3nkE1k",
   "LfyGj52SpR4",
   "LnDzh47Fzv8",
@@ -371,6 +373,7 @@
   "PN6l0QTFKuw",
   "POVK0h1M4M4",
   "PPe7-OPEp_c",
+  "PULuJZnyl6M",
   "PY2ClDNfGWs",
   "PdpCtSjCcIA",
   "PikwXhsyaSs",
@@ -388,6 +391,7 @@
   "QWooI04TIe0",
   "QfXh6tFG-4c",
   "R4kV59msPqY",
+  "RL2daH-3Q8o",
   "RLSWoyVlQnU",
   "RNYELfWv-GU",
   "RNYpJEBSAnE",
@@ -420,6 +424,7 @@
   "TRLF-gmywRI",
   "TWC0CYGZZKI",
   "Tfrv4GKoaCY",
+  "TgI7NitYw8E",
   "ThPhqZtLe2k",
   "TjgZTl7tegk",
   "TmMYfDyEmtI",
@@ -535,6 +540,7 @@
   "b6tpNkxfOzI",
   "bF8-aP3R5TM",
   "bR9WLy_aUWU",
+  "bTHV35rOpgI",
   "balO6E1LVRQ",
   "bfVtXqEo0ns",
   "bm3QSj9sZoY",
@@ -796,6 +802,7 @@
   "uHQZQqZkXnM",
   "uKoiSYn8r7g",
   "uRUAcIXtwSs",
+  "uTYkUUDFfjI",
   "uTn9pR9yavE",
   "uVkcne4BNHU",
   "uYt9o-52ukk",
@@ -46540,6 +46547,10 @@
     "14d": {
      "pct": -5.19,
      "win": true
+    },
+    "21d": {
+     "pct": -4.81,
+     "win": true
     }
    }
   },
@@ -46564,6 +46575,10 @@
     },
     "14d": {
      "pct": -5.19,
+     "win": false
+    },
+    "21d": {
+     "pct": -4.81,
      "win": false
     }
    }
@@ -46590,6 +46605,10 @@
     "14d": {
      "pct": -5.19,
      "win": null
+    },
+    "21d": {
+     "pct": -4.81,
+     "win": null
     }
    }
   },
@@ -46614,6 +46633,10 @@
     },
     "14d": {
      "pct": -5.19,
+     "win": true
+    },
+    "21d": {
+     "pct": -4.81,
      "win": true
     }
    }
@@ -46640,6 +46663,10 @@
     "14d": {
      "pct": -5.19,
      "win": true
+    },
+    "21d": {
+     "pct": -4.81,
+     "win": true
     }
    }
   },
@@ -46664,6 +46691,10 @@
     },
     "14d": {
      "pct": -5.19,
+     "win": true
+    },
+    "21d": {
+     "pct": -4.81,
      "win": true
     }
    }
@@ -46690,6 +46721,10 @@
     "14d": {
      "pct": -5.19,
      "win": false
+    },
+    "21d": {
+     "pct": -4.81,
+     "win": false
     }
    }
   },
@@ -46714,6 +46749,10 @@
     },
     "14d": {
      "pct": -5.19,
+     "win": true
+    },
+    "21d": {
+     "pct": -4.81,
      "win": true
     }
    }
@@ -46740,6 +46779,10 @@
     "14d": {
      "pct": -5.19,
      "win": null
+    },
+    "21d": {
+     "pct": -4.81,
+     "win": null
     }
    }
   },
@@ -46764,6 +46807,10 @@
     },
     "14d": {
      "pct": -5.19,
+     "win": null
+    },
+    "21d": {
+     "pct": -4.81,
      "win": null
     }
    }
@@ -46790,6 +46837,10 @@
     "14d": {
      "pct": -5.19,
      "win": null
+    },
+    "21d": {
+     "pct": -4.81,
+     "win": null
     }
    }
   },
@@ -46814,6 +46865,10 @@
     },
     "14d": {
      "pct": -5.19,
+     "win": false
+    },
+    "21d": {
+     "pct": -4.81,
      "win": false
     }
    }
@@ -47652,6 +47707,10 @@
     "7d": {
      "pct": -14.08,
      "win": true
+    },
+    "14d": {
+     "pct": -13.73,
+     "win": true
     }
    }
   },
@@ -47672,6 +47731,10 @@
    "outcomes": {
     "7d": {
      "pct": -14.08,
+     "win": true
+    },
+    "14d": {
+     "pct": -13.73,
      "win": true
     }
    }
@@ -47694,6 +47757,10 @@
     "7d": {
      "pct": -14.08,
      "win": false
+    },
+    "14d": {
+     "pct": -13.73,
+     "win": false
     }
    }
   },
@@ -47714,6 +47781,10 @@
    "outcomes": {
     "7d": {
      "pct": -14.08,
+     "win": false
+    },
+    "14d": {
+     "pct": -13.73,
      "win": false
     }
    }
@@ -47736,6 +47807,10 @@
     "7d": {
      "pct": -14.08,
      "win": false
+    },
+    "14d": {
+     "pct": -13.73,
+     "win": false
     }
    }
   },
@@ -47756,6 +47831,10 @@
    "outcomes": {
     "7d": {
      "pct": -14.08,
+     "win": false
+    },
+    "14d": {
+     "pct": -13.73,
      "win": false
     }
    }
@@ -48803,6 +48882,10 @@
     "7d": {
      "pct": -14.08,
      "win": true
+    },
+    "14d": {
+     "pct": -13.73,
+     "win": true
     }
    }
   },
@@ -48823,6 +48906,10 @@
    "outcomes": {
     "7d": {
      "pct": -14.08,
+     "win": true
+    },
+    "14d": {
+     "pct": -13.73,
      "win": true
     }
    }
@@ -48845,6 +48932,10 @@
     "7d": {
      "pct": -14.08,
      "win": false
+    },
+    "14d": {
+     "pct": -13.73,
+     "win": false
     }
    }
   },
@@ -48865,6 +48956,10 @@
    "outcomes": {
     "7d": {
      "pct": -14.08,
+     "win": false
+    },
+    "14d": {
+     "pct": -13.73,
      "win": false
     }
    }
@@ -48887,6 +48982,10 @@
     "7d": {
      "pct": -14.08,
      "win": true
+    },
+    "14d": {
+     "pct": -13.73,
+     "win": true
     }
    }
   },
@@ -48907,6 +49006,10 @@
    "outcomes": {
     "7d": {
      "pct": -14.08,
+     "win": true
+    },
+    "14d": {
+     "pct": -13.73,
      "win": true
     }
    }
@@ -48979,6 +49082,10 @@
     "7d": {
      "pct": -17.11,
      "win": null
+    },
+    "14d": {
+     "pct": -23.9,
+     "win": null
     }
    }
   },
@@ -48999,6 +49106,10 @@
    "outcomes": {
     "7d": {
      "pct": -10.71,
+     "win": false
+    },
+    "14d": {
+     "pct": -17.44,
      "win": false
     }
    }
@@ -49021,6 +49132,10 @@
     "7d": {
      "pct": -10.71,
      "win": null
+    },
+    "14d": {
+     "pct": -17.44,
+     "win": null
     }
    }
   },
@@ -49041,6 +49156,10 @@
    "outcomes": {
     "7d": {
      "pct": -15.4,
+     "win": false
+    },
+    "14d": {
+     "pct": -24.97,
      "win": false
     }
    }
@@ -49063,6 +49182,10 @@
     "7d": {
      "pct": -15.4,
      "win": null
+    },
+    "14d": {
+     "pct": -24.97,
+     "win": null
     }
    }
   },
@@ -49083,6 +49206,10 @@
    "outcomes": {
     "7d": {
      "pct": -12.07,
+     "win": false
+    },
+    "14d": {
+     "pct": -19.18,
      "win": false
     }
    }
@@ -49105,6 +49232,10 @@
     "7d": {
      "pct": -9.47,
      "win": false
+    },
+    "14d": {
+     "pct": -12.32,
+     "win": false
     }
    }
   },
@@ -49125,6 +49256,10 @@
    "outcomes": {
     "7d": {
      "pct": -9.47,
+     "win": null
+    },
+    "14d": {
+     "pct": -12.32,
      "win": null
     }
    }
@@ -49147,6 +49282,10 @@
     "7d": {
      "pct": -17.11,
      "win": false
+    },
+    "14d": {
+     "pct": -23.9,
+     "win": false
     }
    }
   },
@@ -49167,6 +49306,10 @@
    "outcomes": {
     "7d": {
      "pct": -9.65,
+     "win": false
+    },
+    "14d": {
+     "pct": -10.33,
      "win": false
     }
    }
@@ -49956,6 +50099,10 @@
     "7d": {
      "pct": -5.14,
      "win": false
+    },
+    "14d": {
+     "pct": -12.47,
+     "win": false
     }
    }
   },
@@ -49976,6 +50123,10 @@
    "outcomes": {
     "7d": {
      "pct": -1.16,
+     "win": null
+    },
+    "14d": {
+     "pct": -4.42,
      "win": null
     }
    }
@@ -49998,6 +50149,10 @@
     "7d": {
      "pct": 1.95,
      "win": true
+    },
+    "14d": {
+     "pct": 1.5,
+     "win": true
     }
    }
   },
@@ -50019,6 +50174,10 @@
     "7d": {
      "pct": 0.3,
      "win": true
+    },
+    "14d": {
+     "pct": -11.18,
+     "win": false
     }
    }
   },
@@ -50040,6 +50199,10 @@
     "7d": {
      "pct": -17.11,
      "win": false
+    },
+    "14d": {
+     "pct": -23.9,
+     "win": false
     }
    }
   },
@@ -50060,6 +50223,10 @@
    "outcomes": {
     "7d": {
      "pct": -14.08,
+     "win": false
+    },
+    "14d": {
+     "pct": -13.73,
      "win": false
     }
    }
@@ -51128,7 +51295,12 @@
    "video_title": "#TSLA REACHES A TECHNICAL INFLECTION POINT AFTER THE FAILED #SPCX MERGER #Tesla #daytrading",
    "date": "2026-12-08",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 0.41,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -51144,7 +51316,12 @@
    "video_title": "#TSLA REACHES A TECHNICAL INFLECTION POINT AFTER THE FAILED #SPCX MERGER #Tesla #daytrading",
    "date": "2026-12-08",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 0.41,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -51160,7 +51337,12 @@
    "video_title": "#TSLA REACHES A TECHNICAL INFLECTION POINT AFTER THE FAILED #SPCX MERGER #Tesla #daytrading",
    "date": "2026-12-08",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 0.41,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -51176,7 +51358,12 @@
    "video_title": "#TSLA REACHES A TECHNICAL INFLECTION POINT AFTER THE FAILED #SPCX MERGER #Tesla #daytrading",
    "date": "2026-12-08",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 0.41,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -51192,7 +51379,12 @@
    "video_title": "#TSLA REACHES A TECHNICAL INFLECTION POINT AFTER THE FAILED #SPCX MERGER #Tesla #daytrading",
    "date": "2026-12-08",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 0.41,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "SOXX",
@@ -51208,7 +51400,12 @@
    "video_title": "Why I'm Extremely Bullish on Semiconductors for the Next 12\u201324 Months",
    "date": "2026-12-08",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": -1.95,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "SOXX",
@@ -51224,7 +51421,12 @@
    "video_title": "Why I'm Extremely Bullish on Semiconductors for the Next 12\u201324 Months",
    "date": "2026-12-08",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": -1.95,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "SMH",
@@ -51240,7 +51442,12 @@
    "video_title": "Why I'm Extremely Bullish on Semiconductors for the Next 12\u201324 Months",
    "date": "2026-12-08",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": -3.15,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -51256,7 +51463,12 @@
    "video_title": "Tesla Just Dropped Huge Cybercab News",
    "date": "2026-12-08",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 0.41,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -51272,7 +51484,12 @@
    "video_title": "Tesla Stock Price Analysis | Top $TSLA Levels To Watch for December 9th, 2026",
    "date": "2026-12-08",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 0.41,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -51288,7 +51505,12 @@
    "video_title": "Tesla Stock Price Analysis | Top $TSLA Levels To Watch for December 9th, 2026",
    "date": "2026-12-08",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 0.41,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -51304,7 +51526,12 @@
    "video_title": "Tesla Stock Price Analysis | Top $TSLA Levels To Watch for December 9th, 2026",
    "date": "2026-12-08",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 0.41,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "AVGO",
@@ -53351,6 +53578,390 @@
    "channel": "Brighter with Herbert",
    "video_title": "Europe Approved FSD. Tesla's Next Move Is Bigger",
    "date": "2026-12-15",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "NBIS",
+   "direction": "neutral",
+   "kind": "opinion",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "horizon_days": null,
+   "quote": "short term, I'm not touching this because we're still down trending drastically.",
+   "video_id": "ENVqs61ZszA",
+   "channel": "Traders Helping Traders",
+   "video_title": "Semis, Neo Clouds & Memory in Our Strongest Buy Zone (Fed Day)",
+   "date": "2026-12-16",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "NBIS",
+   "direction": "long",
+   "kind": "opinion",
+   "entry": 150,
+   "stop": null,
+   "target": null,
+   "horizon_days": null,
+   "quote": "if I believed in this company, basically anything sub 140, 150 would be considered a steal long term.",
+   "video_id": "ENVqs61ZszA",
+   "channel": "Traders Helping Traders",
+   "video_title": "Semis, Neo Clouds & Memory in Our Strongest Buy Zone (Fed Day)",
+   "date": "2026-12-16",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "IREN",
+   "direction": "neutral",
+   "kind": "opinion",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "horizon_days": null,
+   "quote": "I'm not touching IRN at this point in time.",
+   "video_id": "ENVqs61ZszA",
+   "channel": "Traders Helping Traders",
+   "video_title": "Semis, Neo Clouds & Memory in Our Strongest Buy Zone (Fed Day)",
+   "date": "2026-12-16",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "CRWV",
+   "direction": "long",
+   "kind": "opinion",
+   "entry": 80,
+   "stop": null,
+   "target": 187,
+   "horizon_days": 730,
+   "quote": "buying anything under $80 is considered a really good long-term support zone and normally within a 12 to 24 month period, price will recover back up to swing high.",
+   "video_id": "ENVqs61ZszA",
+   "channel": "Traders Helping Traders",
+   "video_title": "Semis, Neo Clouds & Memory in Our Strongest Buy Zone (Fed Day)",
+   "date": "2026-12-16",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "CRWV",
+   "direction": "neutral",
+   "kind": "opinion",
+   "entry": 50,
+   "stop": null,
+   "target": null,
+   "horizon_days": null,
+   "quote": "I probably would have got a really good position long term at like 50 bucks um if we end up breaking this downtrend.",
+   "video_id": "ENVqs61ZszA",
+   "channel": "Traders Helping Traders",
+   "video_title": "Semis, Neo Clouds & Memory in Our Strongest Buy Zone (Fed Day)",
+   "date": "2026-12-16",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "SPCX",
+   "direction": "long",
+   "kind": "call",
+   "entry": null,
+   "stop": null,
+   "target": 157,
+   "horizon_days": null,
+   "quote": "I would look to enter at the band and then I would look to take profits at a new swing high or this previous gap fill at about 157.",
+   "video_id": "Lcd5DxSHu5g",
+   "channel": "Traders Helping Traders",
+   "video_title": "SPCX Just Flipped Bullish, Here's Why I'm Waiting to Buy ($150 Resistance & Targets)",
+   "date": "2026-12-16",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "SPCX",
+   "direction": "long",
+   "kind": "opinion",
+   "entry": null,
+   "stop": null,
+   "target": 175,
+   "horizon_days": null,
+   "quote": "price is finally bullish, structure is finally moving back to the upside, and it is looking like we're going to get some really good trade opportunities on SPCX",
+   "video_id": "Lcd5DxSHu5g",
+   "channel": "Traders Helping Traders",
+   "video_title": "SPCX Just Flipped Bullish, Here's Why I'm Waiting to Buy ($150 Resistance & Targets)",
+   "date": "2026-12-16",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "long",
+   "kind": "call",
+   "entry": 346.78,
+   "stop": null,
+   "target": 376.79,
+   "horizon_days": 5,
+   "quote": "buying the uh mid to upper 340s, selling the 420s, 430s, and we could continue trading inside of that framework",
+   "video_id": "PULuJZnyl6M",
+   "channel": "Wicked Stocks",
+   "video_title": "Tesla Stock Price Analysis | Top $TSLA Levels To Watch for December 17th, 2026",
+   "date": "2026-12-16",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "long",
+   "kind": "opinion",
+   "entry": 346.78,
+   "stop": null,
+   "target": 420.17,
+   "horizon_days": 35,
+   "quote": "holding above the mid to upper 340s does indeed keep that 4207 level in reach again over the next 3 to 5 weeks or less",
+   "video_id": "PULuJZnyl6M",
+   "channel": "Wicked Stocks",
+   "video_title": "Tesla Stock Price Analysis | Top $TSLA Levels To Watch for December 17th, 2026",
+   "date": "2026-12-16",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "short",
+   "kind": "call",
+   "entry": null,
+   "stop": null,
+   "target": 269.49,
+   "horizon_days": null,
+   "quote": "If we close the week tomorrow below 34678, the market has indicated as much. it has tipped its hand to the downside. The 26949 level then likely by the end of February",
+   "video_id": "PULuJZnyl6M",
+   "channel": "Wicked Stocks",
+   "video_title": "Tesla Stock Price Analysis | Top $TSLA Levels To Watch for December 17th, 2026",
+   "date": "2026-12-16",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "long",
+   "kind": "call",
+   "entry": 397.3,
+   "stop": null,
+   "target": 420.17,
+   "horizon_days": null,
+   "quote": "if we close above 39730 over the next week or two, then we're expecting 4207 to 43558 where we could top out through all of Q1",
+   "video_id": "PULuJZnyl6M",
+   "channel": "Wicked Stocks",
+   "video_title": "Tesla Stock Price Analysis | Top $TSLA Levels To Watch for December 17th, 2026",
+   "date": "2026-12-16",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "short",
+   "kind": "call",
+   "entry": 346.84,
+   "stop": null,
+   "target": 322.47,
+   "horizon_days": 7,
+   "quote": "if we do close below the 34684 level 32247 is then likely by the end of next week that July low of 29738 within about 2 to 3 weeks",
+   "video_id": "PULuJZnyl6M",
+   "channel": "Wicked Stocks",
+   "video_title": "Tesla Stock Price Analysis | Top $TSLA Levels To Watch for December 17th, 2026",
+   "date": "2026-12-16",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "SPY",
+   "direction": "neutral",
+   "kind": "opinion",
+   "entry": null,
+   "stop": null,
+   "target": 690,
+   "horizon_days": null,
+   "quote": "I am expecting between, like we said, 680 to about 690 for this to be potentially a short-term bottom.",
+   "video_id": "RL2daH-3Q8o",
+   "channel": "Traders Helping Traders",
+   "video_title": "I Don't Trust This Bounce Yet: SPY & QQQ Worst-Case Scenario & Real Bottom Levels",
+   "date": "2026-12-17",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "SPY",
+   "direction": "long",
+   "kind": "opinion",
+   "entry": 684,
+   "stop": null,
+   "target": null,
+   "horizon_days": 180,
+   "quote": "the discounted range to enter would be anywhere below 684 to about 670. This institutional buy zone would be considered your long-term discount.",
+   "video_id": "RL2daH-3Q8o",
+   "channel": "Traders Helping Traders",
+   "video_title": "I Don't Trust This Bounce Yet: SPY & QQQ Worst-Case Scenario & Real Bottom Levels",
+   "date": "2026-12-17",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "QQQ",
+   "direction": "neutral",
+   "kind": "opinion",
+   "entry": null,
+   "stop": null,
+   "target": 580,
+   "horizon_days": null,
+   "quote": "I do think the worst case scenario, we end up getting maybe one more sell off down to about 600 to 580.",
+   "video_id": "RL2daH-3Q8o",
+   "channel": "Traders Helping Traders",
+   "video_title": "I Don't Trust This Bounce Yet: SPY & QQQ Worst-Case Scenario & Real Bottom Levels",
+   "date": "2026-12-17",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "long",
+   "kind": "call",
+   "entry": 346.34,
+   "stop": null,
+   "target": 420.17,
+   "horizon_days": 35,
+   "quote": "If you're a 3 to 5 week swing trader you can buy the mid 340s and hold out for the 420s",
+   "video_id": "TgI7NitYw8E",
+   "channel": "Wicked Stocks",
+   "video_title": "#TSLA KEEPS DEFYING THE MARKET SELLOFF \u2013 CAN IT REACH $400 BY FRIDAY? #Tesla #daytrading",
+   "date": "2026-12-16",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "short",
+   "kind": "call",
+   "entry": 420.17,
+   "stop": null,
+   "target": 340,
+   "horizon_days": 35,
+   "quote": "if we test the 420s you can short sell the 420s. Hold out then for the 340s.",
+   "video_id": "TgI7NitYw8E",
+   "channel": "Wicked Stocks",
+   "video_title": "#TSLA KEEPS DEFYING THE MARKET SELLOFF \u2013 CAN IT REACH $400 BY FRIDAY? #Tesla #daytrading",
+   "date": "2026-12-16",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "long",
+   "kind": "call",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "horizon_days": 5,
+   "quote": "if you're a 3 to 5day swing trader, you can bottom pick the mid to upper 340s, hold out for the mid 370s",
+   "video_id": "TgI7NitYw8E",
+   "channel": "Wicked Stocks",
+   "video_title": "#TSLA KEEPS DEFYING THE MARKET SELLOFF \u2013 CAN IT REACH $400 BY FRIDAY? #Tesla #daytrading",
+   "date": "2026-12-16",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "short",
+   "kind": "call",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "horizon_days": 5,
+   "quote": "from there reverse and play the short side back into the 340s.",
+   "video_id": "TgI7NitYw8E",
+   "channel": "Wicked Stocks",
+   "video_title": "#TSLA KEEPS DEFYING THE MARKET SELLOFF \u2013 CAN IT REACH $400 BY FRIDAY? #Tesla #daytrading",
+   "date": "2026-12-16",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "short",
+   "kind": "opinion",
+   "entry": null,
+   "stop": null,
+   "target": 297.38,
+   "horizon_days": 21,
+   "quote": "if we close the week Friday below 34678 within 2 to 3 weeks I would expect 29738",
+   "video_id": "TgI7NitYw8E",
+   "channel": "Wicked Stocks",
+   "video_title": "#TSLA KEEPS DEFYING THE MARKET SELLOFF \u2013 CAN IT REACH $400 BY FRIDAY? #Tesla #daytrading",
+   "date": "2026-12-16",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "short",
+   "kind": "opinion",
+   "entry": null,
+   "stop": null,
+   "target": 269.49,
+   "horizon_days": null,
+   "quote": "over the next couple of months by the end of February at the latest 26949 would be expected",
+   "video_id": "TgI7NitYw8E",
+   "channel": "Wicked Stocks",
+   "video_title": "#TSLA KEEPS DEFYING THE MARKET SELLOFF \u2013 CAN IT REACH $400 BY FRIDAY? #Tesla #daytrading",
+   "date": "2026-12-16",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "long",
+   "kind": "opinion",
+   "entry": 376.79,
+   "stop": null,
+   "target": 397.3,
+   "horizon_days": 3,
+   "quote": "if we close today above 37679 we should and this could be by Friday's close reach 39730",
+   "video_id": "TgI7NitYw8E",
+   "channel": "Wicked Stocks",
+   "video_title": "#TSLA KEEPS DEFYING THE MARKET SELLOFF \u2013 CAN IT REACH $400 BY FRIDAY? #Tesla #daytrading",
+   "date": "2026-12-16",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "long",
+   "kind": "opinion",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "horizon_days": null,
+   "quote": "Tesla gets paid two ways. It sells SpaceX the hardware, and it owns a piece of the company buying it. The more SpaceX builds, the more both of those matter.",
+   "video_id": "bTHV35rOpgI",
+   "channel": "Brighter with Herbert",
+   "video_title": "Every Tesla AND SpaceX Investor Needs To Watch This",
+   "date": "2026-12-16",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "neutral",
+   "kind": "opinion",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "horizon_days": null,
+   "quote": "Even if the exact number is off, the line is real and it's ramping.",
+   "video_id": "uTYkUUDFfjI",
+   "channel": "Brighter with Herbert",
+   "video_title": "Wait\u2026 Tesla Already Built HOW Many Optimus Robots?",
+   "date": "2026-12-16",
    "affiliated": false,
    "outcomes": {}
   }
