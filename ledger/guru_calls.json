@@ -33,6 +33,7 @@
   "1tsqjnXhlgQ",
   "2-kX-GtQOBY",
   "26qXd_8mYHs",
+  "2FaeI0E3kX4",
   "2NF9pjp_Ts8",
   "2hw4xWqBmAc",
   "2i6vTFR1Srs",
@@ -58,6 +59,7 @@
   "3vVrfGKLbiM",
   "44lqe8by0xg",
   "45a0bbWvEk4",
+  "4AEY55ur_A4",
   "4APJBjHvXkU",
   "4F1K6rEJUp4",
   "4H3UD25NShg",
@@ -83,6 +85,7 @@
   "5KGqswDyKYA",
   "5KsbQW6wDt8",
   "5LNqT-3LdQc",
+  "5Ml4kED0FNM",
   "5PXLJrxdYok",
   "5RUUwKFcb_g",
   "5Tub9GueMi8",
@@ -326,6 +329,7 @@
   "MBHZx0Xxj_w",
   "MONlIKAoIMM",
   "MPizVxLC-9g",
+  "MTXL0od5wag",
   "MWtoGa9g2EE",
   "MXG6NAuL0jM",
   "MapHFoE2XSw",
@@ -347,6 +351,7 @@
   "NZQJdLBMzpI",
   "NaPT81OdwSk",
   "NdRn5o2eQjE",
+  "O1h4JpAljkQ",
   "O2AgOOgT-Ds",
   "O7lfePiHH18",
   "OB8ItiTRULM",
@@ -408,6 +413,7 @@
   "S3ssrnuK_Dk",
   "S47Nv5dpMlc",
   "SC2xbjFe4-E",
+  "SEjd44Bnnu4",
   "SKrGZWgnH1A",
   "SL0OeanQ2C8",
   "SMY-YeCmF5A",
@@ -431,6 +437,7 @@
   "TnsS86TIQmM",
   "TqMk3J6yJp8",
   "TshMoff8Nfo",
+  "TzpbGQ6s7MY",
   "U88bNlSzwCE",
   "UA8MnP2JpIU",
   "UCURRxaO_Bo",
@@ -570,6 +577,7 @@
   "dI3rBlIzxhU",
   "dN5wdyQhfuE",
   "dVQErP3KYkE",
+  "ddmGkde8-_0",
   "deMlwU3TASI",
   "dfseU0kn_r0",
   "dgCpjw6KfFM",
@@ -854,6 +862,7 @@
   "yyO0gYEIH-c",
   "z4kXc4CyEc0",
   "z5zL_U5CdXs",
+  "zE7fes2EXgw",
   "zIO-po4gKjQ",
   "zLDvkVt8rdU",
   "zP6obQB1waM",
@@ -46895,6 +46904,10 @@
     "14d": {
      "pct": -8.19,
      "win": false
+    },
+    "21d": {
+     "pct": -4.36,
+     "win": false
     }
    }
   },
@@ -46919,6 +46932,10 @@
     },
     "14d": {
      "pct": -8.19,
+     "win": true
+    },
+    "21d": {
+     "pct": -4.36,
      "win": true
     }
    }
@@ -46945,6 +46962,10 @@
     "14d": {
      "pct": -8.19,
      "win": false
+    },
+    "21d": {
+     "pct": -4.36,
+     "win": false
     }
    }
   },
@@ -46969,6 +46990,10 @@
     },
     "14d": {
      "pct": -11.04,
+     "win": false
+    },
+    "21d": {
+     "pct": -17.43,
      "win": false
     }
    }
@@ -46995,6 +47020,10 @@
     "14d": {
      "pct": 26.91,
      "win": true
+    },
+    "21d": {
+     "pct": 25.0,
+     "win": true
     }
    }
   },
@@ -47019,6 +47048,10 @@
     },
     "14d": {
      "pct": 3.15,
+     "win": true
+    },
+    "21d": {
+     "pct": 2.33,
      "win": true
     }
    }
@@ -47045,6 +47078,10 @@
     "14d": {
      "pct": -11.04,
      "win": false
+    },
+    "21d": {
+     "pct": -17.43,
+     "win": false
     }
    }
   },
@@ -47070,6 +47107,10 @@
     "14d": {
      "pct": 2.45,
      "win": true
+    },
+    "21d": {
+     "pct": -0.83,
+     "win": false
     }
    }
   },
@@ -47094,6 +47135,10 @@
     },
     "14d": {
      "pct": 19.49,
+     "win": true
+    },
+    "21d": {
+     "pct": 14.06,
      "win": true
     }
    }
@@ -47120,6 +47165,10 @@
     "14d": {
      "pct": 22.25,
      "win": true
+    },
+    "21d": {
+     "pct": 32.28,
+     "win": true
     }
    }
   },
@@ -47145,6 +47194,10 @@
     "14d": {
      "pct": -4.36,
      "win": false
+    },
+    "21d": {
+     "pct": 8.22,
+     "win": true
     }
    }
   },
@@ -47170,6 +47223,10 @@
     "14d": {
      "pct": 5.16,
      "win": true
+    },
+    "21d": {
+     "pct": 19.88,
+     "win": true
     }
    }
   },
@@ -47194,6 +47251,10 @@
     },
     "14d": {
      "pct": 22.92,
+     "win": true
+    },
+    "21d": {
+     "pct": 33.35,
      "win": true
     }
    }
@@ -47236,6 +47297,10 @@
     "14d": {
      "pct": -8.19,
      "win": false
+    },
+    "21d": {
+     "pct": -4.36,
+     "win": false
     }
    }
   },
@@ -47260,6 +47325,10 @@
     },
     "14d": {
      "pct": -8.19,
+     "win": true
+    },
+    "21d": {
+     "pct": -4.36,
      "win": true
     }
    }
@@ -47286,6 +47355,10 @@
     "14d": {
      "pct": -8.19,
      "win": true
+    },
+    "21d": {
+     "pct": -4.36,
+     "win": true
     }
    }
   },
@@ -47310,6 +47383,10 @@
     },
     "14d": {
      "pct": -8.19,
+     "win": true
+    },
+    "21d": {
+     "pct": -4.36,
      "win": true
     }
    }
@@ -47336,6 +47413,10 @@
     "14d": {
      "pct": -8.19,
      "win": false
+    },
+    "21d": {
+     "pct": -4.36,
+     "win": false
     }
    }
   },
@@ -47361,6 +47442,10 @@
     "14d": {
      "pct": -11.04,
      "win": false
+    },
+    "21d": {
+     "pct": -17.43,
+     "win": false
     }
    }
   },
@@ -47385,6 +47470,10 @@
     },
     "14d": {
      "pct": -8.19,
+     "win": null
+    },
+    "21d": {
+     "pct": -4.36,
      "win": null
     }
    }
@@ -49382,6 +49471,10 @@
     "7d": {
      "pct": -17.8,
      "win": null
+    },
+    "14d": {
+     "pct": -14.37,
+     "win": null
     }
    }
   },
@@ -49402,6 +49495,10 @@
    "outcomes": {
     "7d": {
      "pct": -17.8,
+     "win": false
+    },
+    "14d": {
+     "pct": -14.37,
      "win": false
     }
    }
@@ -49574,6 +49671,10 @@
     "7d": {
      "pct": -1.91,
      "win": false
+    },
+    "14d": {
+     "pct": -5.78,
+     "win": false
     }
    }
   },
@@ -49594,6 +49695,10 @@
    "outcomes": {
     "7d": {
      "pct": -17.8,
+     "win": true
+    },
+    "14d": {
+     "pct": -14.37,
      "win": true
     }
    }
@@ -49616,6 +49721,10 @@
     "7d": {
      "pct": -17.8,
      "win": true
+    },
+    "14d": {
+     "pct": -14.37,
+     "win": true
     }
    }
   },
@@ -49636,6 +49745,10 @@
    "outcomes": {
     "7d": {
      "pct": -17.8,
+     "win": false
+    },
+    "14d": {
+     "pct": -14.37,
      "win": false
     }
    }
@@ -49658,6 +49771,10 @@
     "7d": {
      "pct": -17.8,
      "win": false
+    },
+    "14d": {
+     "pct": -14.37,
+     "win": false
     }
    }
   },
@@ -49678,6 +49795,10 @@
    "outcomes": {
     "7d": {
      "pct": -17.8,
+     "win": false
+    },
+    "14d": {
+     "pct": -14.37,
      "win": false
     }
    }
@@ -49700,6 +49821,10 @@
     "7d": {
      "pct": -17.8,
      "win": true
+    },
+    "14d": {
+     "pct": -14.37,
+     "win": true
     }
    }
   },
@@ -49720,6 +49845,10 @@
    "outcomes": {
     "7d": {
      "pct": -17.8,
+     "win": true
+    },
+    "14d": {
+     "pct": -14.37,
      "win": true
     }
    }
@@ -49742,6 +49871,10 @@
     "7d": {
      "pct": -17.8,
      "win": false
+    },
+    "14d": {
+     "pct": -14.37,
+     "win": false
     }
    }
   },
@@ -49762,6 +49895,10 @@
    "outcomes": {
     "7d": {
      "pct": -17.8,
+     "win": false
+    },
+    "14d": {
+     "pct": -14.37,
      "win": false
     }
    }
@@ -49784,6 +49921,10 @@
     "7d": {
      "pct": -17.8,
      "win": false
+    },
+    "14d": {
+     "pct": -14.37,
+     "win": false
     }
    }
   },
@@ -49804,6 +49945,10 @@
    "outcomes": {
     "7d": {
      "pct": -17.8,
+     "win": true
+    },
+    "14d": {
+     "pct": -14.37,
      "win": true
     }
    }
@@ -49826,6 +49971,10 @@
     "7d": {
      "pct": -17.8,
      "win": true
+    },
+    "14d": {
+     "pct": -14.37,
+     "win": true
     }
    }
   },
@@ -49847,6 +49996,10 @@
     "7d": {
      "pct": -17.8,
      "win": true
+    },
+    "14d": {
+     "pct": -14.37,
+     "win": true
     }
    }
   },
@@ -49867,6 +50020,10 @@
    "outcomes": {
     "7d": {
      "pct": -17.8,
+     "win": true
+    },
+    "14d": {
+     "pct": -14.37,
      "win": true
     }
    }
@@ -49972,6 +50129,10 @@
    "outcomes": {
     "7d": {
      "pct": -10.97,
+     "win": null
+    },
+    "14d": {
+     "pct": -24.07,
      "win": null
     }
    }
@@ -51915,7 +52076,12 @@
    "video_title": "Tesla Stock Price Analysis | Top $TSLA Levels To Watch for December 10th, 2026",
    "date": "2026-12-09",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 4.17,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -51931,7 +52097,12 @@
    "video_title": "Tesla Stock Price Analysis | Top $TSLA Levels To Watch for December 10th, 2026",
    "date": "2026-12-09",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 4.17,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -51947,7 +52118,12 @@
    "video_title": "Tesla Stock Price Analysis | Top $TSLA Levels To Watch for December 10th, 2026",
    "date": "2026-12-09",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 4.17,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -51963,7 +52139,12 @@
    "video_title": "Tesla Stock Price Analysis | Top $TSLA Levels To Watch for December 10th, 2026",
    "date": "2026-12-09",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 4.17,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -51979,7 +52160,12 @@
    "video_title": "Tesla Stock Price Analysis | Top $TSLA Levels To Watch for December 10th, 2026",
    "date": "2026-12-09",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 4.17,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -51995,7 +52181,12 @@
    "video_title": "Tesla Stock Price Analysis | Top $TSLA Levels To Watch for December 10th, 2026",
    "date": "2026-12-09",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 4.17,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -52011,7 +52202,12 @@
    "video_title": "Tesla Stock Price Analysis | Top $TSLA Levels To Watch for December 10th, 2026",
    "date": "2026-12-09",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 4.17,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -52075,7 +52271,12 @@
    "video_title": "So Who Owns Terafab, Tesla Or SpaceX?",
    "date": "2026-12-09",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 4.17,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -52091,7 +52292,12 @@
    "video_title": "#TSLA JUST HIT MAJOR SUPPORT \u2014 IS IT TIME TO FLIP BULLISH? #Tesla #daytrading",
    "date": "2026-12-09",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 4.17,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "AVGO",
@@ -52123,7 +52329,12 @@
    "video_title": "Every Tesla Or SpaceX Investor Needs This List",
    "date": "2026-12-09",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 4.17,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "SPCX",
@@ -52139,7 +52350,12 @@
    "video_title": "$SPCX Update: What Needs to Happen Before I Turn Bullish",
    "date": "2026-12-09",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 6.69,
+     "win": null
+    }
+   }
   },
   {
    "ticker": "SPCX",
@@ -52155,7 +52371,12 @@
    "video_title": "$SPCX Update: What Needs to Happen Before I Turn Bullish",
    "date": "2026-12-09",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 6.69,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "NVDA",
@@ -52171,7 +52392,12 @@
    "video_title": "Semis, Neo Clouds & Memory in Our Strongest Buy Zone (Fed Day)",
    "date": "2026-12-09",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": -7.18,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "NVDA",
@@ -52187,7 +52413,12 @@
    "video_title": "Semis, Neo Clouds & Memory in Our Strongest Buy Zone (Fed Day)",
    "date": "2026-12-09",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": -7.18,
+     "win": null
+    }
+   }
   },
   {
    "ticker": "SOXX",
@@ -52203,7 +52434,12 @@
    "video_title": "Semis, Neo Clouds & Memory in Our Strongest Buy Zone (Fed Day)",
    "date": "2026-12-09",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 0.95,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -52283,7 +52519,12 @@
    "video_title": "My Exact Entry & Exit Rules ($DUOL & $APP Breakdown)",
    "date": "2026-12-09",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": -1.79,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "DUOL",
@@ -52299,7 +52540,12 @@
    "video_title": "My Exact Entry & Exit Rules ($DUOL & $APP Breakdown)",
    "date": "2026-12-09",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": -1.79,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "APP",
@@ -52315,7 +52561,12 @@
    "video_title": "My Exact Entry & Exit Rules ($DUOL & $APP Breakdown)",
    "date": "2026-12-09",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 2.57,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "APP",
@@ -52331,7 +52582,12 @@
    "video_title": "My Exact Entry & Exit Rules ($DUOL & $APP Breakdown)",
    "date": "2026-12-09",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 2.57,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "SPY",
@@ -53962,6 +54218,662 @@
    "channel": "Brighter with Herbert",
    "video_title": "Wait\u2026 Tesla Already Built HOW Many Optimus Robots?",
    "date": "2026-12-16",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "NVDA",
+   "direction": "long",
+   "kind": "call",
+   "entry": 120,
+   "stop": null,
+   "target": null,
+   "horizon_days": 365,
+   "quote": "we talked about how this right here between 120 to 113 is essentially the long-term most optimal entry point for this stock and all stocks.",
+   "video_id": "2FaeI0E3kX4",
+   "channel": "Traders Helping Traders",
+   "video_title": "NVDA Hits Major $138\u2013$144 Resistance: How to Hedge Before the $145 Breakout (MU, AMD, SMH)",
+   "date": "2026-12-17",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "NVDA",
+   "direction": "neutral",
+   "kind": "call",
+   "entry": 138,
+   "stop": null,
+   "target": 145,
+   "horizon_days": null,
+   "quote": "What I would do instead is set a hedge up as we're moving into 138 up into 144. What I would do is make the position delta neutral",
+   "video_id": "2FaeI0E3kX4",
+   "channel": "Traders Helping Traders",
+   "video_title": "NVDA Hits Major $138\u2013$144 Resistance: How to Hedge Before the $145 Breakout (MU, AMD, SMH)",
+   "date": "2026-12-17",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "NVDA",
+   "direction": "long",
+   "kind": "opinion",
+   "entry": 145,
+   "stop": null,
+   "target": null,
+   "horizon_days": null,
+   "quote": "if I was a short-term trader, I would need to see price push above 145 and hold there for multiple sessions. That will flip the band green.",
+   "video_id": "2FaeI0E3kX4",
+   "channel": "Traders Helping Traders",
+   "video_title": "NVDA Hits Major $138\u2013$144 Resistance: How to Hedge Before the $145 Breakout (MU, AMD, SMH)",
+   "date": "2026-12-17",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "MU",
+   "direction": "neutral",
+   "kind": "opinion",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "horizon_days": null,
+   "quote": "MU has finally broken above over that band, but AMD is pushing into this band as well.",
+   "video_id": "2FaeI0E3kX4",
+   "channel": "Traders Helping Traders",
+   "video_title": "NVDA Hits Major $138\u2013$144 Resistance: How to Hedge Before the $145 Breakout (MU, AMD, SMH)",
+   "date": "2026-12-17",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "AMD",
+   "direction": "neutral",
+   "kind": "opinion",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "horizon_days": null,
+   "quote": "until these bands flip green, this is where I would be probably be putting a hedge in place long term.",
+   "video_id": "2FaeI0E3kX4",
+   "channel": "Traders Helping Traders",
+   "video_title": "NVDA Hits Major $138\u2013$144 Resistance: How to Hedge Before the $145 Breakout (MU, AMD, SMH)",
+   "date": "2026-12-17",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "SMH",
+   "direction": "neutral",
+   "kind": "opinion",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "horizon_days": null,
+   "quote": "as well as uh SMH, which is the other VanEck semiconductor. So you can see that all of these names, semis are now pushing into this resistance.",
+   "video_id": "2FaeI0E3kX4",
+   "channel": "Traders Helping Traders",
+   "video_title": "NVDA Hits Major $138\u2013$144 Resistance: How to Hedge Before the $145 Breakout (MU, AMD, SMH)",
+   "date": "2026-12-17",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "long",
+   "kind": "opinion",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "horizon_days": null,
+   "quote": "if you think that Tesla is going to miss the boat, you're mistaken. ... there are infinite boats remaining to be launched. Uh there's plenty of time.",
+   "video_id": "4AEY55ur_A4",
+   "channel": "Brighter with Herbert",
+   "video_title": "50 Tesla Semis Delivered As Driverless Trucks Hit Texas",
+   "date": "2026-12-17",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "AVGO",
+   "direction": "long",
+   "kind": "call",
+   "entry": 340,
+   "stop": null,
+   "target": null,
+   "horizon_days": null,
+   "quote": "this is kind of the area I would have been focusing on that 340 or less DCA is kind of what I told you guys. It's now 381.",
+   "video_id": "5Ml4kED0FNM",
+   "channel": "Mr. FIRED Up Wealth",
+   "video_title": "Missed the Bottom? 7 Best Stocks to Buy Now!",
+   "date": "2026-12-17",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "GLW",
+   "direction": "long",
+   "kind": "call",
+   "entry": 100,
+   "stop": null,
+   "target": null,
+   "horizon_days": null,
+   "quote": "there's certainly upside here, but I'd much rather buy it under $100 a share.",
+   "video_id": "5Ml4kED0FNM",
+   "channel": "Mr. FIRED Up Wealth",
+   "video_title": "Missed the Bottom? 7 Best Stocks to Buy Now!",
+   "date": "2026-12-17",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "MU",
+   "direction": "long",
+   "kind": "opinion",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "horizon_days": null,
+   "quote": "I don't necessarily agree with Wells Fargo that $860 is the price target. I think you could easily see this stock at new all-time highs.",
+   "video_id": "5Ml4kED0FNM",
+   "channel": "Mr. FIRED Up Wealth",
+   "video_title": "Missed the Bottom? 7 Best Stocks to Buy Now!",
+   "date": "2026-12-17",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "SNDK",
+   "direction": "long",
+   "kind": "opinion",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "horizon_days": null,
+   "quote": "You could probably make a pretty strong argument even buying it at 95.",
+   "video_id": "5Ml4kED0FNM",
+   "channel": "Mr. FIRED Up Wealth",
+   "video_title": "Missed the Bottom? 7 Best Stocks to Buy Now!",
+   "date": "2026-12-17",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "PEP",
+   "direction": "long",
+   "kind": "opinion",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "horizon_days": null,
+   "quote": "Pepsi's probably in a buy zone still if you're a a dividend investor.",
+   "video_id": "5Ml4kED0FNM",
+   "channel": "Mr. FIRED Up Wealth",
+   "video_title": "Missed the Bottom? 7 Best Stocks to Buy Now!",
+   "date": "2026-12-17",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "QQQ",
+   "direction": "neutral",
+   "kind": "opinion",
+   "entry": null,
+   "stop": null,
+   "target": 660,
+   "horizon_days": null,
+   "quote": "the Nasdaq needs to hold over $660 as we head into Friday's session and Monday's session.",
+   "video_id": "MTXL0od5wag",
+   "channel": "Traders Helping Traders",
+   "video_title": "SPY & QQQ Hit a Make-or-Break Level: What Flips Us Bullish & How I'd Hedge Here",
+   "date": "2026-12-17",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "QQQ",
+   "direction": "long",
+   "kind": "opinion",
+   "entry": 660,
+   "stop": null,
+   "target": null,
+   "horizon_days": null,
+   "quote": "anything sub 660 for QQQ is a really good long-term buying opportunity, and we still stand by that.",
+   "video_id": "MTXL0od5wag",
+   "channel": "Traders Helping Traders",
+   "video_title": "SPY & QQQ Hit a Make-or-Break Level: What Flips Us Bullish & How I'd Hedge Here",
+   "date": "2026-12-17",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "QQQ",
+   "direction": "short",
+   "kind": "call",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "horizon_days": null,
+   "quote": "I'd be buying some puts against the longs that I have. And then if the band turns green, I remove the hedge, let the bad boy run.",
+   "video_id": "MTXL0od5wag",
+   "channel": "Traders Helping Traders",
+   "video_title": "SPY & QQQ Hit a Make-or-Break Level: What Flips Us Bullish & How I'd Hedge Here",
+   "date": "2026-12-17",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "SPY",
+   "direction": "short",
+   "kind": "call",
+   "entry": 725,
+   "stop": 730,
+   "target": null,
+   "horizon_days": null,
+   "quote": "Looking at the S&P 500, I'd be initiating a hedge anywhere between 717 to 725, pulling the hedge off if we flip green and hold multiple sessions over 730.",
+   "video_id": "MTXL0od5wag",
+   "channel": "Traders Helping Traders",
+   "video_title": "SPY & QQQ Hit a Make-or-Break Level: What Flips Us Bullish & How I'd Hedge Here",
+   "date": "2026-12-17",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "short",
+   "kind": "call",
+   "entry": 376.79,
+   "stop": null,
+   "target": 347.34,
+   "horizon_days": 5,
+   "quote": "if you're a three to five day swing trader, you may be short now at 376.79.",
+   "video_id": "O1h4JpAljkQ",
+   "channel": "Wicked Stocks",
+   "video_title": "Tesla Stock Price Analysis | Top $TSLA Levels To Watch for December 18th, 2026",
+   "date": "2026-12-17",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "long",
+   "kind": "call",
+   "entry": 347.34,
+   "stop": null,
+   "target": 376.79,
+   "horizon_days": null,
+   "quote": "the name of the game is buying the mid to upper 340s and selling the 420s.",
+   "video_id": "O1h4JpAljkQ",
+   "channel": "Wicked Stocks",
+   "video_title": "Tesla Stock Price Analysis | Top $TSLA Levels To Watch for December 18th, 2026",
+   "date": "2026-12-17",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "short",
+   "kind": "call",
+   "entry": 346.78,
+   "stop": null,
+   "target": 269.49,
+   "horizon_days": null,
+   "quote": "if we did close today below 34678 is play the short side of the market... then expecting 26949.",
+   "video_id": "O1h4JpAljkQ",
+   "channel": "Wicked Stocks",
+   "video_title": "Tesla Stock Price Analysis | Top $TSLA Levels To Watch for December 18th, 2026",
+   "date": "2026-12-17",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "short",
+   "kind": "call",
+   "entry": 420.17,
+   "stop": null,
+   "target": 347.34,
+   "horizon_days": 35,
+   "quote": "we can make our way back into the low 420s again where this market can be sold and uh held uh holding a short position back into the 340s.",
+   "video_id": "O1h4JpAljkQ",
+   "channel": "Wicked Stocks",
+   "video_title": "Tesla Stock Price Analysis | Top $TSLA Levels To Watch for December 18th, 2026",
+   "date": "2026-12-17",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "AAPL",
+   "direction": "long",
+   "kind": "opinion",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "horizon_days": 90,
+   "quote": "if I really wanted to own Apple, this is a pretty damn good place to be doing it.",
+   "video_id": "SEjd44Bnnu4",
+   "channel": "Traders Helping Traders",
+   "video_title": "Mag 7 Stocks Ranked: Which Ones Are in Long-Term Buy Zones (and Which I'm Avoiding)",
+   "date": "2026-12-17",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "MSFT",
+   "direction": "long",
+   "kind": "call",
+   "entry": 380,
+   "stop": null,
+   "target": null,
+   "horizon_days": 180,
+   "quote": "if you're ever buying anywhere under $420 to $380, you are getting a discounted pricing for a 6 to 12 month period.",
+   "video_id": "SEjd44Bnnu4",
+   "channel": "Traders Helping Traders",
+   "video_title": "Mag 7 Stocks Ranked: Which Ones Are in Long-Term Buy Zones (and Which I'm Avoiding)",
+   "date": "2026-12-17",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "GOOGL",
+   "direction": "long",
+   "kind": "opinion",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "horizon_days": 365,
+   "quote": "Long term, using our monthly band, this is a beautiful time to be going long on Google.",
+   "video_id": "SEjd44Bnnu4",
+   "channel": "Traders Helping Traders",
+   "video_title": "Mag 7 Stocks Ranked: Which Ones Are in Long-Term Buy Zones (and Which I'm Avoiding)",
+   "date": "2026-12-17",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "AMZN",
+   "direction": "long",
+   "kind": "call",
+   "entry": 240,
+   "stop": null,
+   "target": null,
+   "horizon_days": 180,
+   "quote": "The optimal time to enter would be under $240. Anything sub 240 is absolutely insane.",
+   "video_id": "SEjd44Bnnu4",
+   "channel": "Traders Helping Traders",
+   "video_title": "Mag 7 Stocks Ranked: Which Ones Are in Long-Term Buy Zones (and Which I'm Avoiding)",
+   "date": "2026-12-17",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "NVDA",
+   "direction": "long",
+   "kind": "opinion",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "horizon_days": 365,
+   "quote": "if I was looking to be buying Nvidia for the next 12 24 months, this is a beautiful place to do it.",
+   "video_id": "SEjd44Bnnu4",
+   "channel": "Traders Helping Traders",
+   "video_title": "Mag 7 Stocks Ranked: Which Ones Are in Long-Term Buy Zones (and Which I'm Avoiding)",
+   "date": "2026-12-17",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "NVDA",
+   "direction": "neutral",
+   "kind": "call",
+   "entry": null,
+   "stop": null,
+   "target": 134,
+   "horizon_days": 14,
+   "quote": "I do think that Nvidia here is probably going to try to move its way back up to 125, maybe 130 in the next couple of weeks.",
+   "video_id": "SEjd44Bnnu4",
+   "channel": "Traders Helping Traders",
+   "video_title": "Mag 7 Stocks Ranked: Which Ones Are in Long-Term Buy Zones (and Which I'm Avoiding)",
+   "date": "2026-12-17",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "META",
+   "direction": "neutral",
+   "kind": "call",
+   "entry": 640,
+   "stop": null,
+   "target": null,
+   "horizon_days": null,
+   "quote": "For me, this would be considered a hold. On the daily time frame, I do think that if price can pull back to 640, 650, this could be a good buying opportunity.",
+   "video_id": "SEjd44Bnnu4",
+   "channel": "Traders Helping Traders",
+   "video_title": "Mag 7 Stocks Ranked: Which Ones Are in Long-Term Buy Zones (and Which I'm Avoiding)",
+   "date": "2026-12-17",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "long",
+   "kind": "call",
+   "entry": 360,
+   "stop": null,
+   "target": null,
+   "horizon_days": 540,
+   "quote": "I think anything under 360 is a really good time to do it. But I would expect worst case to be underwater a little bit and see maybe worst case a move to $300",
+   "video_id": "SEjd44Bnnu4",
+   "channel": "Traders Helping Traders",
+   "video_title": "Mag 7 Stocks Ranked: Which Ones Are in Long-Term Buy Zones (and Which I'm Avoiding)",
+   "date": "2026-12-17",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "ALAB",
+   "direction": "long",
+   "kind": "call",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "horizon_days": 365,
+   "quote": "If price can get back above that daily band and buying pressure can come in, this to me is considered the long-term bottom and we're probably going to go on about an 87 to maybe even 100 plus percent move in the next 12 ",
+   "video_id": "TzpbGQ6s7MY",
+   "channel": "Traders Helping Traders",
+   "video_title": "4 Long-Term Stock Setups at Major Buy Zones (APLD, MRVL, ALAB, CRDO)",
+   "date": "2026-12-17",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "ALAB",
+   "direction": "long",
+   "kind": "opinion",
+   "entry": 260,
+   "stop": null,
+   "target": null,
+   "horizon_days": 730,
+   "quote": "anything for the 12 to 24 months below $260 is considered a great discount and anything below $180, which was hit just a couple of weeks ago, is considered an insane long-term buying opportunity.",
+   "video_id": "TzpbGQ6s7MY",
+   "channel": "Traders Helping Traders",
+   "video_title": "4 Long-Term Stock Setups at Major Buy Zones (APLD, MRVL, ALAB, CRDO)",
+   "date": "2026-12-17",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "CRDO",
+   "direction": "long",
+   "kind": "call",
+   "entry": 160,
+   "stop": null,
+   "target": null,
+   "horizon_days": null,
+   "quote": "Buying anything under $160 long term is considered to be a phenomenal buying opportunity.",
+   "video_id": "TzpbGQ6s7MY",
+   "channel": "Traders Helping Traders",
+   "video_title": "4 Long-Term Stock Setups at Major Buy Zones (APLD, MRVL, ALAB, CRDO)",
+   "date": "2026-12-17",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "CRDO",
+   "direction": "long",
+   "kind": "call",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "horizon_days": null,
+   "quote": "What I would need to see short term is price break above the daily band and the daily band to flip green. Now that we are inside of this long term buy zone, a flip over that green level would be more than enough for me t",
+   "video_id": "TzpbGQ6s7MY",
+   "channel": "Traders Helping Traders",
+   "video_title": "4 Long-Term Stock Setups at Major Buy Zones (APLD, MRVL, ALAB, CRDO)",
+   "date": "2026-12-17",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "APLD",
+   "direction": "long",
+   "kind": "call",
+   "entry": 11,
+   "stop": null,
+   "target": null,
+   "horizon_days": null,
+   "quote": "looks like price is probably going to come back up into $11 and then we have to see price actually focus on getting over that level.",
+   "video_id": "TzpbGQ6s7MY",
+   "channel": "Traders Helping Traders",
+   "video_title": "4 Long-Term Stock Setups at Major Buy Zones (APLD, MRVL, ALAB, CRDO)",
+   "date": "2026-12-17",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "APLD",
+   "direction": "long",
+   "kind": "opinion",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "horizon_days": null,
+   "quote": "So APLD, beautiful long term buy zone. Short term, I need price back over that level.",
+   "video_id": "TzpbGQ6s7MY",
+   "channel": "Traders Helping Traders",
+   "video_title": "4 Long-Term Stock Setups at Major Buy Zones (APLD, MRVL, ALAB, CRDO)",
+   "date": "2026-12-17",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "MRVL",
+   "direction": "long",
+   "kind": "call",
+   "entry": null,
+   "stop": null,
+   "target": 212,
+   "horizon_days": null,
+   "quote": "it looks like price is going to try to sweep this and move its way back up to about 200, 208, 212.",
+   "video_id": "TzpbGQ6s7MY",
+   "channel": "Traders Helping Traders",
+   "video_title": "4 Long-Term Stock Setups at Major Buy Zones (APLD, MRVL, ALAB, CRDO)",
+   "date": "2026-12-17",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "MRVL",
+   "direction": "long",
+   "kind": "opinion",
+   "entry": null,
+   "stop": null,
+   "target": 230,
+   "horizon_days": null,
+   "quote": "If I were to turn on the VP, the volume pro, you'll see big gap up to about 230. So MRVL looks really, really good, but has not confirmed the flip just yet.",
+   "video_id": "TzpbGQ6s7MY",
+   "channel": "Traders Helping Traders",
+   "video_title": "4 Long-Term Stock Setups at Major Buy Zones (APLD, MRVL, ALAB, CRDO)",
+   "date": "2026-12-17",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "long",
+   "kind": "call",
+   "entry": 346.84,
+   "stop": null,
+   "target": 420.17,
+   "horizon_days": 35,
+   "quote": "holding above the mid to upper 340s does indeed keep that 4207 level in reach again over the next 3 to 5 weeks or less. It really is buying the mid to upper 340s, selling the 420s, 430s",
+   "video_id": "ddmGkde8-_0",
+   "channel": "Wicked Stocks",
+   "video_title": "#TSLA IS APPROACHING A BREAKOUT \u2014 HOW MUCH HIGHER CAN IT GO? #Tesla #daytrading",
+   "date": "2026-12-17",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "long",
+   "kind": "call",
+   "entry": 376.79,
+   "stop": null,
+   "target": 397.3,
+   "horizon_days": 10,
+   "quote": "if settled above that 3 to 5day swing trade southbound ... does shift to the upside 39730, then likely by the end of next week or sooner",
+   "video_id": "ddmGkde8-_0",
+   "channel": "Wicked Stocks",
+   "video_title": "#TSLA IS APPROACHING A BREAKOUT \u2014 HOW MUCH HIGHER CAN IT GO? #Tesla #daytrading",
+   "date": "2026-12-17",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "short",
+   "kind": "call",
+   "entry": 376.79,
+   "stop": null,
+   "target": null,
+   "horizon_days": 7,
+   "quote": "We also mentioned how 7679 may well be sold as a 3 to 5day swing trade to the downside.",
+   "video_id": "ddmGkde8-_0",
+   "channel": "Wicked Stocks",
+   "video_title": "#TSLA IS APPROACHING A BREAKOUT \u2014 HOW MUCH HIGHER CAN IT GO? #Tesla #daytrading",
+   "date": "2026-12-17",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "short",
+   "kind": "opinion",
+   "entry": null,
+   "stop": null,
+   "target": 269.49,
+   "horizon_days": 70,
+   "quote": "if we do close the week tomorrow below 34678, the market has indicated as much. It has tipped its hand to the downside. the 26949 level then likely by the end of February",
+   "video_id": "ddmGkde8-_0",
+   "channel": "Wicked Stocks",
+   "video_title": "#TSLA IS APPROACHING A BREAKOUT \u2014 HOW MUCH HIGHER CAN IT GO? #Tesla #daytrading",
+   "date": "2026-12-17",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "long",
+   "kind": "opinion",
+   "entry": 269.49,
+   "stop": null,
+   "target": null,
+   "horizon_days": null,
+   "quote": "I call this 230s 260 support investment grade support in that it's the kind of support where you could buy Tesla and just sort of tuck it away in your portfolio for the long haul.",
+   "video_id": "ddmGkde8-_0",
+   "channel": "Wicked Stocks",
+   "video_title": "#TSLA IS APPROACHING A BREAKOUT \u2014 HOW MUCH HIGHER CAN IT GO? #Tesla #daytrading",
+   "date": "2026-12-17",
    "affiliated": false,
    "outcomes": {}
   }
