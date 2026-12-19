@@ -348,6 +348,7 @@
   "NLlWSRZ-QMw",
   "NSKl-JceZnQ",
   "NSwY_VzwGNc",
+  "NTkH-_2ND8c",
   "NZQJdLBMzpI",
   "NaPT81OdwSk",
   "NdRn5o2eQjE",
@@ -475,6 +476,7 @@
   "W-SpZPz6c1I",
   "W5yOzQYXMjE",
   "W7Eo0Eauvjg",
+  "W8PZ5b8EtiE",
   "W9devqWsI1E",
   "WFtBe5d6ABw",
   "WHLVq1oImYQ",
@@ -522,6 +524,7 @@
   "_6FkiV0PTF0",
   "_BX81KgV-gE",
   "_CZrR8Tj31c",
+  "_Fa75zuW_Gc",
   "_XEk_4PH02c",
   "_YJ5YwGcmV0",
   "_bP0huIx4z4",
@@ -750,6 +753,7 @@
   "pz9RWQJXk8w",
   "pzki89iQbd4",
   "q-FkaFq2zjQ",
+  "q0pbjLnvIQk",
   "q2QsDYKVUcw",
   "q5g-d59_TgU",
   "qBA52Sfhy7U",
@@ -47500,6 +47504,10 @@
     "14d": {
      "pct": -13.03,
      "win": false
+    },
+    "21d": {
+     "pct": -5.99,
+     "win": false
     }
    }
   },
@@ -50046,6 +50054,10 @@
     "7d": {
      "pct": -15.52,
      "win": false
+    },
+    "14d": {
+     "pct": -4.52,
+     "win": false
     }
    }
   },
@@ -50067,6 +50079,10 @@
     "7d": {
      "pct": -10.15,
      "win": false
+    },
+    "14d": {
+     "pct": 11.44,
+     "win": true
     }
    }
   },
@@ -50088,6 +50104,10 @@
     "7d": {
      "pct": -4.93,
      "win": true
+    },
+    "14d": {
+     "pct": 0.88,
+     "win": false
     }
    }
   },
@@ -50108,6 +50128,10 @@
    "outcomes": {
     "7d": {
      "pct": -1.62,
+     "win": true
+    },
+    "14d": {
+     "pct": -0.74,
      "win": true
     }
    }
@@ -50155,6 +50179,10 @@
     "7d": {
      "pct": -9.82,
      "win": false
+    },
+    "14d": {
+     "pct": -12.2,
+     "win": false
     }
    }
   },
@@ -50175,6 +50203,10 @@
    "outcomes": {
     "7d": {
      "pct": -9.82,
+     "win": true
+    },
+    "14d": {
+     "pct": -12.2,
      "win": true
     }
    }
@@ -50197,6 +50229,10 @@
     "7d": {
      "pct": -18.1,
      "win": true
+    },
+    "14d": {
+     "pct": -11.47,
+     "win": true
     }
    }
   },
@@ -50218,6 +50254,10 @@
     "7d": {
      "pct": -18.1,
      "win": false
+    },
+    "14d": {
+     "pct": -11.47,
+     "win": false
     }
    }
   },
@@ -50238,6 +50278,10 @@
    "outcomes": {
     "7d": {
      "pct": -18.1,
+     "win": null
+    },
+    "14d": {
+     "pct": -11.47,
      "win": null
     }
    }
@@ -50410,6 +50454,10 @@
     "7d": {
      "pct": -18.1,
      "win": false
+    },
+    "14d": {
+     "pct": -11.47,
+     "win": false
     }
    }
   },
@@ -50452,6 +50500,10 @@
     "7d": {
      "pct": -18.1,
      "win": true
+    },
+    "14d": {
+     "pct": -11.47,
+     "win": true
     }
    }
   },
@@ -50472,6 +50524,10 @@
    "outcomes": {
     "7d": {
      "pct": -18.1,
+     "win": true
+    },
+    "14d": {
+     "pct": -11.47,
      "win": true
     }
    }
@@ -50494,6 +50550,10 @@
     "7d": {
      "pct": -18.1,
      "win": false
+    },
+    "14d": {
+     "pct": -11.47,
+     "win": false
     }
    }
   },
@@ -50514,6 +50574,10 @@
    "outcomes": {
     "7d": {
      "pct": -18.1,
+     "win": true
+    },
+    "14d": {
+     "pct": -11.47,
      "win": true
     }
    }
@@ -51708,7 +51772,12 @@
    "video_title": "5 Stocks I\u2019m Buying After Earnings and Downgrades | Best Stocks to Buy Now!",
    "date": "2026-12-10",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 20.58,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "MU",
@@ -51724,7 +51793,12 @@
    "video_title": "5 Stocks I\u2019m Buying After Earnings and Downgrades | Best Stocks to Buy Now!",
    "date": "2026-12-10",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 21.14,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "SNDK",
@@ -51740,7 +51814,12 @@
    "video_title": "5 Stocks I\u2019m Buying After Earnings and Downgrades | Best Stocks to Buy Now!",
    "date": "2026-12-10",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 13.02,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "GLW",
@@ -51756,7 +51835,12 @@
    "video_title": "5 Stocks I\u2019m Buying After Earnings and Downgrades | Best Stocks to Buy Now!",
    "date": "2026-12-10",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 10.84,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "GLW",
@@ -51772,7 +51856,12 @@
    "video_title": "5 Stocks I\u2019m Buying After Earnings and Downgrades | Best Stocks to Buy Now!",
    "date": "2026-12-10",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 10.84,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "NVDA",
@@ -51788,7 +51877,12 @@
    "video_title": "5 Stocks I\u2019m Buying After Earnings and Downgrades | Best Stocks to Buy Now!",
    "date": "2026-12-10",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 9.72,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -51804,7 +51898,12 @@
    "video_title": "Elon Says Most People Should Wait For This",
    "date": "2026-12-10",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 8.09,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "RIVN",
@@ -51820,7 +51919,12 @@
    "video_title": "Elon Says Most People Should Wait For This",
    "date": "2026-12-10",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 7.36,
+     "win": null
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -52455,7 +52559,12 @@
    "video_title": "#TSLA ENTERS A PRIME BOTTOM-PICKING ZONE \u2014 BUT $344.31 MUST HOLD #Tesla #daytrading",
    "date": "2026-12-10",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 8.09,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -52471,7 +52580,12 @@
    "video_title": "#TSLA ENTERS A PRIME BOTTOM-PICKING ZONE \u2014 BUT $344.31 MUST HOLD #Tesla #daytrading",
    "date": "2026-12-10",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 8.09,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -52487,7 +52601,12 @@
    "video_title": "#TSLA ENTERS A PRIME BOTTOM-PICKING ZONE \u2014 BUT $344.31 MUST HOLD #Tesla #daytrading",
    "date": "2026-12-10",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 8.09,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -52503,7 +52622,12 @@
    "video_title": "#TSLA ENTERS A PRIME BOTTOM-PICKING ZONE \u2014 BUT $344.31 MUST HOLD #Tesla #daytrading",
    "date": "2026-12-10",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 8.09,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "DUOL",
@@ -52635,7 +52759,12 @@
    "video_title": "Tesla Stock Price Analysis | Top $TSLA Levels To Watch for December 11th, 2026",
    "date": "2026-12-10",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 8.09,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -52651,7 +52780,12 @@
    "video_title": "Tesla Stock Price Analysis | Top $TSLA Levels To Watch for December 11th, 2026",
    "date": "2026-12-10",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 8.09,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -52667,7 +52801,12 @@
    "video_title": "Tesla Stock Price Analysis | Top $TSLA Levels To Watch for December 11th, 2026",
    "date": "2026-12-10",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 8.09,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -54874,6 +55013,134 @@
    "channel": "Wicked Stocks",
    "video_title": "#TSLA IS APPROACHING A BREAKOUT \u2014 HOW MUCH HIGHER CAN IT GO? #Tesla #daytrading",
    "date": "2026-12-17",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "neutral",
+   "kind": "opinion",
+   "entry": null,
+   "stop": null,
+   "target": 400,
+   "horizon_days": null,
+   "quote": "I think it's going to be a no man's land. Up and down, give or take a little bit here and there. Might rally back up to kind of 400ish or whatever it is here.",
+   "video_id": "NTkH-_2ND8c",
+   "channel": "Brighter with Herbert",
+   "video_title": "What's Coming For Tesla and SpaceX in 2027?",
+   "date": "2026-12-18",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "SPCX",
+   "direction": "long",
+   "kind": "opinion",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "horizon_days": 365,
+   "quote": "one of my big predictions for 2027 is that I think SpaceX actually will have a great year, um stock wise. I think the stock wise they will outperform even what everyone is thinking",
+   "video_id": "NTkH-_2ND8c",
+   "channel": "Brighter with Herbert",
+   "video_title": "What's Coming For Tesla and SpaceX in 2027?",
+   "date": "2026-12-18",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "MU",
+   "direction": "long",
+   "kind": "opinion",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "horizon_days": null,
+   "quote": "I own Micron too. I I love these companies, but the market is not value value like they're not valuing them as much as I think they need to be valued.",
+   "video_id": "NTkH-_2ND8c",
+   "channel": "Brighter with Herbert",
+   "video_title": "What's Coming For Tesla and SpaceX in 2027?",
+   "date": "2026-12-18",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "short",
+   "kind": "call",
+   "entry": 376.79,
+   "stop": null,
+   "target": 357.94,
+   "horizon_days": 5,
+   "quote": "if you're a 3 to 5day swing trader, you may be short now at 376.79.",
+   "video_id": "q0pbjLnvIQk",
+   "channel": "Wicked Stocks",
+   "video_title": "#TSLA TESTS CRITICAL $376.79 RESISTANCE TODAY \u2014 A BREAKOUT TARGETS $397.30 #Tesla #daytrading",
+   "date": "2026-12-18",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "long",
+   "kind": "call",
+   "entry": 340,
+   "stop": null,
+   "target": 420.17,
+   "horizon_days": 35,
+   "quote": "the name of the game is buying the mid to upper 340s and selling the 420s if your time horizon is 3 to 5 weeks out.",
+   "video_id": "q0pbjLnvIQk",
+   "channel": "Wicked Stocks",
+   "video_title": "#TSLA TESTS CRITICAL $376.79 RESISTANCE TODAY \u2014 A BREAKOUT TARGETS $397.30 #Tesla #daytrading",
+   "date": "2026-12-18",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "short",
+   "kind": "call",
+   "entry": 346.78,
+   "stop": null,
+   "target": 269.49,
+   "horizon_days": null,
+   "quote": "If we did close today below 34678 is play the short side of the market. No compelling reason to be long Tesla into January February then expecting 26949.",
+   "video_id": "q0pbjLnvIQk",
+   "channel": "Wicked Stocks",
+   "video_title": "#TSLA TESTS CRITICAL $376.79 RESISTANCE TODAY \u2014 A BREAKOUT TARGETS $397.30 #Tesla #daytrading",
+   "date": "2026-12-18",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "exit",
+   "kind": "call",
+   "entry": null,
+   "stop": null,
+   "target": 420.17,
+   "horizon_days": 35,
+   "quote": "buying the mid to upper 340s and selling the 420s if your time horizon is 3 to 5 weeks out.",
+   "video_id": "q0pbjLnvIQk",
+   "channel": "Wicked Stocks",
+   "video_title": "#TSLA TESTS CRITICAL $376.79 RESISTANCE TODAY \u2014 A BREAKOUT TARGETS $397.30 #Tesla #daytrading",
+   "date": "2026-12-18",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "long",
+   "kind": "call",
+   "entry": 376.79,
+   "stop": null,
+   "target": 397.3,
+   "horizon_days": 7,
+   "quote": "if we close today above 376.79, we should by the end of the next week test 39730.",
+   "video_id": "q0pbjLnvIQk",
+   "channel": "Wicked Stocks",
+   "video_title": "#TSLA TESTS CRITICAL $376.79 RESISTANCE TODAY \u2014 A BREAKOUT TARGETS $397.30 #Tesla #daytrading",
+   "date": "2026-12-18",
    "affiliated": false,
    "outcomes": {}
   }
