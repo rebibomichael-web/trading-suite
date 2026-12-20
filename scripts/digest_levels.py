@@ -86,7 +86,8 @@ def guard_levels(levels, resolve):
             dropped.append((lv, why))
             continue
         lv = dict(lv, symbol=sym, index=sym in INDEX_NAMES.values(), item=item,
-                  verified="digits" if "digits" in tiers else "verbatim")
+                  verified="digits" if "digits" in tiers else "verbatim",
+                  anchors=near)
         if None in text_tiers(lv.get("note"), item["raw"], near).values():
             log(f"note dropped, unverified number: {sym} {lv['level']:g} {lv['note']!r}")
             lv["note"] = ""
@@ -157,7 +158,7 @@ X0, X1, ROW = 80, 400, 15                  # line start / end, minimum label spa
 
 
 def chart_levels(levels):
-    """{ticker: [levels high to low]} for tickers with enough verified levels.
+    """{ticker: [levels high to low]}, for tickers with enough verified levels.
     Two channels naming one price make one rung."""
     by = {}
     for lv in levels:
@@ -220,7 +221,7 @@ def draw_ladder(ticker, rungs, dest):
         a, b = y(min(resist)), y(max(below))
         ax.fill_between([X0, X1], a, b, color="#eaeef2", linewidth=0, zorder=0)
         if b - a >= 15:
-            ax.text(X0 + 8, (a + b) / 2, "range now", fontsize=11 * px, color="#59636e", va="center")
+            ax.text(X0 + 8, (a + b) / 2, "support to resistance", fontsize=11 * px, color="#59636e", va="center")
 
     targets = sorted(r["level"] for r in rungs if r["kind"] == "target")
     ys = [y(r["level"]) for r in rungs]

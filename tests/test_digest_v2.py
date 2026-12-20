@@ -541,3 +541,23 @@ def test_schedule_unchanged_and_override_is_manual_only():
     assert "- cron: '15 20 * * *'" in text
     assert ("DIGEST_FORMAT: ${{ github.event_name == 'workflow_dispatch' && "
             "inputs.digest_format != 'default' && inputs.digest_format || vars.DIGEST_FORMAT }}") in text
+
+
+# ── found by the first Actions dry run (nine tickers in one video) ──────────
+
+def test_two_separate_entries_are_not_shown_as_a_range():
+    it = dict(items()[0], raw="long above 393 and again above 524")
+    r = rec(direction="long", targets=[], stops=[], conditional_trigger=None,
+            entry={"type": "level", "levels": [393, 524], "quote": None})
+    assert C.guard_call(r, it)[0]["trigger"] == "393 / 524"
+
+
+def test_bullet_measurement_uses_the_guards_own_anchors(capsys):
+    its = items()
+    its[0]["raw"] = "buy 720, profit at 97406"
+    p = plan()
+    p["tickers"][0]["bullets"] = [{"label": "Setup", "text": "Target 974.06.", "source": "S1"}]
+    V.build(its, asker(assemble=p, levels={"levels": [
+        lv("TSLA", "support", 718, high=720), lv("TSLA", "target", 974.06)]}), "2026-12-20", OK_HEALTH)
+    out = capsys.readouterr().out
+    assert "tier 2 accepted TSLA 974.06" in out and "D2c TSLA" not in out

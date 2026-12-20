@@ -167,7 +167,9 @@ def guard_call(rec, item, anchors=()):
     stops = [s for s in rec.get("stops") or [] if levels([s["level"]])]
     trigger = text(rec.get("conditional_trigger"))
     if entry and not set(map(float, entry)) & source_numbers(trigger):
-        trigger = " · ".join(filter(None, ["–".join(fmt(v) for v in entry), trigger]))
+        # only a stated zone is a range; otherwise these are separate entries
+        joint = "–" if rec["entry"].get("type") == "zone" else " / "
+        trigger = " · ".join(filter(None, [joint.join(fmt(v) for v in entry), trigger]))
     if not (trigger or targets or stops):
         return None, dropped, restored
     call = str(rec["direction"]).capitalize()

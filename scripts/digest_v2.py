@@ -212,9 +212,8 @@ def measure_bullets(plan, items, levels):
         blocks.append((INDEX_TITLE, plan["index"]))
     failed, total = [], 0
     for name, block in blocks:
-        anchors = {v for lv in levels if lv["verified"] == "verbatim"
-                   and (lv["index"] if name == INDEX_TITLE else lv["symbol"] == name)
-                   for v in (lv["level"], lv.get("high")) if v is not None}
+        anchors = {v for lv in levels for v in lv["anchors"]
+                   if (lv["index"] if name == INDEX_TITLE else lv["symbol"] == name)}
         for b in block["bullets"]:
             tiers = text_tiers(b["text"], source_item(items, b["source"])["raw"], anchors)
             total += len(tiers)
@@ -327,8 +326,12 @@ def build(items, ask, day, health, x_unavailable=False, store=C.STORE, root=".",
     if not isinstance(levels, Exception):
         safe("bullet measurement", lambda: measure_bullets(plan, items, levels))
 
+    charts = safe("chart selection", lambda: L.chart_levels(need(levels)))
+
     def chart(ticker):
-        rungs = L.chart_levels(need(levels)).get(ticker)
+        if isinstance(charts, str):            # the levels step failed
+            raise RuntimeError("no levels")
+        rungs = charts.get(ticker)
         return chart_image(ticker, L.save_chart(ticker, rungs, day, root)) if rungs else ""
 
     def store_raw():
