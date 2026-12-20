@@ -11,7 +11,9 @@ import re
 
 from digest_guard import text_tiers, tier
 from digest_levels import cell, fmt, symbol_of
+from digest_levels import symbol_of
 from digest_parallel import run_parallel
+from digest_scope import IN_SCOPE
 from rec.rec_extract import extract_one, source_numbers
 
 STORE = os.path.join("ledger", "rec_calls.jsonl")   # append-only, one row per source
@@ -169,7 +171,8 @@ def guard_call(rec, item, anchors=()):
 
 
 def render_calls(rows, items, clean):
-    out, n_dropped = [], 0
+    """Only calls on an in-scope ticker are shown; append_raw has already stored them all."""
+    out, n_dropped, hidden = [], 0, 0
     anchors = call_anchors(rows, items)
     for row, item in zip(rows, items):
         who = item["who"] + (" (X)" if item["kind"] == "x" else "")
@@ -177,6 +180,9 @@ def render_calls(rows, items, clean):
         if speaker and speaker.lower() in item["summary"].lower() and speaker not in who:
             who += f" ({speaker})"
         for rec in row["recs"]:
+            if symbol_of(rec.get("ticker")) not in IN_SCOPE:
+                hidden += 1
+                continue
             cells, dropped, restored = guard_call(rec, item, anchors[ticker_of(rec)])
             if restored:
                 log(f"tier 2 accepted {item['who']} {ticker_of(rec)}: "
@@ -190,11 +196,11 @@ def render_calls(rows, items, clean):
                 continue
             out.append([who] + [cells[k] for k in
                                 ("ticker", "call", "trigger", "target", "stop", "horizon")])
-    log(f"{len(out)} call(s) shown, {n_dropped} level(s)/field(s) dropped by the source guard")
+    log(f"{len(out)} call(s) shown, {hidden} out of scope (ledger only), {n_dropped} level(s)/field(s) dropped by the source guard")
     failed = sum(1 for r in rows if r["llm_error"])
     note = f"\n\n*{failed} of {len(rows)} sources could not be checked for calls today*" if failed else ""
     if not out:
-        return "No new calls with a verified level or trigger today." + note
+        return "No new TSLA or index calls with a verified level or trigger today." + note
     return "\n".join(
         ["| Who | Ticker | Call | Trigger | Target | Flip / stop | Horizon |",
          "|---|---|---|---|---|---|---|"]

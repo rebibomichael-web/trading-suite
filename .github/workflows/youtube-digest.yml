@@ -86,38 +86,6 @@ jobs:
           echo "DIGEST_DAY=$(python scripts/digest_day.py day)" >> "$GITHUB_ENV"
           echo "digest day = $(python scripts/digest_day.py day) (Asia/Jerusalem; UTC now $(date -u +%FT%TZ))"
 
-      # v2 only: the tickers that get their own section come from the private
-      # trading-data repo. Only names are kept, outside the workspace, and the checkout
-      # is deleted before any model runs. Not fatal: without it v2 shows TSLA + indices.
-      - name: Detect trading-data token
-        id: data
-        if: env.DIGEST_FORMAT == 'v2'
-        env:
-          DATA_TOKEN: ${{ secrets.TRADING_DATA_TOKEN }}
-        run: echo "present=$([ -n "$DATA_TOKEN" ] && echo true || echo false)" >> "$GITHUB_OUTPUT"
-
-      - name: Checkout watchlist and holdings (private)
-        if: steps.data.outputs.present == 'true'
-        continue-on-error: true
-        uses: actions/checkout@v4
-        with:
-          repository: rebibomichael-web/trading-data
-          token: ${{ secrets.TRADING_DATA_TOKEN }}
-          path: .trading-data
-          persist-credentials: false
-          sparse-checkout-cone-mode: false
-          sparse-checkout: |
-            /swing/ohlcv_cache.json
-            /journal/fidelity/Portfolio_Positions_*.csv
-
-      - name: Build the section list, then drop the private files
-        if: steps.data.outputs.present == 'true'
-        continue-on-error: true
-        run: |
-          trap 'rm -rf .trading-data' EXIT
-          python scripts/digest_scope.py .trading-data "$RUNNER_TEMP/digest_scope.json"
-          echo "DIGEST_SCOPE_FILE=$RUNNER_TEMP/digest_scope.json" >> "$GITHUB_ENV"
-
       - name: Run digest
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
