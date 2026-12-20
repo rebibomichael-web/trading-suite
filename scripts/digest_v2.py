@@ -18,6 +18,7 @@ import os
 import re
 import urllib.parse
 
+import digest_calls as C
 import digest_levels as L
 from rec.rec_extract import parse_llm_json, source_numbers
 from x_posts import escape_for_issue
@@ -264,11 +265,13 @@ def render_health(health):
     return f"<!-- roster -->\n{body}\n<!-- /roster -->"
 
 
-def build(items, ask, day, health, x_unavailable=False):
+def build(items, ask, day, health, x_unavailable=False, store=C.STORE):
     """The whole v2 digest as markdown. Raises only if the prose itself cannot be
     assembled; the caller then uses the old format."""
     plan = assemble(items, ask)
     levels = L.extract_levels(material(items), lambda sid: source_item(items, sid), ask)
+    rows = C.extract_rows(items, ask)
+    C.append_raw(rows, store)
     parts = [V2_MARKER, top_line(items, day, x_unavailable)]
     for t in plan["tickers"]:
         parts += [heading(t["ticker"], t["state"]), render_bullets(t["bullets"], items)]
@@ -276,6 +279,7 @@ def build(items, ask, day, health, x_unavailable=False):
         parts += [heading(INDEX_TITLE, plan["index"]["state"]),
                   render_bullets(plan["index"]["bullets"], items),
                   L.render_index_table(levels, clean)]
+    parts += ["## New calls today", C.render_calls(rows, items, clean)]
     if plan["stories"]:
         parts.append(render_stories(plan["stories"], items))
     parts.append(render_sources(items))

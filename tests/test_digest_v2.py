@@ -9,6 +9,7 @@ import sys
 import pytest
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "scripts"))
+import digest_calls as C          # noqa: E402
 import digest_day as DD           # noqa: E402
 import digest_levels as L         # noqa: E402
 import digest_v2 as V             # noqa: E402
@@ -18,6 +19,11 @@ OK_HEALTH = {"total": 8, "fetched": 8, "errors": 0, "queued": 3, "missing": 0,
              "stale": 0, "table": "| Channel | Feed |\n|---|---|\n| SECRETROW | live |"}
 WS = ("TSLA failed twice at 376.79. A close above 376.79 targets 397.30, then 420.17. "
       "Intraday support 357.94. A close below 346.78 targets 269.49.")
+
+
+@pytest.fixture(autouse=True)
+def in_tmp(tmp_path, monkeypatch):
+    monkeypatch.chdir(tmp_path)          # the call store and charts land here
 
 
 def items():
@@ -56,7 +62,11 @@ def asker(assemble=None, levels=None, calls=None):
         elif "PRICE LEVEL a source states" in instructions:
             r = {"levels": []} if levels is None else levels
         else:
-            r = {"recs": []} if calls is None else calls
+            if isinstance(calls, Exception):
+                raise calls
+            # calls = {channel: reply}; the sources run in threads, so no ordering
+            r = next((v for k, v in (calls or {}).items() if f"CHANNEL: {k}\n" in instructions),
+                     {"recs": []})
         if isinstance(r, list):
             r = r.pop(0)
         if isinstance(r, Exception):
@@ -125,8 +135,7 @@ def test_audio_reads_prose_only():
     assert "Bottom confirmed. From Peter DiCarlo on X." in say
 
 
-def test_listen_link_joins_line_one(tmp_path, monkeypatch):
-    monkeypatch.chdir(tmp_path)
+def test_listen_link_joins_line_one(tmp_path):
     (tmp_path / "d.md").write_text(build())
     os.makedirs("audio/youtube")
     plain = DD.issue_body("d.md", "2026-12-20", "1", "o/r")
@@ -182,3 +191,56 @@ def test_index_table():
     assert "| **QQQ** | 660 | hold two sessions | Traders Helping Traders |" in md
     assert "| 717–725 | start \\| hedges |" in md
     assert "731" not in md
+
+
+# ── c: calls table (D4) and raw store (D8) ──────────────────────────────────
+
+def rec(**kw):
+    r = {"ticker": "TSLA", "unresolved_name": None, "asset_class": "equity",
+         "direction": "conditional", "stance_quote": "A close above 376.79",
+         "entry": {"type": "conditional", "levels": [], "quote": None},
+         "targets": [{"level": 397.30, "quote": "targets 397.30"}],
+         "stops": [{"level": 346.78, "type": "close_below", "quote": "close below 346.78"}],
+         "horizon": {"text": None}, "conditional_trigger": "A close above 376.79"}
+    r.update(kw)
+    return r
+
+
+def test_calls_table_and_dashes():
+    md = build(calls={"Wicked Stocks": {"recs": [rec()]}})
+    assert ("| Wicked Stocks | TSLA | Conditional: “A close above 376.79” | A close above 376.79 "
+            "| 397.30 | Close below 346.78 | — |") in md
+
+
+def test_call_levels_are_checked_against_raw():
+    it = dict(items()[0], raw="close above 376.79, then 420.17 and 39730")
+    cells, dropped = C.guard_call(rec(
+        targets=[{"level": 397.30}, {"level": 420.17}], horizon={"text": "next week"}), it)
+    assert cells["target"] == "420.17" and cells["stop"] == ""
+    assert cells["horizon"] == ""          # it may describe the dropped target
+    assert dropped == [397.30, 346.78]
+
+
+def test_call_with_nothing_verified_is_not_shown_but_is_stored(tmp_path):
+    its = items()
+    its[0]["raw"] = "no numbers at all"
+    md = V.build(its, asker(calls={"Wicked Stocks": {"recs": [rec()]}}),
+                 "2026-12-20", OK_HEALTH)
+    assert "No new calls with a verified" in md
+    rows = [json.loads(x) for x in open(C.STORE)]
+    assert rows[0]["recs"][0] == dict(rec(), n_falsifiable=3)   # the extractor's own field
+
+
+def test_store_is_append_only():
+    C.append_raw([{"recs": [], "n": 1}])
+    first = open(C.STORE).read()
+    C.append_raw([{"recs": [], "n": 2}])
+    assert open(C.STORE).read().startswith(first) and len(open(C.STORE).readlines()) == 2
+
+
+def test_entry_zone_is_shown_next_to_a_trigger_without_it():
+    it = items()[1]
+    cells, _ = C.guard_call(rec(ticker="S&P 500", targets=[], stops=[],
+        entry={"type": "zone", "levels": [717, 725]},
+        conditional_trigger="remove above 730"), it)
+    assert cells["trigger"] == "717–725 · remove above 730"

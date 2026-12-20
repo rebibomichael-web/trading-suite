@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Replay one archived day through the v2 layout. Writes local files only: no
-issue, no state, no ledger append, no commit.
+issue, no state, no commit; the raw calls go to DIR, not to the ledger.
 
     python scripts/digest_v2_preview.py 2026-12-20 --out DIR [--llm module:func]
 
@@ -64,7 +64,8 @@ def main():
     items, health = load_day(a.day)
     print(f"{len(items)} items: " + ", ".join(it["id"] for it in items))
     os.makedirs(a.out, exist_ok=True)
-    md = V.build(items, load_ask(a.llm), a.day, health)
+    md = V.build(items, load_ask(a.llm), a.day, health,
+                 store=os.path.join(a.out, "rec_calls_preview.jsonl"))
     dest = os.path.join(a.out, f"digest_v2_{a.day}.md")
     with open(dest, "w") as fh:
         fh.write(md)
