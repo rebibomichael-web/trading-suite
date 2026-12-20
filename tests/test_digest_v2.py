@@ -2,9 +2,12 @@
 
     python -m pytest -q tests/test_digest_v2.py
 """
+import datetime
 import json
 import os
 import sys
+import time
+from unittest import mock
 
 import pytest
 
@@ -14,6 +17,7 @@ import digest_day as DD           # noqa: E402
 import digest_levels as L         # noqa: E402
 import digest_v2 as V             # noqa: E402
 import make_audio as M            # noqa: E402
+import youtube_digest as D        # noqa: E402
 
 OK_HEALTH = {"total": 8, "fetched": 8, "errors": 0, "queued": 3, "missing": 0,
              "stale": 0, "table": "| Channel | Feed |\n|---|---|\n| SECRETROW | live |"}
@@ -283,3 +287,98 @@ def test_label_spread_keeps_order_gap_and_bounds():
     ys = L.spread([100, 101, 102, 370, 371, 372])
     assert all(b - a >= L.ROW for a, b in zip(ys, ys[1:]))
     assert ys[0] == 100 and ys[-1] <= L.H - 8
+
+
+# ── e: fail-safes (D5) and the flag (D9) ────────────────────────────────────
+
+BOOM = RuntimeError("forced")
+
+
+def test_levels_failure_costs_only_the_chart_and_the_table():
+    md = build(levels=BOOM)
+    assert "*chart unavailable today*" in md and "*levels table unavailable today*" in md
+    assert "## Stories" in md and "## New calls today" in md
+    assert "unavailable" not in M.md_to_speech(md, "youtube")
+
+
+def test_guard_failure(monkeypatch):
+    monkeypatch.setattr(L, "guard_levels", mock.Mock(side_effect=BOOM))
+    assert "*chart unavailable today*" in build(levels={"levels": TSLA})
+
+
+def test_chart_failure_keeps_the_table(monkeypatch):
+    monkeypatch.setattr(L, "draw_ladder", mock.Mock(side_effect=BOOM))
+    md = build(levels={"levels": TSLA + [lv("QQQ", "resistance", 660, "S2")]})
+    assert "*chart unavailable today*" in md and "| **QQQ** | 660 |" in md
+
+
+def test_missing_matplotlib_is_a_chart_failure(monkeypatch):
+    monkeypatch.setitem(sys.modules, "matplotlib", None)
+    assert "*chart unavailable today*" in build(levels={"levels": TSLA})
+
+
+def test_extractor_failure():
+    md = build(calls=BOOM)
+    assert "*calls unavailable today*" in md and "## Stories" in md
+
+
+def test_call_guard_failure(monkeypatch):
+    monkeypatch.setattr(C, "guard_call", mock.Mock(side_effect=BOOM))
+    assert "*calls unavailable today*" in build(calls={"Wicked Stocks": {"recs": [rec()]}})
+
+
+def test_store_failure_does_not_cost_the_table(monkeypatch):
+    monkeypatch.setattr(C, "append_raw", mock.Mock(side_effect=OSError("disk")))
+    assert "| Wicked Stocks | TSLA |" in build(calls={"Wicked Stocks": {"recs": [rec()]}})
+
+
+def test_a_hung_model_call_is_cut_off():
+    ask = asker()
+    def slow(instructions, content):
+        if "PRICE LEVEL a source states" in instructions:
+            time.sleep(30)
+        return ask(instructions, content)
+    t = time.monotonic()
+    md = V.build(items(), slow, "2026-12-20", OK_HEALTH, seconds=0.5)
+    assert time.monotonic() - t < 5 and "*chart unavailable today*" in md
+
+
+def run_main(monkeypatch, flag, ask=None):
+    """youtube_digest.main() with one new video; network and Claude faked."""
+    now = datetime.datetime.now(datetime.timezone.utc)
+    first = next(iter(D.CHANNELS.values()))
+    video = {"id": "v1", "title": "T1", "published": now, "description": "d"}
+    monkeypatch.setenv("DIGEST_DAY", "2026-12-20")
+    monkeypatch.setenv("DIGEST_FORMAT", flag)
+    monkeypatch.setattr(D, "preflight_auth", lambda: None)
+    monkeypatch.setattr(D, "fetch_feed", lambda cid: [dict(video)] if cid == first else [])
+    monkeypatch.setattr(D, "list_via_ytdlp", lambda cid: [])
+    monkeypatch.setattr(D, "fetch_transcript", lambda vid: WS)
+    monkeypatch.setattr(D, "collect_x_posts", lambda s, a: {"status": "empty", "section": ""})
+    v2 = ask or asker(assemble=plan(index=None, stories=[]))
+    monkeypatch.setattr(D, "ask_claude",
+                        lambda i, c: WS if i.startswith("Summarize this") else v2(i, c))
+    D.main()
+    return open("digest.md").read()
+
+
+def test_flag_off_is_the_old_format(monkeypatch):
+    for flag in ("", "v1"):
+        if os.path.exists(D.STATE_PATH):
+            os.remove(D.STATE_PATH)
+        md = run_main(monkeypatch, flag)
+        assert md.startswith("Daily summaries") and V.V2_MARKER not in md
+    assert not os.path.exists(C.STORE) and not os.path.exists("charts")
+
+
+def test_flag_on_writes_v2_and_the_store(monkeypatch):
+    md = run_main(monkeypatch, "v2")
+    assert md.startswith(V.V2_MARKER) and "1 video · 0 X posts" in md
+    assert os.path.exists(C.STORE)
+    assert json.load(open(D.STATE_PATH))["seen"] == ["v1"]
+
+
+def test_prose_failure_falls_back_to_the_old_format(monkeypatch):
+    md = run_main(monkeypatch, "v2", ask=asker(assemble=BOOM))
+    assert md.startswith("Daily summaries") and "Channel roster" in md
+    assert json.load(open(D.STATE_PATH))["seen"] == ["v1"]

@@ -445,6 +445,7 @@ def summarize_video(channel, v, now):
 
     if not summary:
         return "retry", None
+    v["summary"], v["transcript"] = summary, transcript      # read by the v2 layout
     ask = ask_claude_link(
         "💬 Ask Claude about this video",
         f"Q: {v['title'][:70]}",
@@ -522,6 +523,36 @@ def roster_footer(feed_status, snap_meta, seen, new_pending, summarized_now,
     return "\n".join([ROSTER_START, "", "---", "", *body, ROSTER_END, ""])
 
 
+def _v2_enabled():
+    """D9: the new layout is opt-in. Anything but "v2" keeps the old format."""
+    return os.environ.get("DIGEST_FORMAT", "").strip().lower() == "v2"
+
+
+def _v2_digest(videos, x_result, day, health):
+    """The v2 markdown, or None when it cannot be built. The caller then writes
+    the old format, so v2 can never cost an issue."""
+    try:
+        import digest_v2
+        items = [{"kind": "video", "id": v["id"], "who": channel, "title": v["title"],
+                  "url": f"https://www.youtube.com/watch?v={v['id']}",
+                  "date": v["published"].strftime("%b %d"),
+                  "published": v["published"].isoformat(), "note": v.get("feed_note") or "",
+                  "summary": v["summary"], "raw": v["transcript"] or ""}
+                 for channel, v in videos]
+        for x in x_result.get("items") or []:
+            raw = "\n\n".join(p["text"] for p in x["posts"])
+            items.append({"kind": "x", "id": x["handle"], "who": x["name"],
+                          "title": "X posts", "url": f"https://x.com/{x['handle']}",
+                          "date": x["posts"][-1]["date"], "summary": x["summary"] or raw,
+                          "raw": raw, "posts": [
+                              dict(p, title=digest_v2.post_title(p["text"])) for p in x["posts"]]})
+        return digest_v2.build(items, ask_claude, day, health,
+                               x_unavailable=x_result.get("status") == "unavailable")
+    except Exception as e:
+        print(f"::warning::digest v2 failed, posting the old format: {e!r}")
+        return None
+
+
 def _dry_run():
     return os.environ.get("DIGEST_DRY_RUN", "").strip().lower() in ("1", "true", "yes")
 
@@ -582,6 +613,7 @@ def main():
     )
 
     sections = []
+    done_videos = []      # (channel, video) summarized this run, for the v2 layout
     new_pending = []
     # The Dell snapshot is read once regardless of live-feed outcome: its
     # per-channel provenance (meta) feeds the roster footer for EVERY channel.
@@ -633,6 +665,7 @@ def main():
                 leftover.append(v)          # deferred/transient — retry next run
                 continue
             sections.append(section)
+            done_videos.append((channel, v))
             seen.add(v["id"])
             state["seen"].append(v["id"])
             summarized_now[v["id"]] = ("fallback" if "captions unavailable" in section
@@ -669,7 +702,20 @@ def main():
     x_ok = x_result.get("status") == "ok" and bool(x_result.get("section"))
 
     day = digest_day()          # Asia/Jerusalem, once per job (PROV-YTDATE-01)
-    if sections or x_ok:
+    v2 = None
+    if _v2_enabled() and (sections or x_ok):
+        health = {}
+        try:
+            roster_footer(feed_status, snap_meta, seen, new_pending, summarized_now,
+                          now, day, health)
+        except Exception as e:
+            print(f"WARN: channel health failed: {e!r}")
+            health = {}
+        v2 = _v2_digest(done_videos, x_result, day, health)
+    if v2:
+        open("digest.md", "w").write(v2)
+        print(f"Digest written (v2): {len(sections)} videos for {day}")
+    elif sections or x_ok:
         # Editorial lead: one synthesized cross-video paragraph. Best-effort —
         # a failure here must never cost the digest itself. Same threshold as
         # before (two or more videos); X is only folded in when that lead runs.

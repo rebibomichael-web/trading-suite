@@ -8,13 +8,15 @@ again against the raw transcript or post (D2). Nothing here scores or ranks.
 import json
 import os
 import re
-from concurrent.futures import ThreadPoolExecutor
+import threading
+import time
 
 from digest_levels import cell, fmt, numbers_ok
 from rec.rec_extract import extract_one, level_in_source, source_numbers
 
 STORE = os.path.join("ledger", "rec_calls.jsonl")   # append-only, one row per source
-WORKERS = 4
+WORKERS = 4              # model calls at once
+DEADLINE_S = 420         # the job has 30 minutes in all; a section gets at most this
 STOP_WORDS = {"close_below": "Close below ", "close_above": "Close above ",
               "multi_week_close": "Multi-week close at "}
 
@@ -23,7 +25,28 @@ def log(msg):
     print(f"digest v2 calls: {msg}")
 
 
-def extract_rows(items, ask):
+def run_parallel(jobs, seconds, workers=WORKERS):
+    """{name: fn} -> {name: result or the Exception}. Daemon threads on purpose: a
+    hung model call must not hold up the digest, nor the process at exit."""
+    out, slots = {}, threading.Semaphore(workers)
+
+    def go(name, fn):
+        with slots:
+            try:
+                out[name] = fn()
+            except Exception as e:
+                out[name] = e
+
+    threads = [threading.Thread(target=go, args=j, daemon=True) for j in jobs.items()]
+    end = time.monotonic() + seconds
+    for t in threads:
+        t.start()
+    for t in threads:
+        t.join(max(0, end - time.monotonic()))
+    return {name: out.get(name, TimeoutError(f"no answer in {seconds:g}s")) for name in jobs}
+
+
+def extract_rows(items, ask, seconds=DEADLINE_S):
     """One extractor row per item, in item order. Raises if every source failed."""
     def one(it):
         return extract_one(
@@ -32,8 +55,11 @@ def extract_rows(items, ask):
              "source": "summary" if it["kind"] == "video" else "x_post",
              "text": it["summary"] if it["kind"] == "video" else it["raw"]},
             lambda prompt: ask(prompt, ""))
-    with ThreadPoolExecutor(WORKERS) as pool:
-        rows = list(pool.map(one, items))
+    done = run_parallel({i: (lambda it=it: one(it)) for i, it in enumerate(items)}, seconds)
+    rows = [r if isinstance(r, dict) else
+            {"video_id": it["id"], "channel": it["who"], "recs": [], "rejects": [],
+             "llm_error": repr(r)}
+            for it, r in ((items[i], done[i]) for i in done)]
     for r in rows:
         if r["llm_error"]:
             log(f"{r['channel']} / {r['video_id']}: {r['llm_error']}")

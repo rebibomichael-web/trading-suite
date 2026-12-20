@@ -270,27 +270,61 @@ def render_health(health):
     return f"<!-- roster -->\n{body}\n<!-- /roster -->"
 
 
-def build(items, ask, day, health, x_unavailable=False, store=C.STORE, root="."):
+def unavailable(what):
+    return f"*{what} unavailable today*"
+
+
+def safe(what, fn):
+    """D5: a section that throws becomes one line; the digest goes on."""
+    try:
+        return fn()
+    except Exception as e:
+        log(f"{what} FAILED, replaced by one line: {e!r}")
+        return unavailable(what)
+
+
+def build(items, ask, day, health, x_unavailable=False, store=C.STORE, root=".",
+          seconds=C.DEADLINE_S):
     """The whole v2 digest as markdown. Raises only if the prose itself cannot be
-    assembled; the caller then uses the old format."""
-    plan = assemble(items, ask)
-    levels = L.extract_levels(material(items), lambda sid: source_item(items, sid), ask)
-    charts = L.chart_levels(levels)
-    rows = C.extract_rows(items, ask)
-    C.append_raw(rows, store)
+    assembled; the caller then posts the old format."""
+    got = C.run_parallel({
+        "prose": lambda: assemble(items, ask),
+        "levels": lambda: L.extract_levels(
+            material(items), lambda sid: source_item(items, sid), ask),
+        "calls": lambda: C.extract_rows(items, ask, seconds - 5),
+    }, seconds)
+    plan, levels, rows = got["prose"], got["levels"], got["calls"]
+    if isinstance(plan, Exception):
+        raise plan
+
+    def need(value):
+        if isinstance(value, Exception):
+            raise value
+        return value
+
+    def chart(ticker):
+        rungs = L.chart_levels(need(levels)).get(ticker)
+        return chart_image(ticker, L.save_chart(ticker, rungs, day, root)) if rungs else ""
+
+    def store_raw():
+        C.append_raw(rows, store)
+        return ""
+
+    if not isinstance(rows, Exception):
+        safe("raw call store", store_raw)
     parts = [V2_MARKER, top_line(items, day, x_unavailable)]
     for t in plan["tickers"]:
-        parts += [heading(t["ticker"], t["state"]), render_bullets(t["bullets"], items)]
-        if t["ticker"] in charts:
-            parts.append(chart_image(t["ticker"], L.save_chart(t["ticker"], charts[t["ticker"]], day, root)))
+        parts += [heading(t["ticker"], t["state"]), render_bullets(t["bullets"], items),
+                  safe("chart", lambda: chart(t["ticker"]))]
     if plan["index"]:
         parts += [heading(INDEX_TITLE, plan["index"]["state"]),
                   render_bullets(plan["index"]["bullets"], items),
-                  L.render_index_table(levels, clean)]
-    parts += ["## New calls today", C.render_calls(rows, items, clean)]
+                  safe("levels table", lambda: L.render_index_table(need(levels), clean))]
+    parts += ["## New calls today",
+              safe("calls", lambda: C.render_calls(need(rows), items, clean))]
     if plan["stories"]:
         parts.append(render_stories(plan["stories"], items))
     parts.append(render_sources(items))
     if health:
-        parts.append(render_health(health))
+        parts.append(safe("channel health", lambda: render_health(health)))
     return "\n\n".join(p for p in parts if p) + "\n"

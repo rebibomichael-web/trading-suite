@@ -44,6 +44,10 @@ jobs:
       # Set only for a manual dry run. Scheduled runs leave this empty.
       # github.event.inputs values are strings; a boolean input arrives as "true".
       DIGEST_DRY_RUN: ${{ github.event.inputs.dry_run == 'true' && 'true' || '' }}
+      # Layout flag. The repo variable DIGEST_FORMAT is unset = the old format.
+      # Turn v2 on:  gh variable set DIGEST_FORMAT --body v2
+      # Turn it off: gh variable delete DIGEST_FORMAT
+      DIGEST_FORMAT: ${{ vars.DIGEST_FORMAT }}
     steps:
       - uses: actions/checkout@v4
 
@@ -52,7 +56,13 @@ jobs:
           python-version: '3.11'
 
       - name: Install dependencies
-        run: pip install --quiet youtube-transcript-api yt-dlp
+        run: |
+          pip install --quiet youtube-transcript-api yt-dlp
+          # matplotlib draws the v2 price ladder. Not fatal: without it the issue
+          # says "chart unavailable today".
+          if [ "$DIGEST_FORMAT" = "v2" ]; then
+            pip install --quiet matplotlib || echo "::warning::matplotlib install failed"
+          fi
 
       - name: Install Claude Code CLI (subscription auth)
         env:
@@ -131,6 +141,9 @@ jobs:
           fi
           git add transcripts/youtube/ 2>/dev/null || true
           git add audio/ 2>/dev/null || true
+          # v2 layout only: ladder images and the append-only raw call store
+          git add charts/youtube/ 2>/dev/null || true
+          git add ledger/rec_calls.jsonl 2>/dev/null || true
           if ! git diff --cached --quiet; then
             git commit -m "YouTube digest $DAY"
             n=0
