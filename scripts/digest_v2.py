@@ -305,13 +305,12 @@ def safe(what, fn):
 
 
 def build(items, ask, day, health, x_unavailable=False, store=C.STORE, root=".",
-          seconds=C.DEADLINE_S):
+          seconds=C.DEADLINE_S, trace=None):
     """The whole v2 digest as markdown. Raises only if the prose itself cannot be
     assembled; the caller then posts the old format."""
     got = C.run_parallel({
         "prose": lambda: assemble(items, ask),
-        "levels": lambda: L.extract_levels(
-            material(items), lambda sid: source_item(items, sid), ask),
+        "levels": lambda: L.extract_levels(items, ask, seconds - 5, trace),
         "calls": lambda: C.extract_rows(items, ask, seconds - 5),
     }, seconds)
     plan, levels, rows = got["prose"], got["levels"], got["calls"]
@@ -344,6 +343,11 @@ def build(items, ask, day, health, x_unavailable=False, store=C.STORE, root=".",
     for t in plan["tickers"]:
         parts += [heading(t["ticker"], t["state"]), render_bullets(t["bullets"], items),
                   safe("chart", lambda: chart(t["ticker"]))]
+    # the chart follows from the verified levels alone, so a ticker the prose left out
+    # still gets its own
+    for ticker in sorted(set(charts) - {t["ticker"] for t in plan["tickers"]}
+                         if isinstance(charts, dict) else ()):
+        parts += [heading(ticker, ""), safe("chart", lambda: chart(ticker))]
     if plan["index"]:
         parts += [heading(INDEX_TITLE, plan["index"]["state"]),
                   render_bullets(plan["index"]["bullets"], items),

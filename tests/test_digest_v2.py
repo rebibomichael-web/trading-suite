@@ -5,6 +5,7 @@
 import datetime
 import json
 import os
+import re
 import subprocess
 import sys
 import time
@@ -17,6 +18,7 @@ import digest_calls as C          # noqa: E402
 import digest_day as DD           # noqa: E402
 import digest_guard as G          # noqa: E402
 import digest_levels as L         # noqa: E402
+import digest_passages as P       # noqa: E402
 import digest_v2 as V             # noqa: E402
 import make_audio as M            # noqa: E402
 import youtube_coverage as YC    # noqa: E402
@@ -61,13 +63,36 @@ def plan(**kw):
     return p
 
 
+def fake_levels(prompt, want):
+    """A model that labels the tagged numbers: want = lv() dicts for this source."""
+    tags = [(int(i), n.replace(",", "")) for i, n in re.findall(r"<<(\d+)>>(\d[\d,]*(?:\.\d+)?)",
+                                                              prompt.split("\nSOURCE: ", 1)[1])]
+    out, used = [], set()
+    for w in want:
+        try:
+            forms = {f"{float(w['level']):g}", *G.digit_tokens(float(w["level"]))}
+        except (TypeError, ValueError):
+            forms = set()
+        ids = [i for i, n in tags if n in forms or (n.replace(".", "").isdigit()
+               and f"{float(n):g}" in forms)] or [tags[0][0]]
+        used |= set(ids)
+        out.append({"symbol": w["symbol"], "said_as": w["symbol"], "level": w["level"],
+                    "kind": w["kind"], "note": w["note"], "ids": ids})
+    return {"levels": out, "other": [i for i, _ in tags if i not in used]}
+
+
 def asker(assemble=None, levels=None, calls=None):
     """Routes each prompt to a canned reply; an Exception value is raised."""
     def ask(instructions, content):
         if "Regroup them BY TICKER" in instructions:
             r = plan() if assemble is None else assemble
-        elif "PRICE LEVEL a source states" in instructions:
-            r = {"levels": []} if levels is None else levels
+        elif "raw caption text of one investor" in instructions:
+            if isinstance(levels, Exception):
+                raise levels
+            src = next(f"S{i}" for i, it in enumerate(items(), 1)
+                       if f"SOURCE: {it['who']}:" in instructions)
+            r = fake_levels(instructions, [w for w in (levels or {"levels": []})["levels"]
+                                           if w["source"] == src])
         else:
             if isinstance(calls, Exception):
                 raise calls
@@ -155,45 +180,49 @@ def test_listen_link_joins_line_one(tmp_path):
 
 # ── b: levels and the source guard (D2) ─────────────────────────────────────
 
-def lv(symbol, kind, level, source="S1", high=None, note="n"):
-    return {"symbol": symbol, "kind": kind, "level": level, "high": high,
-            "note": note, "source": source}
+def lv(symbol, kind, level, source="S1", note="n"):
+    return {"symbol": symbol, "kind": kind, "level": level, "note": note, "source": source}
 
 
 def guard(*levels, its=None):
-    its = its or items()
-    return L.guard_levels(list(levels), lambda sid: V.source_item(its, sid))
+    """The wanted levels through read_item (fake model) and the guard."""
+    entries = []
+    for i, it in enumerate(its or items(), 1):
+        want = [w for w in levels if w["source"] == f"S{i}"]
+        if want:
+            entries += L.read_item(it, lambda p, c: json.dumps(fake_levels(p, want)))
+    return L.guard_levels(entries)
 
 
 def test_lost_decimal_is_accepted_next_to_a_verbatim_level():
     its = items()
-    its[0]["raw"] = "a settlement below 34678. resistance at 376.79"
+    its[0]["raw"] = "Tesla: a settlement below 34678. resistance at 376.79"
     kept, dropped = guard(lv("TSLA", "breakdown", 346.78), lv("TSLA", "resistance", 376.79), its=its)
-    assert [(k["level"], k["verified"]) for k in kept] == [(346.78, "digits"), (376.79, "verbatim")]
+    assert [(k["level"], k["verified"]) for k in kept] == [(376.79, "verbatim"), (346.78, "digits")]
     assert not dropped
 
 
 def test_guard_checks_the_cited_source_only():
     kept, dropped = guard(lv("TSLA", "target", 660, source="S1"))
-    assert not kept and len(dropped) == 1
+    assert not kept and dropped[0][1] == "number not in quote"
 
 
-def test_guard_range_needs_both_ends_and_bad_note_is_removed():
-    assert not guard(lv("S&P", "support", 717, "S2", high=726))[0]
-    kept, _ = guard(lv("S&P", "support", 717, "S2", high=725, note="sell at 999"))
+def test_bad_note_is_removed_and_the_level_kept():
+    kept, _ = guard(lv("S&P", "support", 717, "S2", note="sell at 999"))
     assert kept[0]["symbol"] == "S&P 500" and kept[0]["note"] == ""
 
 
 def test_guard_rejects_malformed_entries():
-    kept, dropped = guard(lv("TSLA", "target", "376.79"), lv("TSLA", "moon", 376.79),
-                          lv("TSLA", "target", 376.79, source="S9"), lv("TSLA", "target", True))
-    assert not kept and len(dropped) == 4
+    kept, dropped = guard(lv("TSLA", "target", "376.79"), lv("TSLA", "target", True))
+    assert not kept and [why for _, why in dropped] == ["malformed"] * 2
+    assert guard(lv("TSLA", "moon", 376.79))[0] == []
 
 
 def test_index_table():
     md = build(levels={"levels": [
         lv("QQQ", "resistance", 660, "S2", note="hold two sessions"),
-        lv("S&P 500", "support", 717, "S2", high=725, note="start | hedges"),
+        lv("S&P 500", "support", 717, "S2", note="start | hedges"),
+        lv("S&P 500", "support", 725, "S2"),
         lv("S&P 500", "resistance", 731, "S2")]})
     assert "| **QQQ** | 660 | hold two sessions | Traders Helping Traders |" in md
     assert "| 717–725 | start \\| hedges |" in md
@@ -284,8 +313,8 @@ def test_two_levels_make_no_chart():
 
 
 def test_index_levels_never_make_a_ladder():
-    kept, _ = guard(lv("QQQ", "resistance", 660, "S2"), lv("QQQ", "support", 717, "S2"),
-                    lv("QQQ", "target", 730, "S2"))
+    kept, _ = guard(lv("S&P 500", "resistance", 730, "S2"), lv("S&P 500", "support", 717, "S2"),
+                    lv("S&P 500", "target", 725, "S2"))
     assert len(kept) == 3 and L.chart_levels(kept) == {}
 
 
@@ -348,7 +377,7 @@ def test_store_failure_does_not_cost_the_table(monkeypatch):
 def test_a_hung_model_call_is_cut_off():
     ask = asker()
     def slow(instructions, content):
-        if "PRICE LEVEL a source states" in instructions:
+        if "raw caption text of one investor" in instructions:
             time.sleep(30)
         return ask(instructions, content)
     t = time.monotonic()
@@ -446,14 +475,14 @@ def test_tiers(level, raw, anchors, want):
 
 def test_guard_reads_raw_not_summary_or_title():
     its = items()
-    its[0]["raw"] = "resistance at 376.79"
+    its[0]["raw"] = "Tesla resistance at 376.79"
     kept, dropped = guard(lv("TSLA", "target", 397.30), lv("TSLA", "resistance", 376.79), its=its)
     assert [k["level"] for k in kept] == [376.79] and len(dropped) == 1
 
 
 def test_an_anchor_of_another_ticker_does_not_count():
     its = items()
-    its[0]["raw"] = "AAPL 376.79 and 34678"
+    its[0]["raw"] = "Apple 376.79 and Tesla 34678"
     kept, _ = guard(lv("AAPL", "target", 376.79), lv("TSLA", "breakdown", 346.78), its=its)
     assert [k["symbol"] for k in kept] == ["AAPL"]
 
@@ -554,11 +583,11 @@ def test_two_separate_entries_are_not_shown_as_a_range():
 
 def test_bullet_measurement_uses_the_guards_own_anchors(capsys):
     its = items()
-    its[0]["raw"] = "buy 720, profit at 97406"
+    its[0]["raw"] = "Tesla: buy 720, profit at 97406"
     p = plan()
     p["tickers"][0]["bullets"] = [{"label": "Setup", "text": "Target 974.06.", "source": "S1"}]
     V.build(its, asker(assemble=p, levels={"levels": [
-        lv("TSLA", "support", 718, high=720), lv("TSLA", "target", 974.06)]}), "2026-12-20", OK_HEALTH)
+        lv("TSLA", "support", 720), lv("TSLA", "target", 974.06)]}), "2026-12-20", OK_HEALTH)
     out = capsys.readouterr().out
     assert "tier 2 accepted TSLA 974.06" in out and "D2c TSLA" not in out
 
@@ -573,3 +602,89 @@ def test_exact_digits_line_is_v2_only(monkeypatch):
         D.summarize_video("c", {"id": "v", "title": "t", "published": now}, now)
         assert (D.V2_LEVELS_LINE in asked[0]) is want
         assert asked[0].startswith(D.SUMMARY_INSTRUCTIONS)
+
+
+# ── amendment 3, step A: levels from the raw text ───────────────────────────
+
+RAW = ("Let's look at Micron. Support is 720.69 and the target is 97406. Now Broadcom, we hold "
+       "386.69 and then 540 273 within months. Palantir next, above 20958 we go to 25878.")
+
+
+def check(level, quote, sym, raw=RAW):
+    text = P.squash(raw)
+    return P.check_quote(level, quote, sym, text, P.mentions(text))
+
+
+def test_quote_must_be_in_the_source():
+    assert check(720.69, "Support  is 720.69", "MU") == ("verbatim", "")     # spaces normalised
+    assert check(720.69, "Support at 720.69", "MU") == (None, "quote not in source")
+
+
+def test_number_must_be_in_the_quote():
+    assert check(720.69, "Let's look at Micron.", "MU") == (None, "number not in quote")
+    assert check(720, "Support is 720.69", "MU") == (None, "number not in quote")   # rounded
+
+
+def test_quote_from_another_tickers_passage():
+    assert check(386.69, "we hold 386.69", "AVGO")[0] == "verbatim"
+    raw = "Micron is fine. Alphabet had a low of 259 last week. Apple too. Palantir goes to 25878."
+    assert check(259, "a low of 259 last week", "PLTR", raw) == (
+        None, "quote is in another ticker's passage")
+
+
+def test_ambiguous_number_is_never_read():
+    for level in (540, 540.73, 273):
+        assert check(level, "and then 540 273 within months.", "AVGO")[0] is None
+    assert check(540, "and then 540 273 within months.", "AVGO")[1] == "ambiguous number in quote"
+    raw = "AMD can rally to 627.89. If we close above 627.89 89. it runs"
+    assert check(627.89, "AMD can rally to 627.89.", "AMD", raw)[0] == "verbatim"   # clean elsewhere
+
+
+def test_lost_decimal_needs_a_verbatim_level_of_the_same_ticker():
+    its = items()
+    its[0]["raw"] = RAW
+    kept, dropped = guard(lv("MU", "support", 720.69), lv("MU", "target", 974.06),
+                          lv("PLTR", "target", 258.78), its=its)
+    assert [(k["symbol"], k["level"], k["verified"]) for k in kept] == [
+        ("MU", 974.06, "digits"), ("MU", 720.69, "verbatim")]
+    assert dropped[0][1].startswith("digits found, but no verbatim level")
+
+
+def test_candidates_skip_what_is_not_a_price():
+    text = "S&P 500 at 730, 3 to 5 weeks, 35% of 2026, 340s, 200 shares, Fib 58, 26949"
+    assert [t for _, t in P.candidates(text)] == ["730", "58", "26949"]
+
+
+def test_quotes_are_short_and_come_from_the_text():
+    text = P.squash("word " * 60 + "at 376.79 " + "word " * 60)
+    at = text.index("376.79")
+    q = P.quote_at(text, at, at + 6)
+    assert q in text and "376.79" in q and len(q.split()) <= P.QUOTE_WORDS
+
+
+def test_unclassified_numbers_are_asked_again():
+    asked = []
+    def model(prompt, _):
+        asked.append(prompt)
+        full = fake_levels(prompt, [lv("TSLA", "resistance", 376.79), lv("TSLA", "target", 397.30)])
+        return json.dumps({"levels": full["levels"][:1], "other": full["other"]} if len(asked) == 1 else full)
+    got = L.read_item(items()[0], model)
+    assert len(asked) == 2 and "these ids ONLY" in asked[1]
+    assert [e["level"] for e in got] == [376.79, 397.30]
+
+
+def test_same_verified_set_same_chart_even_without_a_prose_section():
+    md = build(assemble=plan(tickers=[]), levels={"levels": TSLA})
+    assert "## TSLA\n\n![TSLA price levels]" in md
+    assert "TSLA" not in M.md_to_speech(md, "youtube")
+    a, _ = guard(*TSLA)
+    b, _ = guard(*reversed(TSLA))
+    assert L.chart_levels(a) == L.chart_levels(b)
+
+
+def test_one_unreadable_source_is_reported_not_hidden():
+    def ask(instructions, content):
+        if "SOURCE: Traders Helping Traders:" in instructions and "raw caption" in instructions:
+            return "sorry"
+        return asker(levels={"levels": TSLA})(instructions, content)
+    assert "*chart unavailable today*" in V.build(items(), ask, "2026-12-20", OK_HEALTH)

@@ -8,15 +8,13 @@ again against the raw transcript or post (D2). Nothing here scores or ranks.
 import json
 import os
 import re
-import threading
-import time
 
 from digest_guard import text_tiers, tier
 from digest_levels import cell, fmt, symbol_of
+from digest_parallel import run_parallel
 from rec.rec_extract import extract_one, source_numbers
 
 STORE = os.path.join("ledger", "rec_calls.jsonl")   # append-only, one row per source
-WORKERS = 4              # model calls at once
 DEADLINE_S = 420         # the job has 30 minutes in all; a section gets at most this
 STOP_WORDS = {"close_below": "Close below ", "close_above": "Close above ",
               "multi_week_close": "Multi-week close at "}
@@ -24,27 +22,6 @@ STOP_WORDS = {"close_below": "Close below ", "close_above": "Close above ",
 
 def log(msg):
     print(f"digest v2 calls: {msg}")
-
-
-def run_parallel(jobs, seconds, workers=WORKERS):
-    """{name: fn} -> {name: result or the Exception}. Daemon threads on purpose: a
-    hung model call must not hold up the digest, nor the process at exit."""
-    out, slots = {}, threading.Semaphore(workers)
-
-    def go(name, fn):
-        with slots:
-            try:
-                out[name] = fn()
-            except Exception as e:
-                out[name] = e
-
-    threads = [threading.Thread(target=go, args=j, daemon=True) for j in jobs.items()]
-    end = time.monotonic() + seconds
-    for t in threads:
-        t.start()
-    for t in threads:
-        t.join(max(0, end - time.monotonic()))
-    return {name: out.get(name, TimeoutError(f"no answer in {seconds:g}s")) for name in jobs}
 
 
 def extract_rows(items, ask, seconds=DEADLINE_S):

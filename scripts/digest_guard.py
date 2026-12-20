@@ -31,14 +31,19 @@ def whole_token(token, text):
     return re.search(rf"(?<![\w.,]){token}(?!\w|[.,]\d)", text) is not None
 
 
+def in_band(level, anchors):
+    """Tier 2's second half: near the same ticker's anchors. No anchor, no tier 2."""
+    if not anchors:
+        return False
+    mid = median(anchors)
+    return BAND[0] * mid <= level <= BAND[1] * mid
+
+
 def tier(level, raw, anchors, nums=None):
     """"verbatim", "digits", or None (drop). anchors = the same ticker's verbatim levels."""
     if level_in_source(float(level), source_numbers(raw) if nums is None else nums):
         return "verbatim"
-    if not anchors:
-        return None
-    mid = median(anchors)
-    if not BAND[0] * mid <= level <= BAND[1] * mid:
+    if not in_band(level, anchors):
         return None
     return "digits" if any(whole_token(t, raw) for t in digit_tokens(level)) else None
 

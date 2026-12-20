@@ -65,7 +65,8 @@ def main():
     print(f"{len(items)} items: " + ", ".join(it["id"] for it in items))
     os.makedirs(a.out, exist_ok=True)
     md = V.build(items, load_ask(a.llm), a.day, health,
-                 store=os.path.join(a.out, "rec_calls_preview.jsonl"), root=a.out)
+                 store=os.path.join(a.out, "rec_calls_preview.jsonl"), root=a.out,
+                 trace=os.path.join(a.out, "digest_levels.json"))
     dest = os.path.join(a.out, f"digest_v2_{a.day}.md")
     with open(dest, "w") as fh:
         fh.write(md)

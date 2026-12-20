@@ -123,6 +123,7 @@ jobs:
           path: |
             digest.md
             digest_inputs.json
+            digest_levels.json
             charts/youtube/${{ env.DIGEST_DAY }}-*.png
             ledger/rec_calls.jsonl
           retention-days: 14

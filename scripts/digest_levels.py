@@ -2,42 +2,62 @@
 """Price levels for the v2 digest: extraction, the source guard (D2), and the
 per-ticker ladder image (D3). Same item dicts as digest_v2.py.
 
-The guard (digest_guard.py) runs against the RAW transcript or post. Our own summary and the video title do not count as source.
+Levels are read from the RAW transcript or post (criteria amendment 3). The script
+finds every number that could be a price, the model only says whose price it is and what
+it does, and every level must pass on the sentence it came from. Our own summary and the
+video title do not count as source.
 """
+import json
 import os
 import re
 
-from digest_guard import digit_tokens, text_tiers, tier, whole_token
+from digest_guard import in_band, text_tiers
+from digest_parallel import run_parallel
+from digest_passages import candidates, check_quote, mentions, quote_at, squash
 from rec.rec_extract import parse_llm_json
 
+DEADLINE_S = 420
 KINDS = ("target", "resistance", "support", "breakdown", "short_target")
 INDEX_NAMES = {"SPY": "SPY", "QQQ": "QQQ", "S&P": "S&P 500", "S&P 500": "S&P 500",
                "SPX": "S&P 500", "NASDAQ": "Nasdaq", "NDX": "Nasdaq", "IWM": "IWM",
                "DIA": "DIA", "DOW": "Dow"}
 
-LEVELS_PROMPT = """Below are today's summaries from investor channels, one block per source,
-each headed [S1], [S2]... List every PRICE LEVEL a source states as a place where something
-happens. Return ONLY a JSON object, no prose around it:
+LEVELS_PROMPT = """Below is the raw caption text of one investor video (or post). Every number that
+could be a price carries a tag: <<12>>34678 is number 12. Say for EVERY tagged number whether it
+is a price level of a named asset. Return ONLY a JSON object, no prose around it:
 
-{"levels": [{"symbol": "TSLA", "kind": "resistance", "level": 376.79, "high": null,
-             "note": "failed twice this week", "source": "S1"}]}
+{"levels": [{"symbol": "TSLA", "said_as": "Tesla", "level": 346.78, "kind": "breakdown",
+             "ids": [12, 15], "note": "close below turns him short"}],
+ "other": [1, 2, 3]}
 
-kind:
-  target        an upside objective, or a level that opens higher objectives
-  resistance    the nearest cap above today's price, one per symbol; caps further up are targets
-  support       may hold price on the way down
-  breakdown     a close below it turns the speaker bearish
-  short_target  a downside objective
 RULES
-1. One entry per symbol and level. If a level plays two parts, pick the one that matters
-   most at today's price and put the other in the note.
-2. symbol: the exchange ticker. For indexes use exactly QQQ, SPY or S&P 500, whichever the
-   source names.
-3. level (and high, the top of a stated range such as 717-725): the same digits as the
-   summary. Skip vague zones ("the 340s", "the 550s", "about 400"). Never compute or round.
-4. note: what happens there, at most 10 words, no channel name. For an index say what the
-   speaker does there. Keep a condition as a condition ("if it closes above 376.79").
-5. Skip price history, fund sizes, percentages, coin counts and anything not a price level.
+1. A price level is ANY price the speaker puts on that asset's own chart: support, resistance,
+   target, stop, entry, trend or channel line, Fibonacci or average, last week's high, low or
+   close. List every one, not only the important ones. One entry per asset and price, with all
+   the ids where it is said.
+2. "other" is everything else: option strikes, dates, counts, percentages, other people's
+   prices for something that is not a chart level, and a number the speaker corrects at once
+   ("91835 sorry 71835": the first is other).
+3. Every id appears exactly once, in "levels" or in "other".
+4. level: the price meant, with exactly the digits printed. Captions often lose the decimal
+   point: 34678 for a stock trading near 350 is 346.78. Put the point back, never round, never
+   add or drop a digit.
+5. symbol: the exchange ticker of the asset being discussed at that moment. The speaker moves
+   from one asset to the next; use the text around the number. For indexes use S&P 500, and QQQ
+   for a Nasdaq price in the hundreds. said_as: the name as printed in the text.
+6. kind:
+     target        an upside objective, or a level that opens higher objectives
+     resistance    the nearest cap above the current price
+     support       may hold price on the way down
+     breakdown     a close below it turns the speaker bearish
+     short_target  a downside objective
+   For anything else pick the closest one.
+7. note: what happens there, at most 10 words. Keep a condition as a condition.
+
+SOURCE: {who}: {title}
+<<<
+{text}
+>>>
 """
 
 
@@ -50,71 +70,137 @@ def symbol_of(name):
     return INDEX_NAMES.get(sym, sym)
 
 
-def well_formed(lv, item):
-    values = [v for v in (lv.get("level"), lv.get("high")) if v is not None]
-    if item is None or lv.get("kind") not in KINDS or not lv.get("symbol"):
-        return "malformed"
-    if lv.get("level") is None or any(
-            isinstance(v, bool) or not isinstance(v, (int, float)) for v in values):
-        return "level is not a number"
-    return ""
+def tagged(text, cands):
+    out, last = [], 0
+    for i, (at, _) in enumerate(cands, 1):
+        out += [text[last:at], f"<<{i}>>"]
+        last = at
+    return "".join(out) + text[last:]
 
 
-def guard_levels(levels, resolve):
-    """D2. Returns (kept, dropped). dropped = [(level dict, reason)]. A kept level
-    carries verified="verbatim"|"digits". A note with an unverified number loses the
-    note, not the level."""
-    kept, dropped, seen, good, anchors = [], [], set(), [], {}
-    for lv in levels:
-        item = resolve(lv.get("source"))
-        problem = well_formed(lv, item)
-        if problem:
-            dropped.append((lv, problem))
+def read_item(item, ask):
+    """One source: every candidate number labelled by the model, its quote cut here.
+    Returns [{symbol, said_as, level, kind, note, quotes, item}]."""
+    text = squash(item["raw"])
+    cands = candidates(text)
+    if not cands:
+        return []
+    prompt = (LEVELS_PROMPT.replace("{who}", item["who"]).replace("{title}", item["title"])
+              .replace("{text}", tagged(text, cands)))
+    ids = set(range(1, len(cands) + 1))
+    entries, left = [], ids
+    for attempt in (1, 2):
+        ask_for = prompt if left == ids else (
+            prompt + f"\nYou left out some numbers. Answer again for these ids ONLY: {sorted(left)}")
+        raw = parse_llm_json(ask(ask_for, ""))
+        if not isinstance(raw, dict) or not isinstance(raw.get("levels"), list):
+            if attempt == 2 and left == ids:
+                raise ValueError(f"levels reply for {item['id']} is not the expected JSON")
             continue
-        values = [v for v in (lv["level"], lv.get("high")) if v is not None]
-        sym = symbol_of(lv["symbol"])
-        good.append((lv, item, sym, values))
-        anchors.setdefault(sym, set()).update(
-            v for v in values if tier(v, item["raw"], ()) == "verbatim")
-    for lv, item, sym, values in good:
-        near = anchors[sym]
-        tiers = [tier(v, item["raw"], near) for v in values]
-        if None in tiers:
-            why = "not in transcript/post" if item["raw"] else "no transcript to check"
-            if any(whole_token(t, item["raw"]) for v in values for t in digit_tokens(v)):
-                why += " (digits found, but no verbatim level of this ticker within 0.5x-2x)"
-            dropped.append((lv, why))
+        for e in raw["levels"]:
+            if isinstance(e, dict):
+                e = dict(e, ids=[i for i in e.get("ids") or [] if i in left])
+                if e["ids"]:
+                    entries.append(e)
+        done = {i for e in entries for i in e["ids"]} | {
+            i for i in raw.get("other") or [] if isinstance(i, int)}
+        left = left - done
+        if not left:
+            break
+    if left:
+        log(f"{item['id']}: {len(left)} number(s) never classified: "
+            + ", ".join(cands[i - 1][1] for i in sorted(left)))
+    log(f"{item['who']} / {item['id']}: {len(cands)} candidate numbers, {len(entries)} stated levels")
+    out = []
+    for e in entries:
+        e["quotes"] = [quote_at(text, cands[i - 1][0], cands[i - 1][0] + len(cands[i - 1][1]))
+                       for i in e["ids"]]
+        out.append(dict(e, item=item))
+    return out
+
+
+def guard_levels(entries):
+    """D2 + A1/A2. Returns (kept, dropped). dropped = [(entry, reason)]. An entry passes
+    if one of its quotes does. A kept level carries verified="verbatim"|"digits" and the
+    quote it passed on. A note with an unverified number loses the note, not the level."""
+    good, dropped, anchors, texts = [], [], {}, {}
+    for e in entries:
+        level = e.get("level")
+        if (e.get("kind") not in KINDS or not e.get("symbol") or isinstance(level, bool)
+                or not isinstance(level, (int, float))):
+            dropped.append((e, "malformed"))
             continue
-        lv = dict(lv, symbol=sym, index=sym in INDEX_NAMES.values(), item=item,
-                  verified="digits" if "digits" in tiers else "verbatim",
-                  anchors=near)
-        if None in text_tiers(lv.get("note"), item["raw"], near).values():
-            log(f"note dropped, unverified number: {sym} {lv['level']:g} {lv['note']!r}")
-            lv["note"] = ""
-        key = (sym, lv["level"], lv.get("high"), item["id"])
-        if key not in seen:
-            seen.add(key)
-            kept.append(lv)
-    return kept, dropped
+        item, sym = e["item"], symbol_of(e["symbol"])
+        if item["id"] not in texts:
+            text = squash(item["raw"])
+            said = {symbol_of(x.get("symbol")): x.get("said_as") for x in entries if x["item"] is item}
+            texts[item["id"]] = (text, mentions(text, said))
+        text, found = texts[item["id"]]
+        results = [(check_quote(float(level), q, sym, text, found), q) for q in e["quotes"]]
+        best = min(results, key=lambda r: (r[0][0] is None, r[0][0] != "verbatim"),
+                   default=((None, "no quote"), ""))
+        (how, why), quote = best
+        if how is None:
+            dropped.append((dict(e, quote=quote), why))
+            continue
+        good.append((e, sym, how, quote))
+        if how == "verbatim":
+            anchors.setdefault(sym, set()).add(float(level))
+    kept = {}
+    for e, sym, how, quote in good:
+        near = anchors.get(sym, set())
+        if how == "digits" and not in_band(e["level"], near):
+            dropped.append((dict(e, quote=quote),
+                            "digits found, but no verbatim level of this ticker within 0.5x-2x"))
+            continue
+        note = e.get("note") or ""
+        if None in text_tiers(note, e["item"]["raw"], near).values():
+            log(f"note dropped, unverified number: {sym} {e['level']:g} {note!r}")
+            note = ""
+        kept.setdefault((sym, float(e["level"]), e["item"]["id"]), {
+            "symbol": sym, "level": float(e["level"]), "high": None, "kind": e["kind"], "note": note,
+            "index": sym in INDEX_NAMES.values(), "item": e["item"], "verified": how,
+            "anchors": near, "quote": quote})
+    return sorted(kept.values(), key=lambda lv: (lv["symbol"], -lv["level"])), dropped
 
 
-def extract_levels(body, resolve, ask):
-    """body = the [S#] blocks; resolve(source id) -> item. Raises on a bad reply."""
-    raw = parse_llm_json(ask(LEVELS_PROMPT, body))
-    if not isinstance(raw, dict) or not isinstance(raw.get("levels"), list):
-        raise ValueError("levels reply is not the expected JSON")
-    kept, dropped = guard_levels([x for x in raw["levels"] if isinstance(x, dict)], resolve)
+def extract_levels(items, ask, seconds=DEADLINE_S, trace=None):
+    """Every verified level of today's sources, from their raw text. Raises if a source
+    cannot be read: a missing chart must say so, not look like a quiet day."""
+    got = run_parallel({it["id"]: (lambda it=it: read_item(it, ask)) for it in items}, seconds)
+    for value in got.values():
+        if isinstance(value, Exception):
+            raise value
+    kept, dropped = guard_levels([e for it in items for e in got[it["id"]]])
     n2 = sum(lv["verified"] == "digits" for lv in kept)
     log(f"{len(kept)} verified ({len(kept) - n2} verbatim, {n2} digits), "
         f"{len(dropped)} dropped by the source guard")
     for lv in kept:
-        if lv["verified"] == "verbatim":
-            log(f"  tier 1 verified {lv['symbol']} {span(lv)} ({lv['kind']}), {lv['item']['who']}")
-        else:
-            log(f"  tier 2 accepted {lv['symbol']} {span(lv)} ({lv['kind']}), {lv['item']['who']}")
-    for lv, why in dropped:
-        log(f"  dropped {lv.get('symbol')} {lv.get('level')} ({lv.get('kind')}): {why}")
+        tier_no = "tier 1 verified" if lv["verified"] == "verbatim" else "tier 2 accepted"
+        log(f"  {tier_no} {lv['symbol']} {span(lv)} ({lv['kind']}), {lv['item']['who']}")
+    for e, why in dropped:
+        log(f"  dropped {e.get('symbol')} {e.get('level')} ({e.get('kind')}): {why}")
+    if trace:
+        with open(trace, "w") as fh:
+            json.dump({"kept": [dict({k: lv[k] for k in ("symbol", "level", "kind", "note", "verified",
+                                                         "quote")}, source=lv["item"]["id"]) for lv in kept],
+                       "dropped": [{"symbol": e.get("symbol"), "level": e.get("level"), "why": why,
+                                    "quote": e.get("quote"), "source": e["item"]["id"]}
+                                   for e, why in dropped]}, fh, indent=1)
     return kept
+
+
+def join_ranges(rows):
+    """"717 to 725" in the text makes one table row of two verified levels."""
+    out, used = [], set()
+    for lo in rows:
+        for hi in rows:
+            if (lo["symbol"] == hi["symbol"] and lo["item"] is hi["item"] and lo["level"] < hi["level"]
+                    and re.search(rf"(?<![\w.,]){re.escape(fmt(lo['level']))}\s*(?:to|-|–)\s*\$?"
+                                  rf"{re.escape(fmt(hi['level']))}(?![\w]|[.,]\d)", squash(lo["item"]["raw"]))):
+                out.append(dict(lo, high=hi["level"]))
+                used |= {id(lo), id(hi)}
+    return out + [r for r in rows if id(r) not in used]
 
 
 def fmt(v):
@@ -130,7 +216,7 @@ def cell(text):
 
 
 def render_index_table(levels, clean):
-    rows = [lv for lv in levels if lv["index"]]
+    rows = join_ranges([lv for lv in levels if lv["index"]])
     if not rows:
         return ""
     rows.sort(key=lambda lv: (lv["symbol"] != "QQQ", lv["symbol"], -lv["level"]))

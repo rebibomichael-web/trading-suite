@@ -562,7 +562,8 @@ def _v2_digest(videos, x_result, day, health):
                 json.dump([{k: it[k] for k in ("id", "who", "title", "summary")}
                            for it in items], fh, indent=1)
         return digest_v2.build(items, ask_claude, day, health,
-                               x_unavailable=x_result.get("status") == "unavailable")
+                               x_unavailable=x_result.get("status") == "unavailable",
+                               trace="digest_levels.json" if _dry_run() else None)
     except Exception as e:
         print(f"::warning::digest v2 failed, posting the old format: {e!r}")
         return None
