@@ -18,11 +18,11 @@ NAMES = {
     "AAPL": r"apple", "TSLA": r"tesla|tsla", "MRNA": r"moderna", "NOW": r"servicenow",
     "NFLX": r"netflix", "FSLR": r"first solar", "COIN": r"coinbase", "ORCL": r"oracle",
     "CRM": r"salesforce", "SNDK": r"sandisk", "NBIS": r"nebius", "BTC": r"bitcoin|btc",
-    "ETH": r"ethereum|eth", "HIMS": r"hims", "MELI": r"mercadolibre", "BA": r"boeing",
+    "ETH": r"ethereum|eth", "HIMS": r"hims", "MELI": r"mercadolibre", "BA": r"boeing", "SPCX": r"spacex|space x|spcx",
     "SPCE": r"virgin galactic", "SNOW": r"snowflake", "AOI": r"applied optoelectronics",
     "QQQ": r"qqq|nasdaq", "S&P 500": r"s&p|spy|spx", "IWM": r"iwm|russell", "DIA": r"dia|dow",
 }
-FAMILY = {"SPY": "S&P 500", "Nasdaq": "QQQ", "Dow": "DIA", "GOOG": "GOOGL",
+FAMILY = {"SPY": "S&P 500", "Nasdaq": "QQQ", "Dow": "DIA", "GOOG": "GOOGL", "SPACEX": "SPCX",
           "BTC-USD": "BTC", "ETH-USD": "ETH"}
 NUMBER = re.compile(r"(?<![\w.,/])\$?((?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?)(?![\w%/]|[.,]\d)")
 NOT_A_PRICE = re.compile(
@@ -58,6 +58,22 @@ def ambiguous(text, start, end):
                 or re.match(r"\s+\$?\d", text[end:end + 12]))
 
 
+LOOSE = re.compile(r"(?:areas?|around|about|roughly|approximately|\d+s)", re.I)
+LOOSE_WORDS = 3
+
+
+def unfit(text, start, end):
+    """Amendment 4, F1: why a number that is in the source is still not shown, or ""."""
+    if re.fullmatch(r"[\d,]+\.\d{3,}", text[start:end]):
+        return "filtered: more than 2 decimals"
+    left = re.split(r"(?<=[.?!])\s+", text[:start])[-1].split()[-LOOSE_WORDS:]
+    right = re.split(r"(?<=[.?!])\s+", text[end:], maxsplit=1)[0].split()[:LOOSE_WORDS]
+    for word in left + right:
+        if LOOSE.fullmatch(word.strip(".,;:?!$\"'")):
+            return f"filtered: approximate wording ({word.strip('.,;:?!')})"
+    return ""
+
+
 def quote_at(text, start, end):
     """The sentence around a number, at most QUOTE_WORDS words."""
     left = re.split(r"(?<=[.?!])\s+", text[:start])[-1].split(" ")
@@ -87,8 +103,9 @@ def owners(found, pos):
 
 
 def check_quote(level, quote, symbol, text, found):
-    """A1/A2 for one quote. Returns ("verbatim"|"digits", "") or (None, reason). The
-    tier-2 anchor is the caller's business."""
+    """A1/A2 and F1 for one quote. Returns ("verbatim"|"digits", "") to show the level,
+    ("verbatim"|"digits", "filtered: ...") for a level that is in the source but not fit
+    to show, or (None, reason). The tier-2 anchor is the caller's business."""
     quote = squash(quote)
     if not quote or len(quote.split()) > QUOTE_WORDS + 1:
         return None, "quote missing or too long"
@@ -101,12 +118,16 @@ def check_quote(level, quote, symbol, text, found):
             if abs(float(m[1].replace(",", "")) - level) < 0.005 or m[1] in forms]
     if not hits:
         return None, "number not in quote"
-    reason = "ambiguous number in quote"
+    reason, filtered = "ambiguous number in quote", None
     for at in places:
         for a, b, how in hits:
             if ambiguous(text, at + a, at + b):
                 continue
             if FAMILY.get(symbol, symbol) in owners(found, at + a):
-                return how, ""
+                why = unfit(text, at + a, at + b)
+                if not why:
+                    return how, ""
+                filtered = filtered or (how, why)
+                continue
             reason = "quote is in another ticker's passage"
-    return None, reason
+    return filtered or (None, reason)

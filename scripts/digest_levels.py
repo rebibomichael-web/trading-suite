@@ -21,6 +21,7 @@ KINDS = ("target", "resistance", "support", "breakdown", "short_target")
 INDEX_NAMES = {"SPY": "SPY", "QQQ": "QQQ", "S&P": "S&P 500", "S&P 500": "S&P 500",
                "SPX": "S&P 500", "NASDAQ": "Nasdaq", "NDX": "Nasdaq", "IWM": "IWM",
                "DIA": "DIA", "DOW": "Dow"}
+ALIASES = {"SPACEX": "SPCX"}
 
 LEVELS_PROMPT = """Below is the raw caption text of one investor video (or post). Every number that
 could be a price carries a tag: <<12>>34678 is number 12. Say for EVERY tagged number whether it
@@ -67,7 +68,7 @@ def log(msg):
 
 def symbol_of(name):
     sym = str(name or "").upper().lstrip("$")
-    return INDEX_NAMES.get(sym, sym)
+    return INDEX_NAMES.get(sym, ALIASES.get(sym, sym))
 
 
 def tagged(text, cands):
@@ -137,15 +138,20 @@ def guard_levels(entries):
             texts[item["id"]] = (text, mentions(text, said))
         text, found = texts[item["id"]]
         results = [(check_quote(float(level), q, sym, text, found), q) for q in e["quotes"]]
-        best = min(results, key=lambda r: (r[0][0] is None, r[0][0] != "verbatim"),
+        best = min(results, key=lambda r: (r[0][0] is None, bool(r[0][1]), r[0][0] != "verbatim"),
                    default=((None, "no quote"), ""))
         (how, why), quote = best
         if how is None:
             dropped.append((dict(e, quote=quote), why))
             continue
-        good.append((e, sym, how, quote))
-        if how == "verbatim":
+        # a loosely stated price is not shown, but it still says what scale this stock
+        # trades at: the tier-2 rule is unchanged by F1
+        if any(r[0][0] == "verbatim" for r in results):
             anchors.setdefault(sym, set()).add(float(level))
+        if why:
+            dropped.append((dict(e, quote=quote), why))
+            continue
+        good.append((e, sym, how, quote))
     kept = {}
     for e, sym, how, quote in good:
         near = anchors.get(sym, set())

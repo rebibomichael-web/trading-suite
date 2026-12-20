@@ -688,3 +688,39 @@ def test_one_unreadable_source_is_reported_not_hidden():
             return "sorry"
         return asker(levels={"levels": TSLA})(instructions, content)
     assert "*chart unavailable today*" in V.build(items(), ask, "2026-12-20", OK_HEALTH)
+
+
+# ── amendment 4, F1: deterministic filters ──────────────────────────────────
+
+@pytest.mark.parametrize("level,quote,why", [
+    (253.543, "Micron stop at 253.543 minus 2.53", "more than 2 decimals"),
+    (253.54, "Micron stop at 253.543 minus 2.53", "more than 2 decimals"),
+    (600, "Micron, the low 600 area is in play", "approximate wording (area)"),
+    (548.13, "Micron tested at 54813 roughly a month ago", "approximate wording (roughly)"),
+    (600, "Micron 600 or the 620s", "approximate wording (620s)"),
+])
+def test_f1_filters(level, quote, why):
+    how, reason = check(level, quote, "MU", quote)
+    assert how and reason == "filtered: " + why
+
+
+def test_f1_looks_three_words_away_and_judges_each_occurrence():
+    raw = "Micron holds 720.69 and that could be about right. Micron sits around 700."
+    assert check(720.69, "Micron holds 720.69 and that could be about right.", "MU", raw) == ("verbatim", "")
+    its = items()
+    its[0]["raw"] = "Palantir to the low 200 area. This 25878 area is next. Palantir, 25878 is resistance."
+    kept, dropped = guard(lv("PLTR", "support", 200), lv("PLTR", "target", 258.78), its=its)
+    assert [k["level"] for k in kept] == [258.78]          # 200 is not shown but still anchors
+    assert dropped[0][1] == "filtered: approximate wording (area)"
+
+
+def test_spacex_and_spcx_are_one_section():
+    its = items()
+    raw = "SpaceX holds 134.86 and 141.87, target 181.98."
+    its[0]["raw"] = raw
+    p = plan(tickers=[{"ticker": "SPACEX", "state": "bullish", "bullets": [
+        {"label": "Setup", "text": "Holds 134.86.", "source": "S1"}]}])
+    md = V.build(its, asker(assemble=p, levels={"levels": [
+        lv("SpaceX", "support", 134.86), lv("SPCX", "support", 141.87), lv("SPCX", "target", 181.98)]}),
+        "2026-12-20", OK_HEALTH)
+    assert md.count("## SPCX") == 1 and "## SPACEX" not in md and "![SPCX price levels]" in md

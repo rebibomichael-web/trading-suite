@@ -132,7 +132,7 @@ def normalize_plan(raw, items):
     tickers = []
     for t in raw.get("tickers") or []:
         if isinstance(t, dict) and t.get("ticker") and bullets(t):
-            tickers.append({"ticker": str(t["ticker"]).upper().lstrip("$"),
+            tickers.append({"ticker": L.symbol_of(t["ticker"]),
                             "state": state(t), "bullets": bullets(t)})
     idx = raw.get("index")
     idx = {"state": state(idx), "bullets": bullets(idx)} if isinstance(idx, dict) else None
