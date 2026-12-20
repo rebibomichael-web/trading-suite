@@ -14,6 +14,7 @@ import pytest
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "scripts"))
 import digest_calls as C          # noqa: E402
 import digest_day as DD           # noqa: E402
+import digest_guard as G          # noqa: E402
 import digest_levels as L         # noqa: E402
 import digest_v2 as V             # noqa: E402
 import make_audio as M            # noqa: E402
@@ -163,12 +164,12 @@ def guard(*levels, its=None):
     return L.guard_levels(list(levels), lambda sid: V.source_item(its, sid))
 
 
-def test_guard_reads_raw_not_summary_or_title(capsys):
+def test_lost_decimal_is_accepted_next_to_a_verbatim_level():
     its = items()
     its[0]["raw"] = "a settlement below 34678. resistance at 376.79"
     kept, dropped = guard(lv("TSLA", "breakdown", 346.78), lv("TSLA", "resistance", 376.79), its=its)
-    assert [k["level"] for k in kept] == [376.79]
-    assert "decimal lost" in dropped[0][1]
+    assert [(k["level"], k["verified"]) for k in kept] == [(346.78, "digits"), (376.79, "verbatim")]
+    assert not dropped
 
 
 def test_guard_checks_the_cited_source_only():
@@ -219,9 +220,9 @@ def test_calls_table_and_dashes():
 
 def test_call_levels_are_checked_against_raw():
     it = dict(items()[0], raw="close above 376.79, then 420.17 and 39730")
-    cells, dropped = C.guard_call(rec(
+    cells, dropped, _ = C.guard_call(rec(
         targets=[{"level": 397.30}, {"level": 420.17}], horizon={"text": "next week"}), it)
-    assert cells["target"] == "420.17" and cells["stop"] == ""
+    assert cells["target"] == "420.17" and cells["stop"] == ""      # no anchors given
     assert cells["horizon"] == ""          # it may describe the dropped target
     assert dropped == [397.30, 346.78]
 
@@ -236,16 +237,26 @@ def test_call_with_nothing_verified_is_not_shown_but_is_stored(tmp_path):
     assert rows[0]["recs"][0] == dict(rec(), n_falsifiable=3)   # the extractor's own field
 
 
-def test_store_is_append_only():
-    C.append_raw([{"recs": [], "n": 1}])
+def row(vid, n=0, err=None):
+    return {"video_id": vid, "channel": "c", "recs": [rec()] * n, "rejects": [], "llm_error": err}
+
+
+def test_store_is_append_only_and_one_row_per_day_and_source():
+    its = items()[:2]
+    C.append_raw([row("v1", 1), row("v2", err="down")], its, "2026-12-20")
     first = open(C.STORE).read()
-    C.append_raw([{"recs": [], "n": 2}])
-    assert open(C.STORE).read().startswith(first) and len(open(C.STORE).readlines()) == 2
+    assert len(first.splitlines()) == 1            # the failed source can come back later
+    C.append_raw([row("v1", 1), row("v2")], its, "2026-12-20")
+    C.append_raw([row("v1")], its, "2026-12-21")
+    after = open(C.STORE).read()
+    assert after.startswith(first)
+    assert [(r["digest_day"], r["video_id"]) for r in map(json.loads, after.splitlines())] == [
+        ("2026-12-20", "v1"), ("2026-12-20", "v2"), ("2026-12-21", "v1")]
 
 
 def test_entry_zone_is_shown_next_to_a_trigger_without_it():
     it = items()[1]
-    cells, _ = C.guard_call(rec(ticker="S&P 500", targets=[], stops=[],
+    cells, _, _ = C.guard_call(rec(ticker="S&P 500", targets=[], stops=[],
         entry={"type": "zone", "levels": [717, 725]},
         conditional_trigger="remove above 730"), it)
     assert cells["trigger"] == "717–725 · remove above 730"
@@ -407,3 +418,72 @@ def test_only_the_nearest_resistance_is_drawn_heavy(monkeypatch):
                     lv("TSLA", "support", 357.94))
     L.draw_ladder("TSLA", sorted(kept, key=lambda r: -r["level"]), "x.png")
     assert colors == ["#1a7f37", "#1f2328", "#59636e"]
+
+
+# ── tier 2 (amendment 1, 2026-12-20) ────────────────────────────────────────
+
+A = (376.79, 420.17)
+
+
+@pytest.mark.parametrize("level, raw, anchors, want", [
+    (346.78, "below 34678.", A, "digits"),
+    (397.30, "test 39730", A, "digits"),
+    (397.30, "test 3973 soon", A, "digits"),
+    (376.79, "at 376.79", (), "verbatim"),
+    (346.78, "below 34678", (), None),              # no anchor
+    (346.78, "id 134678", A, None),                 # inside a longer number
+    (346.78, "346789 shares", A, None),
+    (346.78, "1,34678 or 34678.5", A, None),
+    (3467.8, "below 34678", A, None),               # wrong magnitude
+    (34.678, "below 34678", A, None),
+    (7.25, "at 725", (7.5,), None),                 # under 4 digits
+    (346.0, "at 34600", A, None),                   # whole number: no point to lose
+])
+def test_tiers(level, raw, anchors, want):
+    assert G.tier(level, raw, anchors) == want
+
+
+def test_guard_reads_raw_not_summary_or_title():
+    its = items()
+    its[0]["raw"] = "resistance at 376.79"
+    kept, dropped = guard(lv("TSLA", "target", 397.30), lv("TSLA", "resistance", 376.79), its=its)
+    assert [k["level"] for k in kept] == [376.79] and len(dropped) == 1
+
+
+def test_an_anchor_of_another_ticker_does_not_count():
+    its = items()
+    its[0]["raw"] = "AAPL 376.79 and 34678"
+    kept, _ = guard(lv("AAPL", "target", 376.79), lv("TSLA", "breakdown", 346.78), its=its)
+    assert [k["symbol"] for k in kept] == ["AAPL"]
+
+
+def test_calls_use_the_tickers_anchors_and_the_ledger_keeps_the_strict_verdict(capsys):
+    its = items()
+    its[0]["raw"] = "close above 376.79 then 39730. a close below 34678 targets 26949"
+    long_ = rec(stops=[])
+    short = rec(entry={"type": "conditional", "levels": [346.78], "quote": None}, stops=[],
+                targets=[{"level": 269.49, "quote": "targets 269.49"}],
+                conditional_trigger="A close below 346.78", stance_quote="A close below 346.78")
+    md = V.build(its, asker(calls={"Wicked Stocks": {"recs": [long_, short]}}),
+                 "2026-12-20", OK_HEALTH)
+    # neither level of the short call is verbatim; the long call's 376.79 is not a level there
+    assert "| A close below 346.78 |" not in md
+    long_["entry"]["levels"] = [376.79]
+    md = V.build(its, asker(calls={"Wicked Stocks": {"recs": [long_, short]}}),
+                 "2026-12-21", OK_HEALTH)
+    assert "| A close below 346.78 | 269.49 |" in md
+    assert "digits" not in md and "restored" not in md
+    assert "tier 2 accepted Wicked Stocks TSLA: 269.49, 346.78" in capsys.readouterr().out
+    last = [json.loads(x) for x in open(C.STORE) if '"2026-12-21"' in x][0]
+    assert [(c["level"], c["strict"], c["decimal_restored"]) for c in last["level_checks"]] == [
+        (376.79, True, False), (397.30, False, True), (346.78, False, True), (269.49, False, True)]
+
+
+def test_bullet_measurement_changes_nothing(capsys):
+    p = plan()
+    p["tickers"][0]["bullets"][0]["text"] = "Goes to 357.94."
+    its = items()
+    its[0]["raw"] = "resistance 376.79"
+    md = V.build(its, asker(assemble=p), "2026-12-20", OK_HEALTH)
+    assert "Goes to 357.94." in md
+    assert "D2c TSLA 357.94" in capsys.readouterr().out

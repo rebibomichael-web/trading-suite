@@ -20,6 +20,7 @@ import urllib.parse
 
 import digest_calls as C
 import digest_levels as L
+from digest_guard import text_tiers
 from rec.rec_extract import parse_llm_json, source_numbers
 from x_posts import escape_for_issue
 
@@ -203,6 +204,27 @@ def assemble(items, ask):
     return plan
 
 
+def measure_bullets(plan, items, levels):
+    """D2c, measurement only: numbers in prose bullets that fail the tiered guard.
+    Logged, never acted on. Returns [(section, number, bullet text)]."""
+    blocks = [(t["ticker"], t) for t in plan["tickers"]]
+    if plan["index"]:
+        blocks.append((INDEX_TITLE, plan["index"]))
+    failed, total = [], 0
+    for name, block in blocks:
+        anchors = {v for lv in levels if lv["verified"] == "verbatim"
+                   and (lv["index"] if name == INDEX_TITLE else lv["symbol"] == name)
+                   for v in (lv["level"], lv.get("high")) if v is not None}
+        for b in block["bullets"]:
+            tiers = text_tiers(b["text"], source_item(items, b["source"])["raw"], anchors)
+            total += len(tiers)
+            failed += [(name, n, b["text"]) for n, t in tiers.items() if t is None]
+    log(f"D2c (measure only): {len(failed)} of {total} numbers in bullets fail the guard")
+    for name, n, text in failed:
+        log(f"  D2c {name} {n:g}: {text!r}")
+    return failed
+
+
 # ── rendering ───────────────────────────────────────────────────────────────
 
 def heading(name, state):
@@ -302,12 +324,15 @@ def build(items, ask, day, health, x_unavailable=False, store=C.STORE, root=".",
             raise value
         return value
 
+    if not isinstance(levels, Exception):
+        safe("bullet measurement", lambda: measure_bullets(plan, items, levels))
+
     def chart(ticker):
         rungs = L.chart_levels(need(levels)).get(ticker)
         return chart_image(ticker, L.save_chart(ticker, rungs, day, root)) if rungs else ""
 
     def store_raw():
-        C.append_raw(rows, store)
+        C.append_raw(rows, items, day, store)
         return ""
 
     if not isinstance(rows, Exception):

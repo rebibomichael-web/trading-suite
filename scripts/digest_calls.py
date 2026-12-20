@@ -11,8 +11,9 @@ import re
 import threading
 import time
 
-from digest_levels import cell, fmt, numbers_ok
-from rec.rec_extract import extract_one, level_in_source, source_numbers
+from digest_guard import text_tiers, tier
+from digest_levels import cell, fmt, symbol_of
+from rec.rec_extract import extract_one, source_numbers
 
 STORE = os.path.join("ledger", "rec_calls.jsonl")   # append-only, one row per source
 WORKERS = 4              # model calls at once
@@ -70,29 +71,92 @@ def extract_rows(items, ask, seconds=DEADLINE_S):
     return rows
 
 
-def append_raw(rows, path=STORE):
-    """D8: the extractor's rows exactly as returned. Never rewrites a line."""
+def rec_levels(rec):
+    """(role, level) for every level the extractor put in a call."""
+    return ([("entry", v) for v in (rec.get("entry") or {}).get("levels") or []]
+            + [("target", t["level"]) for t in rec.get("targets") or []]
+            + [("stop", s["level"]) for s in rec.get("stops") or []])
+
+
+def ticker_of(rec):
+    return symbol_of(rec.get("ticker") or rec.get("unresolved_name"))
+
+
+def call_anchors(rows, items):
+    """{ticker: its verbatim levels across today's calls}, the tier-2 anchors."""
+    out = {}
+    for row, item in zip(rows, items):
+        for rec in row["recs"]:
+            out.setdefault(ticker_of(rec), set()).update(
+                v for _, v in rec_levels(rec) if tier(v, item["raw"], ()) == "verbatim")
+    return out
+
+
+def level_checks(row, item, anchors):
+    """The guard's verdict per level, stored beside the untouched recs. strict is the
+    verbatim verdict; decimal_restored marks a tier-2 acceptance."""
+    out = []
+    for i, rec in enumerate(row["recs"]):
+        for role, v in rec_levels(rec):
+            t = tier(v, item["raw"], anchors.get(ticker_of(rec)))
+            out.append({"rec": i, "role": role, "level": v, "strict": t == "verbatim",
+                        "decimal_restored": t == "digits"})
+    return out
+
+
+def append_raw(rows, items, day, path=STORE):
+    """D8: one line per (day, source), the extractor's row as returned plus digest_day
+    and level_checks. Never rewrites a line and never adds a second one for a source. A
+    source the extractor failed on is not stored, so a re-run can still add it."""
     os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
+    have = set()
+    if os.path.exists(path):
+        with open(path) as fh:
+            for line in fh:
+                try:
+                    r = json.loads(line)
+                except ValueError:
+                    continue
+                have.add((r.get("digest_day"), r.get("video_id")))
+    anchors = call_anchors(rows, items)
+    added = calls = 0
     with open(path, "a") as fh:
-        for r in rows:
-            fh.write(json.dumps(r) + "\n")
-    log(f"appended {len(rows)} raw row(s), {sum(len(r['recs']) for r in rows)} call(s) to {path}")
+        for row, item in zip(rows, items):
+            key = (day, row["video_id"])
+            if row["llm_error"] or key in have:
+                log(f"not stored, {'extractor error' if row['llm_error'] else 'already there'}: {key}")
+                continue
+            have.add(key)
+            fh.write(json.dumps(dict(row, digest_day=day, level_checks=level_checks(
+                row, item, anchors))) + "\n")
+            added, calls = added + 1, calls + len(row["recs"])
+    log(f"appended {added} raw row(s), {calls} call(s) to {path}")
 
 
-def guard_call(rec, item):
-    """D2 for one call. Returns (cells, dropped). cells is None when the call had
-    levels or a trigger and none survived."""
-    nums = source_numbers(item["raw"])
-    dropped = []
+def guard_call(rec, item, anchors=()):
+    """D2 for one call. Returns (cells, dropped, restored). cells is None when the call
+    had levels or a trigger and none survived. anchors = the ticker's verbatim levels."""
+    raw = item["raw"]
+    dropped, restored = [], set()
 
     def levels(values):
         ok = []
         for v in values:
-            (ok if level_in_source(float(v), nums) else dropped).append(v)
+            t = tier(v, raw, anchors)
+            (ok if t else dropped).append(v)
+            if t == "digits":
+                restored.add(v)
         return ok
 
+    def text_ok(value):
+        tiers = text_tiers(value, raw, anchors)
+        if None in tiers.values():
+            return False
+        restored.update(n for n, t in tiers.items() if t == "digits")
+        return True
+
     def text(value):
-        if value and not numbers_ok(value, nums):
+        if value and not text_ok(value):
             dropped.append(value)
             return ""
         return value or ""
@@ -105,12 +169,12 @@ def guard_call(rec, item):
     if entry and not set(map(float, entry)) & source_numbers(trigger):
         trigger = " · ".join(filter(None, ["–".join(fmt(v) for v in entry), trigger]))
     if not (trigger or targets or stops):
-        return None, dropped
+        return None, dropped, restored
     call = str(rec["direction"]).capitalize()
     if rec["direction"] == "conditional":
         # the extractor gives no side for these; the speaker's own words do
         quote = re.sub(r"\s+", " ", rec.get("stance_quote") or "").strip()
-        if quote and len(quote) <= 120 and numbers_ok(quote, nums):
+        if quote and len(quote) <= 120 and text_ok(quote):
             call += f": “{quote}”"
     # a horizon speaks about the targets as a set: with one of them dropped it would
     # attach to the wrong price
@@ -122,18 +186,22 @@ def guard_call(rec, item):
         "target": " → ".join(fmt(v) for v in targets),
         "stop": ", ".join(STOP_WORDS.get(s["type"], "") + fmt(s["level"]) for s in stops),
         "horizon": horizon,
-    }, dropped
+    }, dropped, restored
 
 
 def render_calls(rows, items, clean):
     out, n_dropped = [], 0
+    anchors = call_anchors(rows, items)
     for row, item in zip(rows, items):
         who = item["who"] + (" (X)" if item["kind"] == "x" else "")
         speaker = row.get("presenter")
         if speaker and speaker.lower() in item["summary"].lower() and speaker not in who:
             who += f" ({speaker})"
         for rec in row["recs"]:
-            cells, dropped = guard_call(rec, item)
+            cells, dropped, restored = guard_call(rec, item, anchors[ticker_of(rec)])
+            if restored:
+                log(f"tier 2 accepted {item['who']} {ticker_of(rec)}: "
+                    + ", ".join(fmt(v) for v in sorted(restored)))
             n_dropped += len(dropped)
             for d in dropped:
                 log(f"source guard dropped {item['who']} {rec.get('ticker')}: {d!r}")

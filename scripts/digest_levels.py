@@ -2,13 +2,13 @@
 """Price levels for the v2 digest: extraction, the source guard (D2), and the
 per-ticker ladder image (D3). Same item dicts as digest_v2.py.
 
-The guard is the rec extractor's G1-v2 check, level_in_source(), run against the
-RAW transcript or post. Our own summary and the video title do not count as source.
+The guard (digest_guard.py) runs against the RAW transcript or post. Our own summary and the video title do not count as source.
 """
 import os
 import re
 
-from rec.rec_extract import level_in_source, parse_llm_json, source_numbers
+from digest_guard import digit_tokens, text_tiers, tier, whole_token
+from rec.rec_extract import parse_llm_json
 
 KINDS = ("target", "resistance", "support", "breakdown", "short_target")
 INDEX_NAMES = {"SPY": "SPY", "QQQ": "QQQ", "S&P": "S&P 500", "S&P 500": "S&P 500",
@@ -45,40 +45,52 @@ def log(msg):
     print(f"digest v2 levels: {msg}")
 
 
-def numbers_ok(text, raw_numbers):
-    return all(level_in_source(n, raw_numbers) for n in source_numbers(str(text or "")))
+def symbol_of(name):
+    sym = str(name or "").upper().lstrip("$")
+    return INDEX_NAMES.get(sym, sym)
+
+
+def well_formed(lv, item):
+    values = [v for v in (lv.get("level"), lv.get("high")) if v is not None]
+    if item is None or lv.get("kind") not in KINDS or not lv.get("symbol"):
+        return "malformed"
+    if lv.get("level") is None or any(
+            isinstance(v, bool) or not isinstance(v, (int, float)) for v in values):
+        return "level is not a number"
+    return ""
 
 
 def guard_levels(levels, resolve):
-    """D2. Returns (kept, dropped). dropped = [(level dict, reason)]. A note with an
-    unverified number loses the note, not the level."""
-    kept, dropped, seen = [], [], set()
+    """D2. Returns (kept, dropped). dropped = [(level dict, reason)]. A kept level
+    carries verified="verbatim"|"digits". A note with an unverified number loses the
+    note, not the level."""
+    kept, dropped, seen, good, anchors = [], [], set(), [], {}
     for lv in levels:
         item = resolve(lv.get("source"))
-        low, high = lv.get("level"), lv.get("high")
-        values = [v for v in (low, high) if v is not None]
-        if item is None or lv.get("kind") not in KINDS or not lv.get("symbol"):
-            dropped.append((lv, "malformed"))
+        problem = well_formed(lv, item)
+        if problem:
+            dropped.append((lv, problem))
             continue
-        if low is None or any(isinstance(v, bool) or not isinstance(v, (int, float)) for v in values):
-            dropped.append((lv, "level is not a number"))
-            continue
-        nums = source_numbers(item["raw"])
-        bad = [v for v in values if not level_in_source(float(v), nums)]
-        if bad:
-            # name the likely cause in the log; it does not change the verdict
-            lost = [v for v in bad if level_in_source(round(v * 100), nums)]
+        values = [v for v in (lv["level"], lv.get("high")) if v is not None]
+        sym = symbol_of(lv["symbol"])
+        good.append((lv, item, sym, values))
+        anchors.setdefault(sym, set()).update(
+            v for v in values if tier(v, item["raw"], ()) == "verbatim")
+    for lv, item, sym, values in good:
+        near = anchors[sym]
+        tiers = [tier(v, item["raw"], near) for v in values]
+        if None in tiers:
             why = "not in transcript/post" if item["raw"] else "no transcript to check"
-            if lost == bad:
-                why += f" (source has {', '.join(str(round(v * 100)) for v in bad)}: decimal lost)"
+            if any(whole_token(t, item["raw"]) for v in values for t in digit_tokens(v)):
+                why += " (digits found, but no verbatim level of this ticker within 0.5x-2x)"
             dropped.append((lv, why))
             continue
-        sym = str(lv["symbol"]).upper().lstrip("$")
-        lv = dict(lv, symbol=INDEX_NAMES.get(sym, sym), index=sym in INDEX_NAMES, item=item)
-        if not numbers_ok(lv.get("note"), nums):
-            log(f"note dropped, unverified number: {lv['symbol']} {low:g} {lv['note']!r}")
+        lv = dict(lv, symbol=sym, index=sym in INDEX_NAMES.values(), item=item,
+                  verified="digits" if "digits" in tiers else "verbatim")
+        if None in text_tiers(lv.get("note"), item["raw"], near).values():
+            log(f"note dropped, unverified number: {sym} {lv['level']:g} {lv['note']!r}")
             lv["note"] = ""
-        key = (lv["symbol"], low, high, item["id"])
+        key = (sym, lv["level"], lv.get("high"), item["id"])
         if key not in seen:
             seen.add(key)
             kept.append(lv)
@@ -91,7 +103,12 @@ def extract_levels(body, resolve, ask):
     if not isinstance(raw, dict) or not isinstance(raw.get("levels"), list):
         raise ValueError("levels reply is not the expected JSON")
     kept, dropped = guard_levels([x for x in raw["levels"] if isinstance(x, dict)], resolve)
-    log(f"{len(kept)} verified, {len(dropped)} dropped by the source guard")
+    n2 = sum(lv["verified"] == "digits" for lv in kept)
+    log(f"{len(kept)} verified ({len(kept) - n2} verbatim, {n2} digits), "
+        f"{len(dropped)} dropped by the source guard")
+    for lv in kept:
+        if lv["verified"] == "digits":
+            log(f"  tier 2 accepted {lv['symbol']} {span(lv)} ({lv['kind']}), {lv['item']['who']}")
     for lv, why in dropped:
         log(f"  dropped {lv.get('symbol')} {lv.get('level')} ({lv.get('kind')}): {why}")
     return kept
