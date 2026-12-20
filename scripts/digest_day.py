@@ -64,6 +64,8 @@ def issue_body(digest_md, day, run_id, repo, later=False, now=None):
     existing issue (a later run — ruled 2026-10-09, so its videos still reach
     email). Both carry the run marker; the workflow checks it before posting."""
     head = [run_marker(run_id)]
+    md = open(digest_md).read()
+    v2 = md.startswith("<!-- digest:v2 -->\n\n")
     if later:
         now = now or datetime.datetime.now(datetime.timezone.utc)
         stamp = now.astimezone(ZoneInfo(TZ)).strftime("%Y-%m-%d %H:%M %Z")
@@ -72,9 +74,12 @@ def issue_body(digest_md, day, run_id, repo, later=False, now=None):
                     f"`summaries/youtube/{day}.md`.")
     if os.path.exists(f"audio/youtube/{day}.mp3"):
         raw = f"https://raw.githubusercontent.com/{repo}/main/audio"
-        head.append(f"🔊 [Listen to this digest]({raw}/youtube/{day}.mp3) · "
-                    f"[Podcast feed]({raw}/feed.xml)")
-    return "\n\n".join(head) + "\n\n" + open(digest_md).read()
+        if v2:      # v2 layout: Listen is the first entry of the digest's own line 1
+            md = md.replace("-->\n\n", f"-->\n\n[Listen]({raw}/youtube/{day}.mp3) · ", 1)
+        else:
+            head.append(f"🔊 [Listen to this digest]({raw}/youtube/{day}.mp3) · "
+                        f"[Podcast feed]({raw}/feed.xml)")
+    return "\n\n".join(head) + "\n\n" + md
 
 
 def main(argv):

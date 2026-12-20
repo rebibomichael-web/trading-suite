@@ -35,9 +35,33 @@ KIND_TITLE = {
 }
 
 
+V2_MARKER = "<!-- digest:v2 -->"
+
+
+def v2_prose(md):
+    """The v2 digest (digest_v2.py) reduced to what should be spoken: no counts
+    line, images, tables, Sources list or bullet labels. Everything else goes
+    through the same rules as the old format."""
+    md = re.sub(r"<!-- roster -->.*?<!-- /roster -->", "", md, flags=re.S)
+    _, sep, rest = md.partition("\n## ")           # drop line 1 (Listen, counts)
+    md = "## " + rest if sep else md
+    md = re.sub(r"^## Sources\n.*?(?=^## |\Z)", "", md, flags=re.S | re.M)
+    md = re.sub(r"^!\[[^\n]*$", "", md, flags=re.M)
+    md = re.sub(r"^\|[^\n]*$", "", md, flags=re.M)
+    md = re.sub(r"^\*[^*\n].*\*$", "", md, flags=re.M)  # "chart unavailable today"
+    md = re.sub(r"^- \*\*[^*\n]+:\*\* ", "", md, flags=re.M)
+    md = re.sub(r" `([^`\n]+)`$", r" From \1.", md, flags=re.M)
+    md = re.sub(r"^(\*\*.* )\[([^\]\n]+)\]\([^)\n]*\)$", r"\1From \2.", md, flags=re.M)
+    md = re.sub(r"^## SPY / QQQ", "## SPY and QQQ", md, flags=re.M)
+    md = re.sub(r"^## ([^\n·]+) · ([^\n]+)$", r"## \1: \2.", md, flags=re.M)
+    md = re.sub(r"^## (?=[^\n]*[^.\n]$)([^\n]+)$", r"## \1.", md, flags=re.M)
+    md = re.sub(r"^## [^\n]+\n+(?=## |\Z)", "", md, flags=re.M)  # table-only section
+    return md
+
+
 def md_to_speech(md, kind):
     """Markdown digest -> text that reads well aloud."""
-    text = md
+    text = v2_prose(md) if V2_MARKER in md else md
     # Drop comments that were escaped for the issue (<\u200b!-- ... -->)
     # before removing U+200B. Un-escaping first turns a post's literal
     # "<!-- roster -->" back into a roster opener, and the roster regex

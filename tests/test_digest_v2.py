@@ -1,0 +1,136 @@
+"""v2 digest layout (DIGEST_FORMAT=v2), criteria D1-D9. Every model call is faked.
+
+    python -m pytest -q tests/test_digest_v2.py
+"""
+import json
+import os
+import sys
+
+import pytest
+
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "scripts"))
+import digest_day as DD           # noqa: E402
+import digest_v2 as V             # noqa: E402
+import make_audio as M            # noqa: E402
+
+OK_HEALTH = {"total": 8, "fetched": 8, "errors": 0, "queued": 3, "missing": 0,
+             "stale": 0, "table": "| Channel | Feed |\n|---|---|\n| SECRETROW | live |"}
+WS = ("TSLA failed twice at 376.79. A close above 376.79 targets 397.30, then 420.17. "
+      "Intraday support 357.94. A close below 346.78 targets 269.49.")
+
+
+def items():
+    return [
+        {"kind": "video", "id": "v1", "who": "Wicked Stocks", "title": "#TSLA tests 376.79",
+         "url": "https://y/1", "date": "Dec 18", "summary": WS, "raw": WS},
+        {"kind": "video", "id": "v2", "who": "Traders Helping Traders", "title": "SPY & QQQ",
+         "url": "https://y/2", "date": "Dec 17",
+         "summary": "Bullish if QQQ holds 660 and the S&P 500 holds 730 for two sessions. "
+                    "Hedge from 717–725 on the S&P 500.",
+         "raw": "QQQ over $660, S&P 500 over $730, hedge 717 to 725, two sessions"},
+        {"kind": "x", "id": "pd", "who": "Peter DiCarlo", "title": "X posts",
+         "url": "https://x.com/pd", "date": "Dec 19", "summary": "FPS bottom confirmed.",
+         "raw": "$FPS reversal and bottom confirmed",
+         "posts": [{"text": "$FPS", "title": "$FPS reversal", "url": "https://x.com/pd/status/1",
+                    "date": "Dec 19"}]},
+    ]
+
+
+def plan(**kw):
+    p = {"tickers": [{"ticker": "TSLA", "state": "range-bound", "bullets": [
+            {"label": "Thesis", "text": "Stuck for now.", "source": "S1"},
+            {"label": "Setup", "text": "Range 357.94 to 376.79.", "source": "S1"}]}],
+         "index": {"state": "wait for confirmation", "bullets": [
+            {"label": "Setup", "text": "QQQ above 660 for two sessions.", "source": "S2"}]},
+         "stories": [{"name": "FPS", "text": "Bottom confirmed.", "source": "S3"}]}
+    p.update(kw)
+    return p
+
+
+def asker(assemble=None, levels=None, calls=None):
+    """Routes each prompt to a canned reply; an Exception value is raised."""
+    def ask(instructions, content):
+        if "Regroup them BY TICKER" in instructions:
+            r = plan() if assemble is None else assemble
+        elif "PRICE LEVEL a source states" in instructions:
+            r = {"levels": []} if levels is None else levels
+        else:
+            r = {"recs": []} if calls is None else calls
+        if isinstance(r, list):
+            r = r.pop(0)
+        if isinstance(r, Exception):
+            raise r
+        return json.dumps(r)
+    return ask
+
+
+def build(**kw):
+    health = kw.pop("health", OK_HEALTH)
+    return V.build(items(), asker(**kw), "2026-12-20", health)
+
+
+# ── a: structure, D1, D6, D7 ────────────────────────────────────────────────
+
+def test_section_order_and_sources_once():
+    md = build()
+    marks = ["1 X post · by ticker", "## TSLA · range-bound", "- **Setup:**", "- **Thesis:**",
+             "## SPY / QQQ · wait for confirmation", "## Stories", "## Sources", "<details>"]
+    at = [md.index(m) for m in marks]
+    assert at == sorted(at)
+    assert "Today's read" not in md and "### " not in md
+    assert md.count("](https://y/1)") == 1
+    assert "`Wicked Stocks`" in md
+
+
+def test_repeated_number_triggers_one_retry():
+    bad = plan(stories=[{"name": "X", "text": "Again 376.79.", "source": "S1"}])
+    md = build(assemble=[bad, plan()])
+    assert md.count("376.79") == 2       # the Setup bullet and the source title
+
+
+def test_unsupported_number_is_dropped_after_the_retry():
+    bad = plan(stories=[{"name": "X", "text": "Goes to 999.", "source": "S1"}])
+    assert "999" not in build(assemble=[bad, json.loads(json.dumps(bad))])
+
+
+def test_state_longer_than_three_words_is_omitted():
+    p = plan()
+    p["tickers"][0]["state"] = "stuck in a range"
+    assert "## TSLA\n" in build(assemble=p)
+
+
+def test_health_one_line_when_ok_table_when_not():
+    md = build()
+    assert "8/8 fetched · 0 errors" in md and "SECRETROW" not in md
+    for change in ({"fetched": 7}, {"errors": 2}, {"missing": 1}, {"stale": 1}):
+        assert "SECRETROW" in build(health=dict(OK_HEALTH, **change))
+
+
+def test_model_text_cannot_mention_or_break_out():
+    p = plan(stories=[{"name": "X", "text": "ask @someone about #12 <!-- roster -->",
+                       "source": "S1"}])
+    md = build(assemble=p)
+    assert "@someone" not in md and "#12" not in md
+    assert md.count("<!-- roster -->") == 1
+
+
+def test_audio_reads_prose_only():
+    say = M.md_to_speech(build(), "youtube")
+    for bad in ("Setup", "Thesis", "|", "`", "SECRETROW", "Channel health", "http",
+                "by ticker", "Sources", "SPY & QQQ", "![", "digest:v2"):
+        assert bad not in say, bad
+    assert "TSLA: range-bound." in say
+    assert "Range 357.94 to 376.79. From Wicked Stocks." in say
+    assert "Bottom confirmed. From Peter DiCarlo on X." in say
+
+
+def test_listen_link_joins_line_one(tmp_path, monkeypatch):
+    monkeypatch.chdir(tmp_path)
+    (tmp_path / "d.md").write_text(build())
+    os.makedirs("audio/youtube")
+    plain = DD.issue_body("d.md", "2026-12-20", "1", "o/r")
+    assert "Listen" not in plain
+    (tmp_path / "audio/youtube/2026-12-20.mp3").write_text("x")
+    body = DD.issue_body("d.md", "2026-12-20", "1", "o/r")
+    assert "audio/youtube/2026-12-20.mp3) · 2 videos · 1 X post" in body
+    assert "Podcast feed" not in body

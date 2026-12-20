@@ -462,26 +462,33 @@ ROSTER_START, ROSTER_END = "<!-- roster -->", "<!-- /roster -->"
 
 
 def roster_footer(feed_status, snap_meta, seen, new_pending, summarized_now,
-                  now, day):
+                  now, day, health=None):
     """Y-6: every CHANNELS entry STATED, so an absent channel reads as
     "unavailable"/"quiet" rather than vanishing. Classification is
     youtube_coverage.classify_channel — the one roster classifier — applied to
     the videos this run already fetched (no second feed walk). Dell provenance
     (feed last OK / consecutive errors / last error) comes from the snapshot's
     meta for every channel, whatever source the digest used. Wrapped in
-    ROSTER_START/END so make_audio can drop it from narration."""
+    ROSTER_START/END so make_audio can drop it from narration.
+
+    health: optional dict, filled with the totals digest_v2.render_health needs."""
     from youtube_coverage import DEFAULT_DAYS, classify_channel, summarized_ids
     digested = summarized_ids()
     digested.update({vid: (day, kind) for vid, kind in summarized_now.items()})
     pending = {p.get("id") for p in new_pending}
     cutoff = now - datetime.timedelta(days=DEFAULT_DAYS)
     rows = []
+    h = {"total": len(CHANNELS), "fetched": 0, "errors": 0, "queued": 0,
+         "missing": 0, "stale": 0}
     for channel in CHANNELS:
         videos, source, note = feed_status.get(channel, (None, "unavailable", ""))
         m = snap_meta.get(channel, {})
         last_ok = m.get("last_ok")
         errs = m.get("consecutive_errors", 0)
         err_txt = f"{errs} ({m['last_error']})" if errs and m.get("last_error") else str(errs)
+        h["errors"] += errs
+        h["fetched"] += source in ("live", "yt-dlp")
+        h["stale"] += bool(note)
         if not m:
             last_ok_txt, err_txt = "— (not in snapshot)", "—"
         elif last_ok is None:
@@ -494,12 +501,13 @@ def roster_footer(feed_status, snap_meta, seen, new_pending, summarized_now,
             continue
         c = classify_channel(videos, cutoff, now, digested, pending, seen)
         last_up = c["last_upload"].strftime("%Y-%m-%d") if c["last_upload"] else "none"
+        h["queued"] += c["queued"]
+        h["missing"] += c["missing"]
         feed = f"{source} {note}".strip()
         rows.append(f"| {channel} | {last_up} | {c['published']} | "
                     f"{c['transcript'] + c['fallback']} ({c['transcript']}T/{c['fallback']}D) | "
                     f"{c['queued']} | {c['missing']} | {feed} | {last_ok_txt} | {err_txt} |")
-    return "\n".join([
-        ROSTER_START, "", "---", "",
+    body = [
         f"**Channel roster** — all {len(CHANNELS)} followed channels, "
         f"{DEFAULT_DAYS}-day window. Feed = what this run read (live RSS, the "
         f"yt-dlp uploads playlist when RSS fails or is empty, or the Dell snapshot); "
@@ -508,8 +516,10 @@ def roster_footer(feed_status, snap_meta, seen, new_pending, summarized_now,
         "| Channel | Last upload | Published | Summarized | Queued | Missing | "
         "Feed | Feed last OK | Errors |",
         "|---|---|---|---|---|---|---|---|---|",
-        *rows, ROSTER_END, "",
-    ])
+        *rows]
+    if health is not None:
+        health.update(h, table="\n".join(body))
+    return "\n".join([ROSTER_START, "", "---", "", *body, ROSTER_END, ""])
 
 
 def _dry_run():

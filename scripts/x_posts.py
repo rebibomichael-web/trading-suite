@@ -425,7 +425,7 @@ def _advance_window(rec, handle, since_id, top, oldest, truncated):
     rec.pop("high_water", None)
 
 
-def _fetch_account(account, state, token, ask_claude, opener):
+def _fetch_account(account, state, token, ask_claude, opener, items=None):
     """Timeline read for one account. Returns a markdown block, or '' when
     nothing new is worth showing.
 
@@ -459,6 +459,11 @@ def _fetch_account(account, state, token, ask_claude, opener):
         print(f"X @{handle}: summary failed ({type(e).__name__}); "
               f"listing the posts without advancing since_id")
         summary = ""
+    if items is not None:
+        items.append({"handle": clean_handle(handle), "name": account["name"],
+                      "summary": summary, "posts": [
+                          {"text": p["text"], "date": _when(p["created_at"]),
+                           "url": post_url(handle, p["id"])} for p in posts]})
     if not summary:
         return _render_account(account, "", posts)
     _advance_window(rec, handle, since_id, top, posts[0]["id"], truncated)
@@ -466,7 +471,9 @@ def _fetch_account(account, state, token, ask_claude, opener):
 
 
 def collect_x_posts(state, ask_claude, opener=None):
-    """Return {"status": "ok"|"empty"|"unavailable", "section": str}.
+    """Return {"status": "ok"|"empty"|"unavailable", "section": str, "items": list}.
+    items (status "ok" only) = the same accounts with their full post text, for
+    digest_v2.
 
     Never raises. Does not print the bearer token.
     """
@@ -478,6 +485,7 @@ def collect_x_posts(state, ask_claude, opener=None):
         print("X posts unavailable (no X_BEARER_TOKEN)")
         return {"status": "unavailable", "section": unavailable_section()}
     blocks = []
+    items = []
     failed = False
     try:
         accounts = list(X_ACCOUNTS)
@@ -487,7 +495,7 @@ def collect_x_posts(state, ask_claude, opener=None):
     for account in accounts:
         handle = account.get("handle") or "?"
         try:
-            block = _fetch_account(account, state, token, ask_claude, opener)
+            block = _fetch_account(account, state, token, ask_claude, opener, items)
         except XUnavailable as e:
             reason = _scrub(str(e), token)
             print(f"X posts unavailable (@{handle}: {reason})")
@@ -500,7 +508,7 @@ def collect_x_posts(state, ask_claude, opener=None):
         if block:
             blocks.append(block)
     if blocks:
-        return {"status": "ok", "section": _render_ok(blocks)}
+        return {"status": "ok", "section": _render_ok(blocks), "items": items}
     if failed:
         return {"status": "unavailable", "section": unavailable_section()}
     return {"status": "empty", "section": ""}
