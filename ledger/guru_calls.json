@@ -74,12 +74,14 @@
   "4msVWAJ1NX4",
   "4nooWW-GX6I",
   "4rBgVqUBiiw",
+  "4uOwqL33hRI",
   "4upcAQKnwX0",
   "4zqBE6SEZGc",
   "5-FPxInLE6g",
   "53o0Gib5okE",
   "59nt4X9NX6E",
   "5AZQlQSsbB0",
+  "5FmqbGWAP7o",
   "5GgvGL_Cf7o",
   "5H5ukPXy2kE",
   "5KGqswDyKYA",
@@ -129,6 +131,7 @@
   "7oLH55h4mF4",
   "7us01PXykN0",
   "7w65LSS8fTY",
+  "8-Jpbq4P6cs",
   "80eS6y1bWWg",
   "8Bs7opzk0-M",
   "8KQhOb4WCsg",
@@ -47533,6 +47536,10 @@
     "14d": {
      "pct": -3.16,
      "win": false
+    },
+    "21d": {
+     "pct": -0.13,
+     "win": false
     }
    }
   },
@@ -47558,6 +47565,10 @@
     "14d": {
      "pct": -3.16,
      "win": true
+    },
+    "21d": {
+     "pct": -0.13,
+     "win": true
     }
    }
   },
@@ -47582,6 +47593,10 @@
     },
     "14d": {
      "pct": -9.64,
+     "win": true
+    },
+    "21d": {
+     "pct": -12.31,
      "win": true
     }
    }
@@ -47958,6 +47973,10 @@
     "14d": {
      "pct": -5.78,
      "win": false
+    },
+    "21d": {
+     "pct": 18.68,
+     "win": true
     }
    }
   },
@@ -47983,6 +48002,10 @@
     "14d": {
      "pct": -5.78,
      "win": false
+    },
+    "21d": {
+     "pct": 18.68,
+     "win": true
     }
    }
   },
@@ -48008,6 +48031,10 @@
     "14d": {
      "pct": -11.39,
      "win": false
+    },
+    "21d": {
+     "pct": 4.19,
+     "win": true
     }
    }
   },
@@ -48033,6 +48060,10 @@
     "14d": {
      "pct": -7.7,
      "win": false
+    },
+    "21d": {
+     "pct": 25.73,
+     "win": true
     }
    }
   },
@@ -48058,6 +48089,10 @@
     "14d": {
      "pct": -7.7,
      "win": false
+    },
+    "21d": {
+     "pct": 25.73,
+     "win": true
     }
    }
   },
@@ -48083,6 +48118,10 @@
     "14d": {
      "pct": -5.78,
      "win": false
+    },
+    "21d": {
+     "pct": 18.68,
+     "win": true
     }
    }
   },
@@ -48283,6 +48322,10 @@
     "14d": {
      "pct": -15.26,
      "win": false
+    },
+    "21d": {
+     "pct": -6.16,
+     "win": false
     }
    }
   },
@@ -48307,6 +48350,10 @@
     },
     "14d": {
      "pct": -15.26,
+     "win": null
+    },
+    "21d": {
+     "pct": -6.16,
      "win": null
     }
    }
@@ -48333,6 +48380,10 @@
     "14d": {
      "pct": -1.0,
      "win": false
+    },
+    "21d": {
+     "pct": 20.8,
+     "win": true
     }
    }
   },
@@ -48357,6 +48408,10 @@
     },
     "14d": {
      "pct": -1.0,
+     "win": null
+    },
+    "21d": {
+     "pct": 20.8,
      "win": null
     }
    }
@@ -48383,6 +48438,10 @@
     "14d": {
      "pct": 16.97,
      "win": true
+    },
+    "21d": {
+     "pct": 24.64,
+     "win": true
     }
    }
   },
@@ -48408,6 +48467,10 @@
     "14d": {
      "pct": -4.79,
      "win": false
+    },
+    "21d": {
+     "pct": 2.44,
+     "win": true
     }
    }
   },
@@ -48433,6 +48496,10 @@
     "14d": {
      "pct": -0.24,
      "win": false
+    },
+    "21d": {
+     "pct": 10.94,
+     "win": true
     }
    }
   },
@@ -48457,6 +48524,10 @@
     },
     "14d": {
      "pct": -0.24,
+     "win": null
+    },
+    "21d": {
+     "pct": 10.94,
      "win": null
     }
    }
@@ -49533,6 +49604,10 @@
     "14d": {
      "pct": -12.71,
      "win": null
+    },
+    "21d": {
+     "pct": -1.67,
+     "win": null
     }
    }
   },
@@ -49557,6 +49632,10 @@
     },
     "14d": {
      "pct": -12.71,
+     "win": true
+    },
+    "21d": {
+     "pct": -1.67,
      "win": true
     }
    }
@@ -49583,6 +49662,10 @@
     "14d": {
      "pct": -12.71,
      "win": true
+    },
+    "21d": {
+     "pct": -1.67,
+     "win": true
     }
    }
   },
@@ -49607,6 +49690,10 @@
     },
     "14d": {
      "pct": -12.71,
+     "win": false
+    },
+    "21d": {
+     "pct": -1.67,
      "win": false
     }
    }
@@ -49633,6 +49720,10 @@
     "14d": {
      "pct": -12.71,
      "win": false
+    },
+    "21d": {
+     "pct": -1.67,
+     "win": false
     }
    }
   },
@@ -49657,6 +49748,10 @@
     },
     "14d": {
      "pct": -12.71,
+     "win": false
+    },
+    "21d": {
+     "pct": -1.67,
      "win": false
     }
    }
@@ -50479,6 +50574,10 @@
     "7d": {
      "pct": -14.97,
      "win": null
+    },
+    "14d": {
+     "pct": -4.22,
+     "win": null
     }
    }
   },
@@ -50600,6 +50699,10 @@
     "7d": {
      "pct": -14.97,
      "win": true
+    },
+    "14d": {
+     "pct": -4.22,
+     "win": true
     }
    }
   },
@@ -50620,6 +50723,10 @@
    "outcomes": {
     "7d": {
      "pct": -14.97,
+     "win": true
+    },
+    "14d": {
+     "pct": -4.22,
      "win": true
     }
    }
@@ -50642,6 +50749,10 @@
     "7d": {
      "pct": -14.97,
      "win": true
+    },
+    "14d": {
+     "pct": -4.22,
+     "win": true
     }
    }
   },
@@ -50662,6 +50773,10 @@
    "outcomes": {
     "7d": {
      "pct": -14.97,
+     "win": false
+    },
+    "14d": {
+     "pct": -4.22,
      "win": false
     }
    }
@@ -51940,7 +52055,12 @@
    "video_title": "#TSLA DEFIES THE MARKET SELLOFF AT CRITICAL SUPPORT \u2014 IS A MAJOR REVERSAL COMING? #Tesla #daytrading",
    "date": "2026-12-11",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 12.65,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -51956,7 +52076,12 @@
    "video_title": "#TSLA DEFIES THE MARKET SELLOFF AT CRITICAL SUPPORT \u2014 IS A MAJOR REVERSAL COMING? #Tesla #daytrading",
    "date": "2026-12-11",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 12.65,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -51972,7 +52097,12 @@
    "video_title": "#TSLA DEFIES THE MARKET SELLOFF AT CRITICAL SUPPORT \u2014 IS A MAJOR REVERSAL COMING? #Tesla #daytrading",
    "date": "2026-12-11",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 12.65,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "DDOG",
@@ -51988,7 +52118,12 @@
    "video_title": "Trading Psychology Masterclass: Why Traders With an Edge Still Lose",
    "date": "2026-12-11",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 22.84,
+     "win": null
+    }
+   }
   },
   {
    "ticker": "XOM",
@@ -52004,7 +52139,12 @@
    "video_title": "TOM LEE: Quarterly rebalance. Why we see fewer rotations in 2027 and the Fed still matters",
    "date": "2026-12-11",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 1.16,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "XOM",
@@ -52020,7 +52160,12 @@
    "video_title": "TOM LEE: Quarterly rebalance. Why we see fewer rotations in 2027 and the Fed still matters",
    "date": "2026-12-11",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 1.16,
+     "win": null
+    }
+   }
   },
   {
    "ticker": "V",
@@ -52036,7 +52181,12 @@
    "video_title": "TOM LEE: Quarterly rebalance. Why we see fewer rotations in 2027 and the Fed still matters",
    "date": "2026-12-11",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": -0.28,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "TMO",
@@ -52052,7 +52202,12 @@
    "video_title": "TOM LEE: Quarterly rebalance. Why we see fewer rotations in 2027 and the Fed still matters",
    "date": "2026-12-11",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 6.11,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "MCK",
@@ -52068,7 +52223,12 @@
    "video_title": "TOM LEE: Quarterly rebalance. Why we see fewer rotations in 2027 and the Fed still matters",
    "date": "2026-12-11",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": -1.12,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "ORLY",
@@ -52084,7 +52244,12 @@
    "video_title": "TOM LEE: Quarterly rebalance. Why we see fewer rotations in 2027 and the Fed still matters",
    "date": "2026-12-11",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": -4.81,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "VST",
@@ -52100,7 +52265,12 @@
    "video_title": "TOM LEE: Quarterly rebalance. Why we see fewer rotations in 2027 and the Fed still matters",
    "date": "2026-12-11",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 11.49,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "BR",
@@ -52116,7 +52286,12 @@
    "video_title": "TOM LEE: Quarterly rebalance. Why we see fewer rotations in 2027 and the Fed still matters",
    "date": "2026-12-11",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": -2.77,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "BSY",
@@ -52132,7 +52307,12 @@
    "video_title": "TOM LEE: Quarterly rebalance. Why we see fewer rotations in 2027 and the Fed still matters",
    "date": "2026-12-11",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": -3.63,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "MORN",
@@ -52148,7 +52328,12 @@
    "video_title": "TOM LEE: Quarterly rebalance. Why we see fewer rotations in 2027 and the Fed still matters",
    "date": "2026-12-11",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": -2.78,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "MANH",
@@ -52164,7 +52349,12 @@
    "video_title": "TOM LEE: Quarterly rebalance. Why we see fewer rotations in 2027 and the Fed still matters",
    "date": "2026-12-11",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": -0.93,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -52327,7 +52517,12 @@
    "video_title": "Everyone's Bearish. Elon Is Speeding Up.",
    "date": "2026-12-11",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 12.65,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -52343,7 +52538,12 @@
    "video_title": "Everyone's Bearish. Elon Is Speeding Up.",
    "date": "2026-12-11",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 12.65,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -52359,7 +52559,12 @@
    "video_title": "Everyone's Bearish. Elon Is Speeding Up.",
    "date": "2026-12-11",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 12.65,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -52417,7 +52622,12 @@
    "video_title": "AVGO Is Ready to Break Out: My Targets & Timeline",
    "date": "2026-12-11",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 11.47,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -52727,7 +52937,12 @@
    "video_title": "SPY Sells Off Into Our Long-Term Buy Zone: What's Next",
    "date": "2026-12-11",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 3.13,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "SPY",
@@ -52743,7 +52958,12 @@
    "video_title": "SPY Sells Off Into Our Long-Term Buy Zone: What's Next",
    "date": "2026-12-11",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 3.13,
+     "win": null
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -52838,7 +53058,12 @@
    "video_title": "Is This Market Correction Almost Over?",
    "date": "2026-12-11",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 7.82,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -55141,6 +55366,246 @@
    "channel": "Wicked Stocks",
    "video_title": "#TSLA TESTS CRITICAL $376.79 RESISTANCE TODAY \u2014 A BREAKOUT TARGETS $397.30 #Tesla #daytrading",
    "date": "2026-12-18",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "UBER",
+   "direction": "neutral",
+   "kind": "opinion",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "horizon_days": null,
+   "quote": "I definitely think that the Uber ride share business is cooked over the next, you know, how long does it take? Is it two years? Is it five years? Is it 10 years?",
+   "video_id": "4uOwqL33hRI",
+   "channel": "Brighter with Herbert",
+   "video_title": "Uber Could Lose 90 Million Rides To Tesla Robotaxi",
+   "date": "2026-12-19",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "long",
+   "kind": "opinion",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "horizon_days": null,
+   "quote": "I'm just saying that no one else is going to make money in that business besides Tesla.",
+   "video_id": "4uOwqL33hRI",
+   "channel": "Brighter with Herbert",
+   "video_title": "Uber Could Lose 90 Million Rides To Tesla Robotaxi",
+   "date": "2026-12-19",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "long",
+   "kind": "opinion",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "horizon_days": null,
+   "quote": "Tesla has so many advantages when it comes to, you know, this opportunity... I think you'd see that again, Tesla has many, many advantages over Waymo.",
+   "video_id": "5FmqbGWAP7o",
+   "channel": "Brighter with Herbert",
+   "video_title": "Wall Street Could Soon Pay For Tesla's Robotaxis",
+   "date": "2026-12-19",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "MSFT",
+   "direction": "short",
+   "kind": "opinion",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "horizon_days": 90,
+   "quote": "Until then, if you're short, stay short because I do think the 350s are still in reach by the end of the first quarter.",
+   "video_id": "8-Jpbq4P6cs",
+   "channel": "Wicked Stocks",
+   "video_title": "Top Tech Stocks Rally \u2014 Is This the Next Leg Higher? | Wicked Market Leaders",
+   "date": "2026-12-19",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "MSFT",
+   "direction": "long",
+   "kind": "call",
+   "entry": null,
+   "stop": null,
+   "target": 550,
+   "horizon_days": 90,
+   "quote": "I think you should reverse personally if you traded the short side of the market. If you bought some out- of- the money puts, let's say 350s, uh I would liquidate those puts",
+   "video_id": "8-Jpbq4P6cs",
+   "channel": "Wicked Stocks",
+   "video_title": "Top Tech Stocks Rally \u2014 Is This the Next Leg Higher? | Wicked Market Leaders",
+   "date": "2026-12-19",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "META",
+   "direction": "long",
+   "kind": "call",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "horizon_days": 90,
+   "quote": "if you're looking to go long Meta and I think that is really the only thing to do right now is you're either out or you are long",
+   "video_id": "8-Jpbq4P6cs",
+   "channel": "Wicked Stocks",
+   "video_title": "Top Tech Stocks Rally \u2014 Is This the Next Leg Higher? | Wicked Market Leaders",
+   "date": "2026-12-19",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "MU",
+   "direction": "long",
+   "kind": "call",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "horizon_days": 21,
+   "quote": "So this is an obvious zone of support. I don't know if we'll see it this week, but if given the opportunity, it's an area to buy into",
+   "video_id": "8-Jpbq4P6cs",
+   "channel": "Wicked Stocks",
+   "video_title": "Top Tech Stocks Rally \u2014 Is This the Next Leg Higher? | Wicked Market Leaders",
+   "date": "2026-12-19",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "GOOGL",
+   "direction": "long",
+   "kind": "opinion",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "horizon_days": null,
+   "quote": "This is a significant support area that is very buyable uh on a near mid and long-term basis.",
+   "video_id": "8-Jpbq4P6cs",
+   "channel": "Wicked Stocks",
+   "video_title": "Top Tech Stocks Rally \u2014 Is This the Next Leg Higher? | Wicked Market Leaders",
+   "date": "2026-12-19",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "AMZN",
+   "direction": "long",
+   "kind": "call",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "horizon_days": 35,
+   "quote": "Bullish through January above 262 um 48 the high of the low anticipating by the end of January the 28524 to 29212 region.",
+   "video_id": "8-Jpbq4P6cs",
+   "channel": "Wicked Stocks",
+   "video_title": "Top Tech Stocks Rally \u2014 Is This the Next Leg Higher? | Wicked Market Leaders",
+   "date": "2026-12-19",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSM",
+   "direction": "long",
+   "kind": "call",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "horizon_days": 35,
+   "quote": "if we do close this week above 38572 it is go long and stay long through January.",
+   "video_id": "8-Jpbq4P6cs",
+   "channel": "Wicked Stocks",
+   "video_title": "Top Tech Stocks Rally \u2014 Is This the Next Leg Higher? | Wicked Market Leaders",
+   "date": "2026-12-19",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSM",
+   "direction": "short",
+   "kind": "call",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "horizon_days": 35,
+   "quote": "you can sell the mid 380s on a 3 to 5 week basis back into the 290s as already shown.",
+   "video_id": "8-Jpbq4P6cs",
+   "channel": "Wicked Stocks",
+   "video_title": "Top Tech Stocks Rally \u2014 Is This the Next Leg Higher? | Wicked Market Leaders",
+   "date": "2026-12-19",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "PLTR",
+   "direction": "long",
+   "kind": "call",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "horizon_days": 35,
+   "quote": "if we close above 20958, if you're not long palunteer yet, that is your opportunity to do so.",
+   "video_id": "8-Jpbq4P6cs",
+   "channel": "Wicked Stocks",
+   "video_title": "Top Tech Stocks Rally \u2014 Is This the Next Leg Higher? | Wicked Market Leaders",
+   "date": "2026-12-19",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "INTC",
+   "direction": "long",
+   "kind": "call",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "horizon_days": 35,
+   "quote": "Closing above 5977 is a goal long strategy for Intel.",
+   "video_id": "8-Jpbq4P6cs",
+   "channel": "Wicked Stocks",
+   "video_title": "Top Tech Stocks Rally \u2014 Is This the Next Leg Higher? | Wicked Market Leaders",
+   "date": "2026-12-19",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "AVGO",
+   "direction": "long",
+   "kind": "call",
+   "entry": null,
+   "stop": null,
+   "target": 495,
+   "horizon_days": 60,
+   "quote": "that is an indication to uh go long, stay long to at least 495 even which was the all-time high that was put out back in June.",
+   "video_id": "8-Jpbq4P6cs",
+   "channel": "Wicked Stocks",
+   "video_title": "Top Tech Stocks Rally \u2014 Is This the Next Leg Higher? | Wicked Market Leaders",
+   "date": "2026-12-19",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "AMD",
+   "direction": "long",
+   "kind": "call",
+   "entry": null,
+   "stop": null,
+   "target": 627.89,
+   "horizon_days": 21,
+   "quote": "I think you can go long again or go long uh outright with a settlement this week above 52483.",
+   "video_id": "8-Jpbq4P6cs",
+   "channel": "Wicked Stocks",
+   "video_title": "Top Tech Stocks Rally \u2014 Is This the Next Leg Higher? | Wicked Market Leaders",
+   "date": "2026-12-19",
    "affiliated": false,
    "outcomes": {}
   }
