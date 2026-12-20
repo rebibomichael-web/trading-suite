@@ -10,6 +10,7 @@ import pytest
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "scripts"))
 import digest_day as DD           # noqa: E402
+import digest_levels as L         # noqa: E402
 import digest_v2 as V             # noqa: E402
 import make_audio as M            # noqa: E402
 
@@ -134,3 +135,50 @@ def test_listen_link_joins_line_one(tmp_path, monkeypatch):
     body = DD.issue_body("d.md", "2026-12-20", "1", "o/r")
     assert "audio/youtube/2026-12-20.mp3) · 2 videos · 1 X post" in body
     assert "Podcast feed" not in body
+
+
+# ── b: levels and the source guard (D2) ─────────────────────────────────────
+
+def lv(symbol, kind, level, source="S1", high=None, note="n"):
+    return {"symbol": symbol, "kind": kind, "level": level, "high": high,
+            "note": note, "source": source}
+
+
+def guard(*levels, its=None):
+    its = its or items()
+    return L.guard_levels(list(levels), lambda sid: V.source_item(its, sid))
+
+
+def test_guard_reads_raw_not_summary_or_title(capsys):
+    its = items()
+    its[0]["raw"] = "a settlement below 34678. resistance at 376.79"
+    kept, dropped = guard(lv("TSLA", "breakdown", 346.78), lv("TSLA", "resistance", 376.79), its=its)
+    assert [k["level"] for k in kept] == [376.79]
+    assert "decimal lost" in dropped[0][1]
+
+
+def test_guard_checks_the_cited_source_only():
+    kept, dropped = guard(lv("TSLA", "target", 660, source="S1"))
+    assert not kept and len(dropped) == 1
+
+
+def test_guard_range_needs_both_ends_and_bad_note_is_removed():
+    assert not guard(lv("S&P", "support", 717, "S2", high=726))[0]
+    kept, _ = guard(lv("S&P", "support", 717, "S2", high=725, note="sell at 999"))
+    assert kept[0]["symbol"] == "S&P 500" and kept[0]["note"] == ""
+
+
+def test_guard_rejects_malformed_entries():
+    kept, dropped = guard(lv("TSLA", "target", "376.79"), lv("TSLA", "moon", 376.79),
+                          lv("TSLA", "target", 376.79, source="S9"), lv("TSLA", "target", True))
+    assert not kept and len(dropped) == 4
+
+
+def test_index_table():
+    md = build(levels={"levels": [
+        lv("QQQ", "resistance", 660, "S2", note="hold two sessions"),
+        lv("S&P 500", "support", 717, "S2", high=725, note="start | hedges"),
+        lv("S&P 500", "resistance", 731, "S2")]})
+    assert "| **QQQ** | 660 | hold two sessions | Traders Helping Traders |" in md
+    assert "| 717–725 | start \\| hedges |" in md
+    assert "731" not in md
