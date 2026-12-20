@@ -4,7 +4,7 @@ per-ticker ladder image (D3). Same item dicts as digest_v2.py.
 
 Levels are read from the RAW transcript or post (criteria amendment 3). The script
 finds every number that could be a price, the model only says whose price it is and what
-it does, and every level must pass on the sentence it came from. Our own summary and the
+it does, two independent readings must agree on ticker and price (amendment 4), and every level must pass on the sentence it came from. Our own summary and the
 video title do not count as source.
 """
 import json
@@ -80,44 +80,62 @@ def tagged(text, cands):
 
 
 def read_item(item, ask):
-    """One source: every candidate number labelled by the model, its quote cut here.
-    Returns [{symbol, said_as, level, kind, note, quotes, item}]."""
+    """One reading of one source, one model call: {candidate number: its label}."""
     text = squash(item["raw"])
     cands = candidates(text)
     if not cands:
-        return []
+        return {}
     prompt = (LEVELS_PROMPT.replace("{who}", item["who"]).replace("{title}", item["title"])
               .replace("{text}", tagged(text, cands)))
-    ids = set(range(1, len(cands) + 1))
-    entries, left = [], ids
-    for attempt in (1, 2):
-        ask_for = prompt if left == ids else (
-            prompt + f"\nYou left out some numbers. Answer again for these ids ONLY: {sorted(left)}")
-        raw = parse_llm_json(ask(ask_for, ""))
-        if not isinstance(raw, dict) or not isinstance(raw.get("levels"), list):
-            if attempt == 2 and left == ids:
-                raise ValueError(f"levels reply for {item['id']} is not the expected JSON")
-            continue
-        for e in raw["levels"]:
-            if isinstance(e, dict):
-                e = dict(e, ids=[i for i in e.get("ids") or [] if i in left])
-                if e["ids"]:
-                    entries.append(e)
-        done = {i for e in entries for i in e["ids"]} | {
-            i for i in raw.get("other") or [] if isinstance(i, int)}
-        left = left - done
-        if not left:
-            break
-    if left:
-        log(f"{item['id']}: {len(left)} number(s) never classified: "
-            + ", ".join(cands[i - 1][1] for i in sorted(left)))
-    log(f"{item['who']} / {item['id']}: {len(cands)} candidate numbers, {len(entries)} stated levels")
-    out = []
-    for e in entries:
-        e["quotes"] = [quote_at(text, cands[i - 1][0], cands[i - 1][0] + len(cands[i - 1][1]))
-                       for i in e["ids"]]
-        out.append(dict(e, item=item))
-    return out
+    raw = parse_llm_json(ask(prompt, ""))
+    if not isinstance(raw, dict) or not isinstance(raw.get("levels"), list):
+        raise ValueError(f"levels reply for {item['id']} is not the expected JSON")
+    labels = {}
+    for e in raw["levels"]:
+        for i in (e.get("ids") or []) if isinstance(e, dict) else []:
+            if isinstance(i, int) and 1 <= i <= len(cands):
+                labels.setdefault(i, e)
+    skipped = set(range(1, len(cands) + 1)) - set(labels) - {
+        i for i in raw.get("other") or [] if isinstance(i, int)}
+    log(f"{item['who']} / {item['id']}: {len(cands)} candidate numbers, {len(labels)} read as levels"
+        + (f", {len(skipped)} skipped" if skipped else ""))
+    return labels
+
+
+def said(label):
+    """What one reading claims about one number: (ticker, price), or None."""
+    if label is None:
+        return None
+    level = label.get("level")
+    if isinstance(level, (int, float)) and not isinstance(level, bool):
+        level = float(level)
+    else:
+        level = str(level)         # malformed: the guard drops it
+    return symbol_of(label.get("symbol")), level
+
+
+def agree(item, one, two):
+    """F2. Entries both readings give the same ticker and price, number by number, and
+    the contested rest as [(entry, reason)]."""
+    text = squash(item["raw"])
+    cands = candidates(text)
+    entries, contested = {}, []
+    for i in sorted(set(one) | set(two)):
+        at, token = cands[i - 1]
+        quote = quote_at(text, at, at + len(token))
+        a, b = said(one.get(i)), said(two.get(i))
+        if a == b:
+            e = entries.setdefault(a, dict(one[i], symbol=a[0], item=item, quotes=[], second=two[i]))
+            e["quotes"].append(quote)
+        else:
+            claim = a or b
+            names = ["not a level" if x is None else f"{x[0]} {x[1]}" for x in (a, b)]
+            contested.append((a, b, dict(one.get(i) or two[i], symbol=claim[0], level=claim[1],
+                                         item=item, quote=quote),
+                              f"contested: reading 1 {names[0]}, reading 2 {names[1]}"))
+    # a level agreed on at another place in the text is not lost
+    return list(entries.values()), [(e, why) for a, b, e, why in contested
+                                    if not ({a, b} - {None} <= set(entries))]
 
 
 def guard_levels(entries):
@@ -166,21 +184,29 @@ def guard_levels(entries):
         kept.setdefault((sym, float(e["level"]), e["item"]["id"]), {
             "symbol": sym, "level": float(e["level"]), "high": None, "kind": e["kind"], "note": note,
             "index": sym in INDEX_NAMES.values(), "item": e["item"], "verified": how,
-            "anchors": near, "quote": quote})
+            "anchors": near, "quote": quote,
+            "second": {k: (e.get("second") or {}).get(k) for k in ("kind", "note")}})
     return sorted(kept.values(), key=lambda lv: (lv["symbol"], -lv["level"])), dropped
 
 
 def extract_levels(items, ask, seconds=DEADLINE_S, trace=None):
     """Every verified level of today's sources, from their raw text. Raises if a source
     cannot be read: a missing chart must say so, not look like a quiet day."""
-    got = run_parallel({it["id"]: (lambda it=it: read_item(it, ask)) for it in items}, seconds)
+    got = run_parallel({(it["id"], n): (lambda it=it: read_item(it, ask))
+                        for it in items for n in (1, 2)}, seconds)
     for value in got.values():
         if isinstance(value, Exception):
             raise value
-    kept, dropped = guard_levels([e for it in items for e in got[it["id"]]])
+    entries, contested = [], []
+    for it in items:
+        same, other = agree(it, got[it["id"], 1], got[it["id"], 2])
+        entries += same
+        contested += other
+    kept, dropped = guard_levels(entries)
+    dropped += contested
     n2 = sum(lv["verified"] == "digits" for lv in kept)
     log(f"{len(kept)} verified ({len(kept) - n2} verbatim, {n2} digits), "
-        f"{len(dropped)} dropped by the source guard")
+        f"{len(dropped)} dropped ({len(contested)} contested between the two readings)")
     for lv in kept:
         tier_no = "tier 1 verified" if lv["verified"] == "verbatim" else "tier 2 accepted"
         log(f"  {tier_no} {lv['symbol']} {span(lv)} ({lv['kind']}), {lv['item']['who']}")
@@ -189,7 +215,7 @@ def extract_levels(items, ask, seconds=DEADLINE_S, trace=None):
     if trace:
         with open(trace, "w") as fh:
             json.dump({"kept": [dict({k: lv[k] for k in ("symbol", "level", "kind", "note", "verified",
-                                                         "quote")}, source=lv["item"]["id"]) for lv in kept],
+                                                         "quote", "second")}, source=lv["item"]["id"]) for lv in kept],
                        "dropped": [{"symbol": e.get("symbol"), "level": e.get("level"), "why": why,
                                     "quote": e.get("quote"), "source": e["item"]["id"]}
                                    for e, why in dropped]}, fh, indent=1)

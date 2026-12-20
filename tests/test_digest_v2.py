@@ -7,6 +7,7 @@ import json
 import os
 import re
 import subprocess
+import threading
 import sys
 import time
 from unittest import mock
@@ -190,7 +191,8 @@ def guard(*levels, its=None):
     for i, it in enumerate(its or items(), 1):
         want = [w for w in levels if w["source"] == f"S{i}"]
         if want:
-            entries += L.read_item(it, lambda p, c: json.dumps(fake_levels(p, want)))
+            one = L.read_item(it, lambda p, c: json.dumps(fake_levels(p, want)))
+            entries += L.agree(it, one, one)[0]
     return L.guard_levels(entries)
 
 
@@ -213,8 +215,9 @@ def test_bad_note_is_removed_and_the_level_kept():
 
 
 def test_guard_rejects_malformed_entries():
-    kept, dropped = guard(lv("TSLA", "target", "376.79"), lv("TSLA", "target", True))
-    assert not kept and [why for _, why in dropped] == ["malformed"] * 2
+    for bad in ("376.79", True):
+        kept, dropped = guard(lv("TSLA", "target", bad))
+        assert not kept and [why for _, why in dropped] == ["malformed"]
     assert guard(lv("TSLA", "moon", 376.79))[0] == []
 
 
@@ -476,8 +479,9 @@ def test_tiers(level, raw, anchors, want):
 def test_guard_reads_raw_not_summary_or_title():
     its = items()
     its[0]["raw"] = "Tesla resistance at 376.79"
-    kept, dropped = guard(lv("TSLA", "target", 397.30), lv("TSLA", "resistance", 376.79), its=its)
-    assert [k["level"] for k in kept] == [376.79] and len(dropped) == 1
+    kept, dropped = guard(lv("TSLA", "target", 397.30), its=its)
+    assert not kept and len(dropped) == 1
+    assert [k["level"] for k in guard(lv("TSLA", "resistance", 376.79), its=its)[0]] == [376.79]
 
 
 def test_an_anchor_of_another_ticker_does_not_count():
@@ -662,17 +666,6 @@ def test_quotes_are_short_and_come_from_the_text():
     assert q in text and "376.79" in q and len(q.split()) <= P.QUOTE_WORDS
 
 
-def test_unclassified_numbers_are_asked_again():
-    asked = []
-    def model(prompt, _):
-        asked.append(prompt)
-        full = fake_levels(prompt, [lv("TSLA", "resistance", 376.79), lv("TSLA", "target", 397.30)])
-        return json.dumps({"levels": full["levels"][:1], "other": full["other"]} if len(asked) == 1 else full)
-    got = L.read_item(items()[0], model)
-    assert len(asked) == 2 and "these ids ONLY" in asked[1]
-    assert [e["level"] for e in got] == [376.79, 397.30]
-
-
 def test_same_verified_set_same_chart_even_without_a_prose_section():
     md = build(assemble=plan(tickers=[]), levels={"levels": TSLA})
     assert "## TSLA\n\n![TSLA price levels]" in md
@@ -724,3 +717,56 @@ def test_spacex_and_spcx_are_one_section():
         lv("SpaceX", "support", 134.86), lv("SPCX", "support", 141.87), lv("SPCX", "target", 181.98)]}),
         "2026-12-20", OK_HEALTH)
     assert md.count("## SPCX") == 1 and "## SPACEX" not in md and "![SPCX price levels]" in md
+
+
+# ── amendment 4, F2: two readings must agree ────────────────────────────────
+
+def two_reads(raw, first, second):
+    """kept levels and {level: reason dropped}, from two different model answers."""
+    it = dict(items()[0], raw=raw)
+    answers, lock = [first, second], threading.Lock()
+
+    def ask(prompt, _):
+        with lock:
+            return json.dumps(fake_levels(prompt, answers.pop()))
+    kept = L.extract_levels([it], ask, 5, trace="levels.json")
+    assert not answers                       # exactly two calls for the source
+    got = json.load(open("levels.json"))
+    return [(k["symbol"], k["level"]) for k in kept], {d["level"]: d["why"] for d in got["dropped"]}
+
+
+APPLE = "Alphabet again. The upside for Apple: above 297.77 we go. Until Alphabet clears 329.59 it can fall."
+
+
+def test_two_readings_that_agree():
+    a = [lv("GOOGL", "target", 297.77), lv("GOOGL", "resistance", 329.59)]
+    assert two_reads(APPLE, a, a) == ([("GOOGL", 329.59), ("GOOGL", 297.77)], {})
+
+
+def test_two_readings_disagree_on_the_ticker():
+    a = [lv("GOOGL", "target", 297.77), lv("GOOGL", "resistance", 329.59)]
+    b = [lv("AAPL", "target", 297.77), lv("GOOGL", "resistance", 329.59)]
+    kept, dropped = two_reads(APPLE, a, b)
+    assert kept == [("GOOGL", 329.59)]
+    assert "GOOGL 297.77" in dropped[297.77] and "AAPL 297.77" in dropped[297.77]
+
+
+def test_two_readings_disagree_on_the_price():
+    raw = "Micron support 720.69 and then 97406 is the target"
+    it = dict(items()[0], raw=raw)
+    label = {"symbol": "MU", "kind": "target", "note": ""}
+    same, contested = L.agree(it, {2: dict(label, level=974.06)}, {2: dict(label, level=97.406)})
+    assert not same and contested[0][1] == "contested: reading 1 MU 974.06, reading 2 MU 97.406"
+
+
+def test_one_reading_misses_a_level():
+    a = [lv("GOOGL", "target", 297.77), lv("GOOGL", "resistance", 329.59)]
+    kept, dropped = two_reads(APPLE, a, a[1:])
+    assert kept == [("GOOGL", 329.59)] and "not a level" in dropped[297.77]
+
+
+def test_contested_once_but_agreed_elsewhere_is_kept():
+    raw = "Micron has 720.69 as support. Micron above 720.69 runs."
+    label = {"symbol": "MU", "kind": "support", "note": "", "level": 720.69}
+    same, contested = L.agree(dict(items()[0], raw=raw), {1: label, 2: label}, {2: label})
+    assert len(same) == 1 and len(same[0]["quotes"]) == 1 and not contested
