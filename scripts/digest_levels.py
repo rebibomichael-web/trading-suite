@@ -108,7 +108,9 @@ def extract_levels(body, resolve, ask):
     log(f"{len(kept)} verified ({len(kept) - n2} verbatim, {n2} digits), "
         f"{len(dropped)} dropped by the source guard")
     for lv in kept:
-        if lv["verified"] == "digits":
+        if lv["verified"] == "verbatim":
+            log(f"  tier 1 verified {lv['symbol']} {span(lv)} ({lv['kind']}), {lv['item']['who']}")
+        else:
             log(f"  tier 2 accepted {lv['symbol']} {span(lv)} ({lv['kind']}), {lv['item']['who']}")
     for lv, why in dropped:
         log(f"  dropped {lv.get('symbol')} {lv.get('level')} ({lv.get('kind')}): {why}")

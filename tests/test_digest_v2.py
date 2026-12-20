@@ -561,3 +561,15 @@ def test_bullet_measurement_uses_the_guards_own_anchors(capsys):
         lv("TSLA", "support", 718, high=720), lv("TSLA", "target", 974.06)]}), "2026-12-20", OK_HEALTH)
     out = capsys.readouterr().out
     assert "tier 2 accepted TSLA 974.06" in out and "D2c TSLA" not in out
+
+
+def test_exact_digits_line_is_v2_only(monkeypatch):
+    for flag, want in (("", False), ("v2", True)):
+        monkeypatch.setenv("DIGEST_FORMAT", flag)
+        asked = []
+        monkeypatch.setattr(D, "fetch_transcript", lambda vid: WS)
+        monkeypatch.setattr(D, "ask_claude", lambda i, c: asked.append(i) or "ok")
+        now = datetime.datetime.now(datetime.timezone.utc)
+        D.summarize_video("c", {"id": "v", "title": "t", "published": now}, now)
+        assert (D.V2_LEVELS_LINE in asked[0]) is want
+        assert asked[0].startswith(D.SUMMARY_INSTRUCTIONS)

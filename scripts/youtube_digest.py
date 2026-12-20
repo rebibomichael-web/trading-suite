@@ -86,6 +86,15 @@ SUMMARY_INSTRUCTIONS = (
     "two sentences suffice."
 )
 
+# v2 layout only: its source guard compares levels with the transcript, so a
+# rounded level (292 for 292.12) is dropped or, worse, matches another number.
+V2_LEVELS_LINE = (
+    " Copy every price level digit for digit from the transcript: never round, "
+    "shorten or write 'about' for a level the speaker gives exactly. Captions "
+    "often lose the decimal point (34678 means 346.78); write such a level "
+    "with its point and all its digits."
+)
+
 FALLBACK_INSTRUCTIONS = (
     "Captions were unavailable for this YouTube video, so summarize what it "
     "is about in 1-3 plain sentences using ONLY its title and description "
@@ -424,7 +433,8 @@ def summarize_video(channel, v, now):
     try:
         if transcript:
             summary = ask_claude(
-                f"{SUMMARY_INSTRUCTIONS}\nChannel: {channel}\n"
+                f"{SUMMARY_INSTRUCTIONS}{V2_LEVELS_LINE if _v2_enabled() else ''}"
+                f"\nChannel: {channel}\n"
                 f"Video title: {v['title']}",
                 transcript,
             )
@@ -547,6 +557,10 @@ def _v2_digest(videos, x_result, day, health):
                           "date": x["posts"][-1]["date"], "summary": x["summary"] or raw,
                           "raw": raw, "posts": [
                               dict(p, title=digest_v2.post_title(p["text"])) for p in x["posts"]]})
+        if _dry_run():     # what this run's summaries said, for comparing two runs
+            with open("digest_inputs.json", "w") as fh:
+                json.dump([{k: it[k] for k in ("id", "who", "title", "summary")}
+                           for it in items], fh, indent=1)
         return digest_v2.build(items, ask_claude, day, health,
                                x_unavailable=x_result.get("status") == "unavailable")
     except Exception as e:

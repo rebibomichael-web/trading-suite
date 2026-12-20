@@ -122,6 +122,7 @@ jobs:
           name: digest-dry-run
           path: |
             digest.md
+            digest_inputs.json
             charts/youtube/${{ env.DIGEST_DAY }}-*.png
             ledger/rec_calls.jsonl
           retention-days: 14
