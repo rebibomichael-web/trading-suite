@@ -244,3 +244,42 @@ def test_entry_zone_is_shown_next_to_a_trigger_without_it():
         entry={"type": "zone", "levels": [717, 725]},
         conditional_trigger="remove above 730"), it)
     assert cells["trigger"] == "717–725 · remove above 730"
+
+
+# ── d: ladder image (D3) ────────────────────────────────────────────────────
+
+TSLA = [lv("TSLA", "target", 397.30), lv("TSLA", "resistance", 376.79),
+        lv("TSLA", "support", 357.94), lv("TSLA", "breakdown", 346.78)]
+
+
+def test_chart_sits_under_the_ticker_bullets():
+    md = build(levels={"levels": TSLA})
+    img = ("![TSLA price levels](https://raw.githubusercontent.com/rebibomichael-web/"
+           "trading-suite/main/charts/youtube/2026-12-20-TSLA.png)")
+    assert md.index("- **Thesis:**") < md.index(img) < md.index("## SPY / QQQ")
+    assert open("charts/youtube/2026-12-20-TSLA.png", "rb").read(4) == b"\x89PNG"
+    say = M.md_to_speech(md, "youtube")
+    assert "price levels" not in say and "png" not in say
+
+
+def test_two_levels_make_no_chart():
+    assert "![" not in build(levels={"levels": TSLA[:2]})
+
+
+def test_index_levels_never_make_a_ladder():
+    kept, _ = guard(lv("QQQ", "resistance", 660, "S2"), lv("QQQ", "support", 717, "S2"),
+                    lv("QQQ", "target", 730, "S2"))
+    assert len(kept) == 3 and L.chart_levels(kept) == {}
+
+
+def test_second_run_does_not_overwrite_the_first_chart():
+    kept, _ = guard(*TSLA)
+    a = L.save_chart("TSLA", kept, "2026-12-20")
+    b = L.save_chart("TSLA", kept, "2026-12-20")
+    assert a != b and os.path.exists(a) and os.path.exists(b)
+
+
+def test_label_spread_keeps_order_gap_and_bounds():
+    ys = L.spread([100, 101, 102, 370, 371, 372])
+    assert all(b - a >= L.ROW for a, b in zip(ys, ys[1:]))
+    assert ys[0] == 100 and ys[-1] <= L.H - 8

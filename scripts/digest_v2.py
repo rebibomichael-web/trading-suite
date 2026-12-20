@@ -215,6 +215,11 @@ def render_bullets(bullets, items):
         for b in bullets)
 
 
+def chart_image(ticker, path):
+    """The repo is public, so the raw URL renders for everyone, as the mp3 link does."""
+    return f"![{clean(ticker)} price levels](https://raw.githubusercontent.com/{REPO}/main/{path})"
+
+
 def top_line(items, day, x_unavailable):
     """Line 1. digest_day.issue_body prepends the Listen link once the mp3 exists."""
     videos = sum(1 for it in items if it["kind"] == "video")
@@ -265,16 +270,19 @@ def render_health(health):
     return f"<!-- roster -->\n{body}\n<!-- /roster -->"
 
 
-def build(items, ask, day, health, x_unavailable=False, store=C.STORE):
+def build(items, ask, day, health, x_unavailable=False, store=C.STORE, root="."):
     """The whole v2 digest as markdown. Raises only if the prose itself cannot be
     assembled; the caller then uses the old format."""
     plan = assemble(items, ask)
     levels = L.extract_levels(material(items), lambda sid: source_item(items, sid), ask)
+    charts = L.chart_levels(levels)
     rows = C.extract_rows(items, ask)
     C.append_raw(rows, store)
     parts = [V2_MARKER, top_line(items, day, x_unavailable)]
     for t in plan["tickers"]:
         parts += [heading(t["ticker"], t["state"]), render_bullets(t["bullets"], items)]
+        if t["ticker"] in charts:
+            parts.append(chart_image(t["ticker"], L.save_chart(t["ticker"], charts[t["ticker"]], day, root)))
     if plan["index"]:
         parts += [heading(INDEX_TITLE, plan["index"]["state"]),
                   render_bullets(plan["index"]["bullets"], items),
