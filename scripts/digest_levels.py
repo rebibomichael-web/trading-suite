@@ -24,7 +24,7 @@ happens. Return ONLY a JSON object, no prose around it:
 
 kind:
   target        an upside objective, or a level that opens higher objectives
-  resistance    caps price now; the close above it decides the bull case
+  resistance    the nearest cap above today's price, one per symbol; caps further up are targets
   support       may hold price on the way down
   breakdown     a close below it turns the speaker bearish
   short_target  a downside objective
@@ -36,7 +36,7 @@ RULES
 3. level (and high, the top of a stated range such as 717-725): the same digits as the
    summary. Skip vague zones ("the 340s", "the 550s", "about 400"). Never compute or round.
 4. note: what happens there, at most 10 words, no channel name. For an index say what the
-   speaker does there.
+   speaker does there. Keep a condition as a condition ("if it closes above 376.79").
 5. Skip price history, fund sizes, percentages, coin counts and anything not a price level.
 """
 
@@ -193,7 +193,10 @@ def draw_ladder(ticker, rungs, dest):
     ax.text(16, -14, f"{ticker} · {'; '.join(who)}", fontsize=14 * px, fontweight="bold",
             color="#1f2328", va="center", parse_math=False)
 
+    # one heavy line only: the nearest cap. Caps above it are where a breakout goes next.
     resist = [r["level"] for r in rungs if r["kind"] == "resistance"]
+    rungs = [dict(r, kind="target") if r["kind"] == "resistance" and r["level"] > min(resist)
+             else r for r in rungs]
     below = [r["level"] for r in rungs if r["kind"] == "support" and resist
              and r["level"] < min(resist)]
     if below:
@@ -215,7 +218,8 @@ def draw_ladder(ticker, rungs, dest):
         ax.text(X0 - 8, ly, span(r), ha="right", va="center", fontsize=12.5 * px,
                 fontweight="bold", color=color)
         note = " ".join(str(r.get("note") or PLAIN[r["kind"]]).split())
-        note = note if len(note) <= 56 else note[:55].rsplit(" ", 1)[0] + "…"
+        room = 42 if bold else 52              # characters that fit right of the lines
+        note = note if len(note) <= room else note[:room - 1].rsplit(" ", 1)[0] + "…"
         ax.text(X1 + 12, ly, note, va="center", fontsize=12.5 * px, color="#1f2328",
                 fontweight="bold" if bold else "normal", parse_math=False)
     fig.savefig(dest, facecolor="white")

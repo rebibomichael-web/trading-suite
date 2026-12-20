@@ -396,3 +396,14 @@ def test_prose_failure_falls_back_to_the_old_format(monkeypatch):
     md = run_main(monkeypatch, "v2", ask=asker(assemble=BOOM))
     assert md.startswith("Daily summaries") and "Channel roster" in md
     assert json.load(open(D.STATE_PATH))["seen"] == ["v1"]
+
+
+def test_only_the_nearest_resistance_is_drawn_heavy(monkeypatch):
+    from matplotlib.axes import Axes
+    colors, real = [], Axes.plot
+    monkeypatch.setattr(Axes, "plot", lambda self, x, y, **k: (
+        colors.append(k["color"]), real(self, x, y, **k))[1])
+    kept, _ = guard(lv("TSLA", "resistance", 420.17), lv("TSLA", "resistance", 376.79),
+                    lv("TSLA", "support", 357.94))
+    L.draw_ladder("TSLA", sorted(kept, key=lambda r: -r["level"]), "x.png")
+    assert colors == ["#1a7f37", "#1f2328", "#59636e"]
