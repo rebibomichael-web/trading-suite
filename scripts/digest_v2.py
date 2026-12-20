@@ -20,6 +20,7 @@ import urllib.parse
 
 import digest_calls as C
 import digest_levels as L
+import digest_scope
 from digest_guard import text_tiers
 from rec.rec_extract import parse_llm_json, source_numbers
 from x_posts import escape_for_issue
@@ -304,6 +305,17 @@ def safe(what, fn):
         return unavailable(what)
 
 
+def narrow(plan, in_scope):
+    """F3, display only: a ticker outside the scope becomes one Stories line."""
+    out = [t for t in plan["tickers"] if t["ticker"] not in in_scope]
+    plan["tickers"] = [t for t in plan["tickers"] if t["ticker"] in in_scope]
+    for t in out:
+        b = next((b for b in t["bullets"] if b["label"] == "Thesis"), t["bullets"][0])
+        plan["stories"].append({"name": t["ticker"], "text": b["text"], "source": b["source"]})
+    if out:
+        log(f"scope: {len(out)} ticker(s) moved to Stories")
+
+
 def build(items, ask, day, health, x_unavailable=False, store=C.STORE, root=".",
           seconds=C.DEADLINE_S, trace=None):
     """The whole v2 digest as markdown. Raises only if the prose itself cannot be
@@ -325,6 +337,8 @@ def build(items, ask, day, health, x_unavailable=False, store=C.STORE, root=".",
     if not isinstance(levels, Exception):
         safe("bullet measurement", lambda: measure_bullets(plan, items, levels))
 
+    in_scope = digest_scope.load()
+    narrow(plan, in_scope)
     charts = safe("chart selection", lambda: L.chart_levels(need(levels)))
 
     def chart(ticker):
@@ -345,7 +359,7 @@ def build(items, ask, day, health, x_unavailable=False, store=C.STORE, root=".",
                   safe("chart", lambda: chart(t["ticker"]))]
     # the chart follows from the verified levels alone, so a ticker the prose left out
     # still gets its own
-    for ticker in sorted(set(charts) - {t["ticker"] for t in plan["tickers"]}
+    for ticker in sorted(set(charts) & in_scope - {t["ticker"] for t in plan["tickers"]}
                          if isinstance(charts, dict) else ()):
         parts += [heading(ticker, ""), safe("chart", lambda: chart(ticker))]
     if plan["index"]:

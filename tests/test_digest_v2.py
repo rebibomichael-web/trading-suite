@@ -19,6 +19,7 @@ import digest_calls as C          # noqa: E402
 import digest_day as DD           # noqa: E402
 import digest_guard as G          # noqa: E402
 import digest_levels as L         # noqa: E402
+import digest_scope as S          # noqa: E402
 import digest_passages as P       # noqa: E402
 import digest_v2 as V             # noqa: E402
 import make_audio as M            # noqa: E402
@@ -34,6 +35,8 @@ WS = ("TSLA failed twice at 376.79. A close above 376.79 targets 397.30, then 42
 @pytest.fixture(autouse=True)
 def in_tmp(tmp_path, monkeypatch):
     monkeypatch.chdir(tmp_path)          # the call store and charts land here
+    (tmp_path / "scope.json").write_text('["SPCX", "PLTR"]')
+    monkeypatch.setenv("DIGEST_SCOPE_FILE", str(tmp_path / "scope.json"))
 
 
 def items():
@@ -770,3 +773,43 @@ def test_contested_once_but_agreed_elsewhere_is_kept():
     label = {"symbol": "MU", "kind": "support", "note": "", "level": 720.69}
     same, contested = L.agree(dict(items()[0], raw=raw), {1: label, 2: label}, {2: label})
     assert len(same) == 1 and len(same[0]["quotes"]) == 1 and not contested
+
+
+# ── amendment 4, F3: display scope ──────────────────────────────────────────
+
+def test_out_of_scope_ticker_is_one_stories_line_with_no_chart(monkeypatch):
+    its = items()
+    its[0]["raw"] = "Micron holds 718.35 and 720.69, target 974.06."
+    p = plan(tickers=[{"ticker": "MU", "state": "bullish", "bullets": [
+        {"label": "Setup", "text": "Holds 720.69.", "source": "S1"},
+        {"label": "Thesis", "text": "Memory is tight.", "source": "S1"}]}])
+    mu = {"levels": [lv("MU", "support", 718.35), lv("MU", "support", 720.69), lv("MU", "target", 974.06)]}
+    md = V.build(its, asker(assemble=p, levels=mu), "2026-12-20", OK_HEALTH, trace="t.json")
+    assert "## MU" not in md and "![MU" not in md and "**MU** — Memory is tight." in md
+    assert not os.path.exists("charts/youtube/2026-12-20-MU.png")
+    assert len(json.load(open("t.json"))["kept"]) == 3      # the gate sees the unscoped set
+    open("scope.json", "w").write('["MU"]')
+    md = V.build(its, asker(assemble=p, levels=mu), "2026-12-20", OK_HEALTH)
+    assert "## MU" in md and "![MU price levels]" in md
+
+
+def test_no_scope_file_means_tsla_and_indices_only(monkeypatch):
+    monkeypatch.delenv("DIGEST_SCOPE_FILE")
+    assert S.load() == S.ALWAYS
+    assert "![TSLA price levels]" in build(levels={"levels": TSLA})
+
+
+def test_scope_files(tmp_path, capsys, monkeypatch):
+    (tmp_path / "swing").mkdir()
+    (tmp_path / "journal" / "fidelity").mkdir(parents=True)
+    (tmp_path / "swing" / "ohlcv_cache.json").write_text('{"date": "x", "stocks": {"AMD": {}, "MU": {}}}')
+    f = tmp_path / "journal" / "fidelity"
+    (f / "Portfolio_Positions_Jul-06-2026.csv").write_text("Symbol,Quantity\nOLD,5\n")
+    (f / "Portfolio_Positions_Sep-03-2026.csv").write_text(
+        "Symbol,Quantity\nHELD,5\n-OPTN270115C100,1\nPending activity,\nSPAXX**,\n")
+    (f / "Portfolio_Positions_Dec-09-2026.csv").write_text("Symbol,Proceeds\nSOLD,5\n")
+    monkeypatch.setattr(sys, "argv", ["x", str(tmp_path), "out.json"])
+    S.main()
+    assert json.load(open("out.json")) == ["AMD", "HELD", "MU", "OPTN"]
+    printed = capsys.readouterr().out
+    assert printed == "digest scope: 4 tickers\n"          # public log: never the names
