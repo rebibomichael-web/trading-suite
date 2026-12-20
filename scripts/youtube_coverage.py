@@ -83,6 +83,13 @@ def summarized_ids():
             kind = "fallback" if ("captions unavailable" in body
                                   or "No captions" in body) else "transcript"
             out[vid] = (day, kind)
+        # v2 layout (digest_v2.render_sources): one Sources line per video
+        for m in re.finditer(
+            r"^- \[[^\]\n]*\]\(https://www\.youtube\.com/watch\?v=([\w-]+)\)( · [^\n]*)$",
+            text, re.M,
+        ):
+            out[m.group(1)] = (day, "fallback" if "captions unavailable" in m.group(2)
+                               else "transcript")
     return out
 
 

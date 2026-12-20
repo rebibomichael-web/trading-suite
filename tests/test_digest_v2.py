@@ -17,6 +17,7 @@ import digest_day as DD           # noqa: E402
 import digest_levels as L         # noqa: E402
 import digest_v2 as V             # noqa: E402
 import make_audio as M            # noqa: E402
+import youtube_coverage as YC    # noqa: E402
 import youtube_digest as D        # noqa: E402
 
 OK_HEALTH = {"total": 8, "fetched": 8, "errors": 0, "queued": 3, "missing": 0,
@@ -376,6 +377,19 @@ def test_flag_on_writes_v2_and_the_store(monkeypatch):
     assert md.startswith(V.V2_MARKER) and "1 video · 0 X posts" in md
     assert os.path.exists(C.STORE)
     assert json.load(open(D.STATE_PATH))["seen"] == ["v1"]
+    # the archived v2 file still counts as "summarized" for the coverage check
+    DD.archive("digest.md", "summaries/youtube/2026-12-20.md")
+    assert YC.summarized_ids() == {"v1": ("2026-12-20", "transcript")}
+
+
+def test_description_only_video_is_labelled(monkeypatch):
+    real = D._v2_digest
+    def no_captions(videos, *a):
+        return real([(c, dict(v, transcript=None)) for c, v in videos], *a)
+    monkeypatch.setattr(D, "_v2_digest", no_captions)
+    assert "*(captions unavailable)*" in run_main(monkeypatch, "v2")
+    DD.archive("digest.md", "summaries/youtube/2026-12-20.md")
+    assert YC.summarized_ids()["v1"][1] == "fallback"
 
 
 def test_prose_failure_falls_back_to_the_old_format(monkeypatch):

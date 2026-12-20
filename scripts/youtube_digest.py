@@ -536,7 +536,8 @@ def _v2_digest(videos, x_result, day, health):
         items = [{"kind": "video", "id": v["id"], "who": channel, "title": v["title"],
                   "url": f"https://www.youtube.com/watch?v={v['id']}",
                   "date": v["published"].strftime("%b %d"),
-                  "published": v["published"].isoformat(), "note": v.get("feed_note") or "",
+                  "published": v["published"].isoformat(), "note": " ".join(filter(None, [
+                      v.get("feed_note"), "" if v["transcript"] else "(captions unavailable)"])),
                   "summary": v["summary"], "raw": v["transcript"] or ""}
                  for channel, v in videos]
         for x in x_result.get("items") or []:
