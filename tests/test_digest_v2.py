@@ -113,6 +113,12 @@ def build(**kw):
     return V.build(items(), asker(**kw), "2026-12-20", health)
 
 
+def table(recs, its=None):
+    """The calls table, which the digest does not show until stage 2."""
+    its = its or items()
+    return C.render_calls(C.extract_rows(its, asker(calls={"Wicked Stocks": {"recs": recs}})), its, V.clean)
+
+
 # ── a: structure, D1, D6, D7 ────────────────────────────────────────────────
 
 def test_section_order_and_sources_once():
@@ -246,7 +252,7 @@ def rec(**kw):
 
 
 def test_calls_table_and_dashes():
-    md = build(calls={"Wicked Stocks": {"recs": [rec()]}})
+    md = table([rec()])
     assert ("| Wicked Stocks | TSLA | Conditional: “A close above 376.79” | A close above 376.79 "
             "| 397.30 | Close below 346.78 | — |") in md
 
@@ -263,9 +269,8 @@ def test_call_levels_are_checked_against_raw():
 def test_call_with_nothing_verified_is_not_shown_but_is_stored(tmp_path):
     its = items()
     its[0]["raw"] = "no numbers at all"
-    md = V.build(its, asker(calls={"Wicked Stocks": {"recs": [rec()]}}),
-                 "2026-12-20", OK_HEALTH)
-    assert "No new TSLA or index calls with a verified" in md
+    assert "No new TSLA or index calls with a verified" in table([rec()], its)
+    V.build(its, asker(calls={"Wicked Stocks": {"recs": [rec()]}}), "2026-12-20", OK_HEALTH)
     rows = [json.loads(x) for x in open(C.STORE)]
     assert rows[0]["recs"][0] == dict(rec(), n_falsifiable=3)   # the extractor's own field
 
@@ -342,7 +347,7 @@ BOOM = RuntimeError("forced")
 def test_levels_failure_costs_only_the_chart_and_the_table():
     md = build(levels=BOOM)
     assert "*chart unavailable today*" in md and "*levels table unavailable today*" in md
-    assert "## Stories" in md and "## New calls today" in md
+    assert "## Stories" in md
     assert "unavailable" not in M.md_to_speech(md, "youtube")
 
 
@@ -362,19 +367,15 @@ def test_missing_matplotlib_is_a_chart_failure(monkeypatch):
     assert "*chart unavailable today*" in build(levels={"levels": TSLA})
 
 
-def test_extractor_failure():
+def test_extractor_failure_costs_nothing_on_the_page(capsys):
     md = build(calls=BOOM)
-    assert "*calls unavailable today*" in md and "## Stories" in md
+    assert "## Stories" in md and "unavailable" not in md
+    assert "calls FAILED, nothing stored today" in capsys.readouterr().out
 
 
-def test_call_guard_failure(monkeypatch):
-    monkeypatch.setattr(C, "guard_call", mock.Mock(side_effect=BOOM))
-    assert "*calls unavailable today*" in build(calls={"Wicked Stocks": {"recs": [rec()]}})
-
-
-def test_store_failure_does_not_cost_the_table(monkeypatch):
+def test_store_failure_does_not_cost_the_digest(monkeypatch):
     monkeypatch.setattr(C, "append_raw", mock.Mock(side_effect=OSError("disk")))
-    assert "| Wicked Stocks | TSLA |" in build(calls={"Wicked Stocks": {"recs": [rec()]}})
+    assert "## Stories" in build(calls={"Wicked Stocks": {"recs": [rec()]}})
 
 
 def test_a_hung_model_call_is_cut_off():
@@ -498,13 +499,12 @@ def test_calls_use_the_tickers_anchors_and_the_ledger_keeps_the_strict_verdict(c
     short = rec(entry={"type": "conditional", "levels": [346.78], "quote": None}, stops=[],
                 targets=[{"level": 269.49, "quote": "targets 269.49"}],
                 conditional_trigger="A close below 346.78", stance_quote="A close below 346.78")
-    md = V.build(its, asker(calls={"Wicked Stocks": {"recs": [long_, short]}}),
-                 "2026-12-20", OK_HEALTH)
+    md = table([long_, short], its)
     # neither level of the short call is verbatim; the long call's 376.79 is not a level there
     assert "| A close below 346.78 |" not in md
     long_["entry"]["levels"] = [376.79]
-    md = V.build(its, asker(calls={"Wicked Stocks": {"recs": [long_, short]}}),
-                 "2026-12-21", OK_HEALTH)
+    md = table([long_, short], its)
+    V.build(its, asker(calls={"Wicked Stocks": {"recs": [long_, short]}}), "2026-12-21", OK_HEALTH)
     assert "| A close below 346.78 | 269.49 |" in md
     assert "digits" not in md and "restored" not in md
     assert "tier 2 accepted Wicked Stocks TSLA: 269.49, 346.78" in capsys.readouterr().out
@@ -795,7 +795,8 @@ def test_out_of_scope_call_is_stored_but_not_shown():
     mu = rec(ticker="MU", stance_quote="a close above 720.69", conditional_trigger="a close above 720.69",
              targets=[{"level": 974.06, "quote": "goes to 974.06"}], stops=[])
     md = V.build(its, asker(calls={"Wicked Stocks": {"recs": [rec(), mu]}}), "2026-12-20", OK_HEALTH)
-    calls = md.split("## New calls today")[1].split("## ")[0]
+    assert "New calls" not in md and "| Wicked Stocks |" not in md     # no table until stage 2
+    calls = table([rec(), mu], its)
     assert "| TSLA |" in calls and "MU" not in calls
     stored = [json.loads(x) for x in open("ledger/rec_calls.jsonl")]
     assert {r["ticker"] for row in stored for r in row["recs"]} == {"TSLA", "MU"}

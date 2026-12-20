@@ -350,7 +350,9 @@ def build(items, ask, day, health, x_unavailable=False, store=C.STORE, root=".",
         C.append_raw(rows, items, day, store)
         return ""
 
-    if not isinstance(rows, Exception):
+    if isinstance(rows, Exception):
+        log(f"calls FAILED, nothing stored today: {rows!r}")
+    else:
         safe("raw call store", store_raw)
     parts = [V2_MARKER, top_line(items, day, x_unavailable)]
     for t in plan["tickers"]:
@@ -365,8 +367,8 @@ def build(items, ask, day, health, x_unavailable=False, store=C.STORE, root=".",
         parts += [heading(INDEX_TITLE, plan["index"]["state"]),
                   render_bullets(plan["index"]["bullets"], items),
                   safe("levels table", lambda: L.render_index_table(need(levels), clean))]
-    parts += ["## New calls today",
-              safe("calls", lambda: C.render_calls(need(rows), items, clean))]
+    # the calls table is not shown until stage 2 fixes its extractor; every call is still
+    # stored above
     if plan["stories"]:
         parts.append(render_stories(plan["stories"], items))
     parts.append(render_sources(items))
