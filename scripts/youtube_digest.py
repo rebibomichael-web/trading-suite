@@ -578,7 +578,7 @@ def _run_x_dry():
 
 
 def main():
-    if _dry_run():
+    if _dry_run() and not _v2_enabled():
         _run_x_dry()
         return
     preflight_auth()
@@ -767,7 +767,11 @@ def main():
 
     # Always persist: even on a NOTHING day the pending backlog, or the X
     # since_id / cached user id, may have changed.
-    save_state(state)
+    # A v2 dry run gets this far; it must leave no trace in the state.
+    if _dry_run():
+        print("dry run: state.json not written")
+    else:
+        save_state(state)
 
     # A run that couldn't see ANY channel (live or snapshot) must not look like
     # a quiet success — fail it so the outage is visible.

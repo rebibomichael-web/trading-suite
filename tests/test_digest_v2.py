@@ -5,6 +5,7 @@
 import datetime
 import json
 import os
+import subprocess
 import sys
 import time
 from unittest import mock
@@ -487,3 +488,56 @@ def test_bullet_measurement_changes_nothing(capsys):
     md = V.build(its, asker(assemble=p), "2026-12-20", OK_HEALTH)
     assert "Goes to 357.94." in md
     assert "D2c TSLA 357.94" in capsys.readouterr().out
+
+
+# ── workflow: dry run and the manual format override ────────────────────────
+
+WF = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".github", "workflows",
+                  "youtube-digest.yml")
+
+
+def step(name):
+    """The run: script of a workflow step (plain text, no yaml dependency)."""
+    lines = open(WF).read().split(f"- name: {name}\n")[1].split("\n      - ")[0].split("\n")
+    start = next(i for i, l in enumerate(lines) if l.strip() == "run: |") + 1
+    return "\n".join(l[10:] for l in lines[start:])
+
+
+@pytest.mark.parametrize("dry", ["true", ""])
+def test_dry_run_never_touches_git_or_issues(tmp_path, monkeypatch, dry):
+    os.makedirs("bin")
+    for tool in ("git", "gh", "python"):
+        with open(f"bin/{tool}", "w") as fh:
+            fh.write(f'#!/bin/sh\necho "{tool} $*" >> "{tmp_path}/calls"\n')
+        os.chmod(f"bin/{tool}", 0o755)
+    for path in ("charts/youtube/x.png", "ledger/rec_calls.jsonl"):
+        os.makedirs(os.path.dirname(path), exist_ok=True)
+        open(path, "w").write("x")
+    open("digest.md", "w").write(build())
+    env = {"PATH": f"{tmp_path}/bin:/usr/bin:/bin", "DIGEST_DRY_RUN": dry, "DIGEST_DAY": "2026-12-20",
+           "GITHUB_REF_NAME": "main", "GITHUB_REPOSITORY": "o/r", "GITHUB_RUN_ID": "1"}
+    r = subprocess.run(["bash", "-c", step("Deliver digest")], env=env, capture_output=True, text=True)
+    assert r.returncode == 0, r.stderr
+    calls = open("calls").read() if os.path.exists("calls") else ""
+    if dry:
+        assert calls == "" and "## TSLA" in r.stdout
+    else:      # the same script does deliver without the flag, so the check means something
+        assert "git add charts/youtube/" in calls and "gh issue" in calls
+
+
+def test_v2_dry_run_builds_the_digest_but_not_the_state(monkeypatch):
+    monkeypatch.setenv("DIGEST_DRY_RUN", "true")
+    assert run_main(monkeypatch, "v2").startswith(V.V2_MARKER)
+    assert not os.path.exists(D.STATE_PATH)
+
+
+def test_old_format_dry_run_is_still_the_x_check_only(monkeypatch):
+    monkeypatch.setenv("DIGEST_DRY_RUN", "true")
+    assert run_main(monkeypatch, "") == "NOTHING"
+
+
+def test_schedule_unchanged_and_override_is_manual_only():
+    text = open(WF).read()
+    assert "- cron: '15 20 * * *'" in text
+    assert ("DIGEST_FORMAT: ${{ github.event_name == 'workflow_dispatch' && "
+            "inputs.digest_format != 'default' && inputs.digest_format || vars.DIGEST_FORMAT }}") in text

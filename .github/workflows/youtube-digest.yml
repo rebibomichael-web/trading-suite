@@ -23,9 +23,14 @@ on:
   workflow_dispatch:
     inputs:
       dry_run:
-        description: "Exercise the X fetch and skip the state push and the GitHub issue"
+        description: "No commit, no issue. Old format: X fetch only. v2: the whole digest, printed and uploaded"
         type: boolean
         default: false
+      digest_format:
+        description: "Layout for this manual run only (default = the DIGEST_FORMAT repo variable)"
+        type: choice
+        options: [default, v1, v2]
+        default: default
 
 permissions:
   contents: write
@@ -47,7 +52,8 @@ jobs:
       # Layout flag. The repo variable DIGEST_FORMAT is unset = the old format.
       # Turn v2 on:  gh variable set DIGEST_FORMAT --body v2
       # Turn it off: gh variable delete DIGEST_FORMAT
-      DIGEST_FORMAT: ${{ vars.DIGEST_FORMAT }}
+      # A manual run can override it with the digest_format input; scheduled runs cannot.
+      DIGEST_FORMAT: ${{ github.event_name == 'workflow_dispatch' && inputs.digest_format != 'default' && inputs.digest_format || vars.DIGEST_FORMAT }}
     steps:
       - uses: actions/checkout@v4
 
@@ -67,7 +73,7 @@ jobs:
       - name: Install Claude Code CLI (subscription auth)
         env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
-        if: env.CLAUDE_CODE_OAUTH_TOKEN != '' && env.DIGEST_DRY_RUN != 'true'
+        if: env.CLAUDE_CODE_OAUTH_TOKEN != '' && (env.DIGEST_DRY_RUN != 'true' || env.DIGEST_FORMAT == 'v2')
         run: npm install -g @anthropic-ai/claude-code
 
       # ONE day key for the whole job, Asia/Jerusalem (PROV-YTDATE-01, ruled
@@ -107,6 +113,18 @@ jobs:
               --date "$DIGEST_DAY" --append-if-exists \
               || echo "narration failed (non-fatal — text digest unaffected)"
           fi
+
+      # A dry run delivers nothing, so keep what it built where it can be read.
+      - name: Keep dry-run output
+        if: env.DIGEST_DRY_RUN == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: digest-dry-run
+          path: |
+            digest.md
+            charts/youtube/${{ env.DIGEST_DAY }}-*.png
+            ledger/rec_calls.jsonl
+          retention-days: 14
 
       - name: Deliver digest
         env:
