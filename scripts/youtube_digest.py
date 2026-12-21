@@ -41,6 +41,7 @@ CHANNELS = {
     "Kaspa Silver": "UCv8-2oyrfqDigJAKjZ_RCzQ",
     "Wicked Stocks": "UCQSiWKh7o9oRtApc4YjRssg",
     "Traders Helping Traders": "UCMno7bbQKigk6RxiO0uv78g",
+    "Rey Jay's Trades": "UClGy2KQicZBAcNWVk1pOKYA",
 }
 
 # Y-4 (b), Mike 2026-12-06: explicit expected feed <author><name> for a label

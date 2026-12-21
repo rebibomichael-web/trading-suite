@@ -21,7 +21,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "scripts"))
 import fetch_youtube_transcripts as F  # noqa: E402
 
 NOW = datetime.datetime(2026, 9, 17, 1, 10, tzinfo=datetime.timezone.utc)
-CH = list(F.CHANNELS)   # 8 names
+CH = list(F.CHANNELS)   # 9 names
 
 
 def http_error(code):
@@ -83,7 +83,7 @@ class MergeTests(unittest.TestCase):
             self.assertIsNotNone(snap["meta"][c]["last_ok"])
             self.assertIsNone(snap["meta"][c]["last_error"])
         self.assertEqual(snap["fetched_at"], snap["written_at"])
-        self.assertIn("ok 8/8, carried 0, keys 8", out)
+        self.assertIn("ok 9/9, carried 0, keys 9", out)
 
     def test_first_run_all_fail(self):
         snap, out, err = self.r.run({})
@@ -93,7 +93,7 @@ class MergeTests(unittest.TestCase):
         for c in CH:
             self.assertEqual(snap["meta"][c]["consecutive_errors"], 1)
             self.assertIsNone(snap["meta"][c]["last_ok"])
-        self.assertIn("ok 0/8, carried 0, keys 0", out)
+        self.assertIn("ok 0/9, carried 0, keys 0", out)
 
     # --- scenario 2: partial fail keeps last-good --------------------------
     def test_partial_fail_carries_forward(self):
@@ -116,7 +116,7 @@ class MergeTests(unittest.TestCase):
                 self.assertEqual(m["consecutive_errors"], 1)
                 self.assertEqual(m["last_error"], "HTTP 404")
                 self.assertEqual(m["last_ok"], t0)                              # stale, stamped
-        self.assertIn("ok 2/8, carried 6, keys 8", out)
+        self.assertIn("ok 2/9, carried 7, keys 9", out)
         self.assertNotIn("WARN", err)
 
     # --- scenario 1: all fail after a good snapshot -----------------------
@@ -130,7 +130,7 @@ class MergeTests(unittest.TestCase):
         for c in CH:
             self.assertEqual(snap["meta"][c]["consecutive_errors"], 1)
             self.assertEqual(snap["meta"][c]["last_error"], "HTTP 500")
-        self.assertIn("ok 0/8, carried 8, keys 8", out)
+        self.assertIn("ok 0/9, carried 9, keys 9", out)
 
     # --- scenario 3: recovery resets provenance ---------------------------
     def test_recovery_resets(self):
@@ -259,7 +259,7 @@ class ReaderCompatTests(unittest.TestCase):
         meta = G.video_metadata()
         self.assertIn("fresh", meta)
         self.assertEqual(meta["fresh"][0], CH[0])
-        self.assertEqual(len(meta), 8)
+        self.assertEqual(len(meta), 9)
 
 
 if __name__ == "__main__":

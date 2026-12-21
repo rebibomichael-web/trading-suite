@@ -140,12 +140,12 @@ class RunSummary(unittest.TestCase):
 
     def test_all_match(self):
         out, err, _ = self.run_main({})
-        self.assertIn("Roster check: 8 channels, 0 mismatched, 0 unverified", out)
+        self.assertIn("Roster check: 9 channels, 0 mismatched, 0 unverified", out)
         self.assertNotIn("channel-mismatch", err)
 
     def test_case_space_only(self):
         out, err, _ = self.run_main({"Wicked Stocks": author(" wicked  stocks ")})
-        self.assertIn("8 channels, 0 mismatched", out)
+        self.assertIn("9 channels, 0 mismatched", out)
         self.assertNotIn("channel-mismatch", err)
 
     def test_real_mismatch_warns_counts_still_fetches(self):
@@ -153,13 +153,13 @@ class RunSummary(unittest.TestCase):
         out, err, saved = self.run_main({"Fundstrat": author("Somebody Else")})
         self.assertIn(f"WARN channel-mismatch: label=Fundstrat id={cid} "
                       f"author=Somebody Else", err)
-        self.assertIn("8 channels, 1 mismatched (Fundstrat)", out)
+        self.assertIn("9 channels, 1 mismatched (Fundstrat)", out)
         self.assertIn(f"{cid[-11:]}.txt", saved)        # WARN only, still fetch
-        self.assertEqual(len(saved), 8)
+        self.assertEqual(len(saved), 9)
 
     def test_kaspa_live_author_is_not_a_mismatch(self):
         out, err, _ = self.run_main({"Kaspa Silver": author("Kaspa Silver \U0001090a ")})
-        self.assertIn("Roster check: 8 channels, 0 mismatched, 0 unverified", out)
+        self.assertIn("Roster check: 9 channels, 0 mismatched, 0 unverified", out)
         self.assertNotIn("channel-mismatch", err)
 
     def test_kaspa_different_author_still_warns(self):
@@ -167,8 +167,8 @@ class RunSummary(unittest.TestCase):
         out, err, saved = self.run_main({"Kaspa Silver": author("Kaspa Silver")})
         self.assertIn(f"WARN channel-mismatch: label=Kaspa Silver id={cid} "
                       f"author=Kaspa Silver", err)
-        self.assertIn("8 channels, 1 mismatched (Kaspa Silver)", out)
-        self.assertEqual(len(saved), 8)                 # WARN only, still fetch
+        self.assertIn("9 channels, 1 mismatched (Kaspa Silver)", out)
+        self.assertEqual(len(saved), 9)                 # WARN only, still fetch
 
     def test_missing_author(self):
         cid = F.CHANNELS["Kaspa Silver"]
@@ -176,12 +176,12 @@ class RunSummary(unittest.TestCase):
         self.assertIn(f"WARN channel-mismatch: label=Kaspa Silver id={cid} "
                       f"author=MISSING", err)
         self.assertIn("1 mismatched (Kaspa Silver)", out)
-        self.assertEqual(len(saved), 8)
+        self.assertEqual(len(saved), 9)
 
     def test_feed_error_is_unverified_not_mismatch(self):
         out, err, _ = self.run_main({"Wicked Stocks": RuntimeError("down"),
                                      "Fundstrat": author("X")})
-        self.assertIn("8 channels, 1 mismatched (Fundstrat), 1 unverified", out)
+        self.assertIn("9 channels, 1 mismatched (Fundstrat), 1 unverified", out)
 
 
 if __name__ == "__main__":
