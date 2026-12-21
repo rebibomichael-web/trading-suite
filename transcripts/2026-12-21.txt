@@ -1,0 +1,1251 @@
+I've grown up here my whole life and I've seen a lot of people move away looking for
+work, including my son.
+That's Tim, owner of a Richland Parish food truck.
+Across Louisiana, Meta's investment has ignited $1.6 billion of growth for businesses like
+Tim's.
+We started this business simply because Meta was coming.
+We never in our wildest dreams thought that we could cater for 800.
+I've seen people coming back home and that's been really encouraging.
+The future is for everyone.
+Learn more at meta.com slash building Louisiana.
+Looking for a financial advisor and need some kind of sign?
+Here's one.
+Edward Jones is ranked number one for client satisfaction among advised investors by JD Power.
+That's a sign.
+You're in good company when you choose ours.
+Visit EdwardJones.com slash JD Power to learn more.
+Edward Jones, member SIPC, JD Power 2026 US Investor Satisfaction Study, published
+March 2026, data as of January 2026.
+Compensation for using, not obtaining the ranking.
+Past client experiences are not a guarantee of future results.
+I'm Scott Wapner and you're listening to CNBC's Halftime Report, the podcast, the most profitable
+hour of the trading day.
+We record this live weekdays at 12 Eastern.
+Listen in.
+Carl, thank you very much.
+Welcome to the Halftime Report.
+I'm Scott Wapner, front and center of this hour.
+The market come back and where stocks can really go from here now.
+We'll debate that with the committee joining me for the hour today.
+Joe Teranova, Shannon Sakosha, Jim Labanthal, and Stephen Weiss.
+Check the markets.
+We are going for four in a row today.
+It's been a, you know, not a barn burner session, but nonetheless, we are green across
+the board.
+The 10 year, we put it on the screen because we're back above 5%.
+It's worth certainly noting.
+Mike Wilson, Morgan Stanley, the man who called this in some respects, he says
+today the floor held.
+Let's raise the roof.
+We remain very bullish.
+He is the one.
+I bring him up because he said we had gotten a fat pitch near the lows, right?
+And he said to take it.
+That was before we went to the lows and then when we were around the lows, he was like
+double down.
+He's like, I'm not going to miss this.
+And he was right to suggest that maybe we shouldn't, at least for now, though,
+we're at 73.25 on the S&P.
+There are some who say we need to close above 74.28 to confirm that double bottom.
+So are we all clear?
+Are we good?
+What's up?
+Well, first, let me address why we need to close above 74.28.
+That's the peak off of the 7.9% rally from November 20th up to December 2nd.
+So you confirm a W formation there.
+I think the things to think about that are interesting and important.
+Number one, we had a significant deleveraging process.
+It happened in two waves lower, one wave from October 6th to November 20th, the second wave
+in December.
+And the second wave, what was defensive and safe haven oriented in the first wave lower
+actually became the liquidated aspect of the market.
+That signals to me an end of deleveraging.
+On the other side of that, you get stabilization.
+Now if you want to build a thesis that that's an absolute bottom as we move into
+2027, OK, that's fine.
+I don't think it's that easy, Scott.
+I think the formula for 2027 to be one in which this is some form of a bottom has to
+include AI and technology participating and taking the lead.
+I just completely disagree with a lot of what I read over the weekend where everyone said
+we could move forward without AI and technology because I will tell you what the rally that
+we have witnessed in the last several days is absolutely identifiable with AI, technology
+and semis.
+Just like the concerns over AI earnings and the Fed getting too tight, nothing's really
+changed.
+We did correct a lot though, and the multiple came in a bunch, especially on tech.
+Evercore is talking about that today.
+They say the steep derating suggests the AI growth slowdown has been overly discounted.
+Tech now trades at a 7% discount to the S&P.
+We continue to quote-unquote buy fear for new highs in 2027 as the signs that end bull
+markets are still broadly absent.
+Is that all fair?
+It is fair.
+I mean, that's what the thing that has changed over the course of the last six to eight
+weeks has been valuation, and to Joe's point, I mean, tech was up almost 7% last
+week, consumer cyclicals up another almost three.
+Everything else was essentially running in place for the last week or so.
+I think that the challenge is that if we look at the potential for earnings deterioration,
+if the haircut on earnings next year, the easiest target for that, Scott, is technology.
+So if you're saying to yourself, okay, 15% or 16% seems a little high for S&P 500 earnings
+and you know particularly what semis make up of that, the easiest place to say is,
+okay, well, then we're going to see lower tech earnings because in aggregate we're
+expecting that earnings for the S&P 500 just can't be that good next year.
+But yet when you go down to the underlying fundamentals, and I think that's what you're
+seeing in the market this week, in terms of investors actually looking at what are these
+companies trading at, what are the potential base case and bear cases for those earnings
+in 2027?
+I don't think it's even 27.
+The market started thinking that 28 is the cliff, 27, based on what everybody who's
+reported has told us, earnings are going to be good.
+There was overly, some would suggest, well no, some would suggest there was overly discounting
+figuring that 28 was going to be the cliff, so lighten up now for what's the inevitable
+and then the notes like the ones that I read are like, we just started discounting it too
+much, too soon.
+Well, and a big part of that was expectations for much lower CapEx in 28, right?
+I mean that that was going to essentially fall off a cliff.
+Well, one's in the same, right?
+If your earnings are slowing down, your CapEx is going to slow down.
+The other thing is about free cash flow cannibalization and the fact is, is that you hit an inflection
+point with hyperscalers where even if you spend at the current rate, you're still going to
+see free cash flow come back into the system in 28.
+This is what Adam Parker was talking about this weekend, Farmer Jim.
+Just get back from going around the ranch.
+You know, what we're on this, does Adam have a nickname?
+I feel if somebody deserves a nickname.
+Adam Parker?
+Yeah, he deserves one.
+Well, he'd be dressed like that, I'd give him one.
+He checked his deer stalker hat back in the coat room, just to be fair.
+Yeah.
+And you're not allowed to smoke a pipe on set.
+Well, I know.
+The Sherlock Holmes, the rest of the Sherlock Holmes outfit is over there.
+All right.
+I've got some British Sartorial.
+So, Adam Parker.
+Adam Parker, it looks great by the way, I'm just kidding, like, he said holistically,
+we think it's too early to make bold predictions about 2028 EPS.
+That being said, we think it is prudent to assume an AI slowdown.
+At some point, right?
+The market seems like it got super aggressive in assuming that 28 earnings were going to go
+off a cliff and you better start batting down the hatches for that now.
+Yeah.
+Well, exactly.
+And I really don't like predicting what's going to happen two years from now or more
+than one year from now.
+Trying to predict one year is hard enough.
+Well, let's just say it's about 12 months from now.
+Yeah.
+Well, okay, it's the start of it.
+You know what I'm saying?
+And you'll understand what I'm saying, Scott, when I say if we go back to this time
+last year, would we have predicted any of this?
+I mean, really, like if you had to say, if I told you, Scott, a year ago,
+Jensen Wong's going to be, you know, he's going to resign, be put back in,
+still have doubts, you know, we're going to have a war with Iran and
+straight-of-formers, all this stuff, you would have said, huh, huh?
+And I think it's hard enough to predict what's going to happen in 2027.
+So I read Adam's note and I agree with him.
+2028 does seem a little bit, you know, a Boolean, another 17% on earnings
+after a predicted 17% rise in earnings in 2027, which, by the way,
+is after 30, 35% growth in earnings this year.
+Like, I would agree that we should probably have a slowdown in 2028,
+but it's too early to predict.
+What I do feel comfortable about, though, is where you were setting
+this up, Scott, is that if this correction, and I've been in the
+camp that calls it a correction, is based on concerns that 2028
+would show a slowdown, or maybe even 2027, the market just simply
+got too negative.
+We can say, as I just did, that 2028 does seem like we should have a
+slowdown, but it's 17 times forward earnings for earnings that are
+growing 17% in 2027.
+To me, this is a market that got way overly negative, and I'll give you
+the one metric I like to look at, the peg ratio, okay?
+Price to earnings over growth, 1.0 on a forward basis for the S&P 500.
+That's the lowest it's been in 20 years.
+The market got too negative.
+Even the Grinch had a more positive turn.
+We use the term bubbly, I think.
+Yeah, that's what you said the other day, right?
+Yeah.
+Even the Grinch got a little bubbly.
+Now what?
+Now what?
+Well, I'm staying out of character.
+I'm optimistic for the next few weeks, and then we'll see.
+Look, I think there should be some focus on what earnings
+will be and spending will be in AI, but to Joe's point,
+it's clearly driving the market.
+Market goes down, it's the AI tech trade.
+Market goes up, it's the AI tech trade.
+That's an inescapable conclusion,
+and the hangers onto that trade like the caterpillars
+and the banks participate, as they should,
+because they're involved.
+But what you've got to focus on really
+is the growth rate of the spending,
+because that informs what the PE is.
+So you can, the PE and the peg ratio is an outgrowth.
+It's a symptom.
+It's not what you're talking about.
+So my view is that you will see that growth rate slow down,
+which means that your forward earnings in 28 will be less.
+So I can't predict that.
+Why is it a one-to-one comp that you
+have to spend your, it's not, right?
+You don't have to spend a certain amount
+to earn a certain amount, because they
+think that if you spend a certain amount
+and then at some point you have the ability
+to sort of dial that back, you're
+going to reap all the rewards of what
+you've spent to grow your earnings
+in a more durable way over a longer period of time.
+And I agree with that.
+And I think there are a few companies that are positioned
+to do it.
+So we see the world loves Alphabet again, right?
+And they should, because they've got the money to do it.
+They've got the engineering to do it.
+They've got the install base.
+Having a good day today.
+Right?
+Having a great day today.
+But I think the point is that it's
+those companies that I always refer
+to as permanent compounders that you
+want to own that are all weather stock.
+Sure will have some bad years.
+Google's not having a great year.
+Recently it's recovered.
+But overall, that's where I'm at.
+And I don't think the AI product trade's going away.
+Now, the big issue is PE.
+So PE's got a lot of zombie companies.
+More so than that, they've got a big cliff coming as to the
+private market.
+This one has always been on the list,
+like with the metas of the world of being cheap.
+Yeah.
+You know what I'm saying?
+I mean, I don't know what the PE is.
+We can find it and show it.
+It's a premium to market now.
+Well, it hasn't had a great year.
+That's an understatement.
+It's down.
+It's down on the year.
+Stick with it.
+Right?
+Amazon's up.
+But let me just finish.
+Ben is up.
+The final point is the delta we don't know.
+We're seeing real issues in terms of financing.
+I think it's just the beginning.
+We'll see a lot more.
+That's going to hurt the AI trade.
+But what it's going to do, it's
+going to allow companies like Alphabet and Meta and
+Microsoft and others that has still a fortress
+balance sheets to finance more and separate themselves.
+So that mode creates around these countries.
+It's going to hurt the weaker hands.
+It's going to kill the weaker hands.
+It's not the strongest ones.
+So you go ahead.
+Go ahead, Shan.
+Yeah, Shan.
+So I think, but you're talking about earnings durability.
+And I think there's a Steve, you just
+touched on the financing piece.
+We also are not talking at all about the potential policy
+impediments to the AI trade next year.
+Export controls, regulation.
+Wow, we've been talking a lot about it lately.
+Everybody knows the change of Congress.
+This is the last day of the Congress.
+So this short term period of time where this no news
+is good news scenario is existent.
+There's no reason why these stocks shouldn't go up,
+because then we turn the calendar page.
+And this NVIDIA challenge is not an NVIDIA challenge.
+It's now a trade challenge and a policy challenge.
+And I think that that is what was being priced in a couple
+of weeks ago and probably needs
+to be reset in terms of selectivity
+in the durability of the earnings picture
+for things like semis.
+But NVIDIA's numbers are pretty much
+baked for the next, I don't know,
+couple of years, aren't they?
+Irrespective of whatever export controls come in.
+But NVIDIA was range bound with those expectations
+prior to the Jensen situation.
+I mean, NVIDIA hadn't done anything.
+So I mean, I think if you're looking at this as being,
+okay, well, semis, those numbers are baked in
+for the next two years, that's fine.
+There still needs to be an upside catalyst
+for semis in the back half of 27,
+which I think could be heard by export controls.
+I have to push back on a narrative that's out there
+that NVIDIA was not doing so well.
+I mean, in October, it set an all-time high of 240.
+I mean, it was really when the Jensen-Wong news broke
+that this thing became a problem child
+and it has been now, it's at 140.
+It was trading the 180s before the news broke.
+That's just not true.
+Steve, it's a fact that it hit an all-time high at 240.
+I'm not just tweeting that.
+I'm not just tweeting that at all.
+I'm saying the stock was-
+You just said it's not true.
+I said it's not true that you're getting the impression
+that you're trading at 240 and it was fine
+and the stock was doing great before the Jensen-Wong news.
+That's just not true.
+That chart sort of supports what Weiss is saying more so
+than the argument you're making.
+The stock was a sideways player for a while,
+while other things were moving more significantly,
+this one wasn't really doing all that much.
+So let's just use the facts.
+If I'm wrong, I'm wrong.
+At the beginning of the year, the stock was 185.
+It got up to 240.
+Those are facts.
+When did it get up to 180?
+Hold on, that is the fact, but when was Jensen-Wong,
+when did the Jensen-Wong news break
+and what was the stock price a day before?
+Listen, I don't know.
+First off, I'm just trying to establish the facts, okay?
+The stock started the year in 185.
+Kelly, excuse me, Kelly Conway,
+you can't use all of the facts.
+The stock was trading at 190.
+Hold on.
+This is ridiculous.
+We gotta agree on the facts.
+I mean, there's a chart.
+It started at 185, went to 240.
+It was trading at 185, 190, the day before,
+the weeks before the Jensen-Wong news came out, right?
+243, October 6th.
+And when did the Jensen-Wong news come out?
+October 29th.
+Early November, October 29th.
+Okay, let's see what the stock was trading at.
+I sold the stock at 200, plus and minus,
+before the news came out.
+It was already down 25, 20, 25%.
+All right, let's get back on track, your honor,
+with what's gonna happen here.
+And to the point that some of us were making,
+Collette Kress was on the air
+and about two weeks ago,
+reaffirming 70% guidance in the top line
+for the coming year.
+And that's taking into account
+all the export restrictions that she sees coming.
+Now, maybe she's wrong.
+I don't think at this point
+she's doing anything on purpose to be wrong.
+But 70% top line growth,
+what's the multiple on this?
+Nine times, I mean, it's down there.
+Sure, there's gonna be problems.
+There's gonna be in the news,
+there's gonna be fines,
+there's gonna be lawsuits.
+But boy, this company is gonna make,
+what, 300 million in free cash flow going forward?
+I don't know, I'm comfortable holding it here.
+Two things.
+Number one, the export controls.
+We don't know how they're reporting the foreign income.
+We just don't know, right?
+It's going through a lot.
+It's going through a morass.
+It's basically a house card, number one.
+Number two, you do see that competition's coming on.
+And it's in the industry's interest
+to foster a competition
+from both internally at Alphabet, at Metta, even at Apple.
+So all that's coming on at AMD.
+So they're all coming after them.
+Torsten Slope put out a good data center report last week.
+It's about 100 pages.
+One of the things he points out in there
+is that NVIDIA installed compute
+is something like two thirds of overall compute.
+There is competition,
+but it's coming from a very small base.
+And I do think we have to remark on
+CUDA and the other software moats
+that NVIDIA has to it.
+Look, I didn't wake up today saying,
+let's defend NVIDIA all day long.
+I just think the idea is that this is
+fundamentally outside of Jensen Wong, a flawed company.
+I just think they're wrong.
+I think the data there is there
+and the fact support that outside
+of the Jensen Wong issue is a pretty good company.
+I think we're getting away from something
+that was stated before that's pretty important.
+In the prior years,
+you were able to get away with the spending
+in both regards.
+Those that spent it, they rallied.
+Those that's benefited from the spending,
+they rallied as well.
+As you look forward into 27 and 28,
+it is very clear to me,
+you've seen a fundamental paradigm shift.
+Pick which one you want
+because they're not both going to work.
+If you're gonna continue to spend,
+probably you're going to get punished.
+And if there is going to be less spending
+in the universe than the AI universe
+is not gonna benefit.
+I think it's very simple as you move forward
+when you identify the AI trade
+that you have to look at the CapEx spending
+because that is the fuel behind all of this.
+So why?
+So are you saying that you're content
+with being out of Nvidia at this point?
+I'm so much higher.
+No, I know you're so much higher.
+I'm very content.
+I think the board's gotta replace.
+My bet is Jensen Wong doesn't last through next year.
+I've always said competition will come.
+It's coming.
+We've seen this so many times before
+with companies that were,
+they just couldn't be touched.
+Well, I don't know that we've seen something like this
+so many times before.
+But think about what this does, right?
+When everybody sees what their margins are
+and when everybody sees how well it's doing,
+how motivated other companies are to do it, right?
+And they're all, it's not like they've got,
+they've got their own manufacturing
+which is a good thing why they have high margins.
+They've got Taiwan Semi that makes for them
+makes for all the others.
+Now I'm not saying that they obviously reveal
+any trade secrets, the point is
+it's the engineering that drives it.
+And to think that a company
+can maintain this edge forever
+is just ludicrous.
+Nobody has suggested, I don't think,
+the forever part of your statement,
+but they had such a significant head start
+with the best technology
+that they could maintain their lead, excuse me,
+and their moat for a good period of time.
+And they have.
+Right, and people think they still will.
+And to the notion of, to the-
+I think there'll be an edge.
+I think there'll be a moat
+but I don't think this can be what it was.
+To the notion of, you said,
+and I don't know if people heard it in the back and forth
+that you don't think that the next couple of years are baked.
+I don't, and I'll tell you a few reasons.
+I mean, but they've already locked in their orders.
+We already know what the orders are.
+I've never seen a tech company
+have take or pay contracts or lock in orders
+that has survived over capacity in the market.
+It has literally never, ever happened.
+Their supply constraint, what do you mean over supply?
+Well, because I think when you cut back
+on what's going to,
+one of the biggest customers is make a speed.
+They're not the only one that took chips
+that they shouldn't have had and sold them.
+We just don't know the extent of it.
+So when you stop those chips from being sold to China,
+one of the biggest buyers of chips out there,
+that means more supply comes on the U.S. market.
+So if you're getting more supply in the U.S. market,
+prices will come down, number one.
+Number two, I'm maintaining that the announcements
+and that the bill, the announcements of data set
+and built and compute are far overstated.
+We always see that.
+We see double, triple quadruple ordering.
+So when you see that capacity come back or go on, right?
+Like dark fiber we had, where dark fiber was trading,
+going back to the internet and so forth.
+Ridiculous levels, they reset.
+That's true of every tech cycle.
+It's true of every super cycle.
+And it'll be true of this cycle as well.
+Let's talk about Anthropic, if we could.
+Joining the NASDAQ 100.
+The stock was getting pretty well hammered today.
+Let's look at an intraday on that,
+because it's come off of the lows.
+You own that?
+I do.
+Yeah, I mean, look, it's reached a level
+that I described it last week as a little bit hard
+to understand other than it's about flows
+and it's about inclusion in the NASDAQ.
+Can I tell you that I could look and find fundamentals
+in front of me that justifies it trading $150?
+No, I can.
+I cannot.
+I found enough in front of me to say, OK, in the low 80s,
+I want to buy the stock.
+So I haven't added to the position.
+I'm just kind of watching somewhat
+amused by the price action and the extreme volatility.
+It continues to move higher.
+I still believe in the long run,
+it wins out because this is the single pure play
+as it relates to an AI developer
+that you have available in front of you in public months.
+There hasn't been much volatility lately in fairness.
+The stock, after the IPO noise settled,
+the stock went on a straight march up to the right.
+That's fair.
+There it is.
+That back set up.
+Absolutely.
+I agree with that.
+That's fair.
+I'm talking about the totality of the move overall,
+I think, was a little volatile as generally the stock.
+But how can you own this?
+How can you own this and speak so negatively
+about the AI trade and data centers and policy
+and this, that, and the other thing?
+That doesn't seem to mesh with it.
+For me, this is a short-term intermediate trade.
+That's what it is.
+What does that mean?
+Like, in now before Christmas?
+It means that if I saw another day like this amount,
+some momentum's sighing, but it depends what's driving.
+Like today, we're seeing a Selma news.
+Everybody got in front of the inclusion in the index.
+So we're seeing a Selma news.
+I've actually been thinking, should I buy more here
+to add to the trade all morning long
+and just haven't concluded on it?
+I think it continues to rise.
+There is a scarcity value.
+There's name brand value to it.
+And again, this, you know, they were an upstart.
+I mean, the company's been around five years.
+Look what they've done, right?
+I don't think you'll see more companies able to do that
+because the financing's not there.
+So I think it's all some legs.
+The bubble-ish this is gone.
+The bubble-ish this is gone.
+I liked you bubbly.
+It went, Steve, just for once,
+you said two different things.
+You said, if it trades one more day like this,
+you're inclined to get out.
+Then you said, but I'll think about what's more.
+I'll think about what's causing it.
+Okay.
+So in other words, if it was something like this,
+right, you know, then I'd buy more.
+I'm thinking of buying more today.
+It depends what drives it down.
+So NASDAQ just went negative for a minute.
+It's hanging on the flat line.
+Semis are a bit of the drag.
+NVIDIA is not really doing that much,
+but it's some of the other names,
+which brings me to Micron, which is lower.
+You added to Micron?
+I did.
+I have that in my notes.
+I did.
+You know, I think, look,
+being as objective as we possibly can,
+we have a bear and a bull here.
+All right.
+And I think where the disagreement
+between Steve and I comes from
+is just simply where we are in the cycle.
+Because Steve, I agree with you
+that there will come a point in time
+where there's over capacity,
+there's far more supply than demand,
+and those take or pay contracts will be broken.
+I agree with you.
+I just listened to what was said
+on that Micron earnings call
+with where there's still supply constrained
+well into 2028.
+And I think there's another leg higher here.
+I might be wrong.
+You might be right.
+It might be soon.
+I think you should go back
+and look at this point in the cycle
+and look at other conference calls,
+other management statements.
+I'm not saying you're lying.
+I believe it.
+But I'm telling you, this is in prior cycles.
+I've owned Microsoft for years
+and years and years.
+Don't own it now.
+But I play it with the cycle.
+It's a cyclical style.
+So you brought up appropriately
+the dark fibers of the late 1990s.
+And I remember that well.
+I was there.
+And I think about that often
+when I hear the hyperscalers report
+and I hear Andrew Jassy
+and Satya Nadella
+saying that these data centers
+that they're bringing on,
+okay, are spoken for.
+The demand is there.
+It's a big difference then
+when you and I were downtown
+and they were tearing up the streets
+and those fiber optics
+they were laying every week
+were not spoken for.
+It's just a,
+it's just a different disagreement
+between you and I
+where we are in the cycle.
+It's a tiny disagreement by the way.
+It's not an intellectual disagreement.
+What does it matter
+if it's cyclical
+as long as the cycle itself
+and I think it's almost
+undeniable at this point
+has been elongated
+past prior cycles?
+Because
+I mean, the CEO
+now you could say, well,
+of course, what is he going to say?
+He's talking his book.
+That's the easy
+I think he believes he come back.
+I think he believes
+where he has said
+not, I don't remember what he said
+on the most recent earnings period,
+but the prior one
+that this is not cyclical anymore.
+Why can't this be
+if not different
+at least a little bit
+so that it's more elongated
+than you're giving it credit for.
+For me, it's when it peaks.
+So when I sold the stock
+substantially higher
+it's that I thought it was a peak emotion
+as to what's going to happen with the company.
+And it turned out to be right.
+I also thought the optimists
+in terms of how earnings can grow
+and saying this shouldn't be valued
+at six times or 10 times
+didn't know what they were talking about, right?
+Because the average multiple on this stock
+is mid single digits
+if you go through time.
+So because it discounted so much
+it's never new.
+It's commodity.
+When you take a look
+at how much money they're putting into the ground
+and not only them
+but SK and all the others
+to build new capacity
+eventually comes home to Roost.
+Steve, there's one thing that's different here
+and I think you will admit this.
+I don't think we're going to disagree on this statement.
+Okay.
+But the balance sheet for Micron
+you know, roughly a $900 billion market cap company
+has $100 billion of cash.
+I know what you're saying.
+I'm not a young man either, okay?
+And usually when these companies get in trouble
+and they have those low multiples
+it's because they have a lot of debt
+because they're building plants
+and that's not really been true with Micron in the past.
+Okay.
+But generally speaking
+when we're talking about cyclical companies
+my experience is we're talking about indebted companies
+that have taken out debt
+to build a lot of capacity
+that then isn't spoken for, gets them into trouble.
+The low view, that's not mine.
+Okay.
+But I think what we will agree on
+is that there's a $100 billion of cash
+on the balance sheet, no debt
+and they're generating a $100 billion of free cash.
+Yeah, but I don't buy stocks
+just because they could financially
+engineer their way through a downturn in the cycle.
+I don't look at that as financial engineering.
+I think you got it back.
+Financial engineering.
+Financial engineering.
+Okay.
+Financial engineering.
+That's financial engineering.
+Financial engineering does not have a definition
+in the Oxford dictionary
+where that term in my opinion,
+opinion first came up
+was the great financial crisis
+when there were off balance sheet vehicles
+being used at Lehman Brothers and others
+to hide a 30 to one leverage ratio.
+Simply buying back shares has gone on for centuries.
+Financial engineering is not a negative term.
+It can be a positive term.
+Did you just use it as a positive term?
+Did you just use it as a positive or a negative?
+I didn't use it as a qualitative term at all.
+All right, can we move on?
+I just said, I love to move on.
+You really gotta cut that.
+When you say something that's wrong,
+you wanna move on.
+Let me give the viewers very quickly
+what is a potential trade.
+So there's three stocks,
+technology stocks that have reported this month.
+You have Broadcom, Oracle and Micron.
+Jimmy, inherently with what I'm about to say
+you're gonna disagree with,
+but I'll state this first.
+The one name we own in the ETF is Micron.
+We don't own Oracle, we don't own Broadcom.
+Each one of those three stocks found its peak
+in the second quarter of 2026, real negative momentum.
+Two of those stocks had good earnings
+and good price action.
+One of those stocks had questionable earnings
+and bad price action.
+From my perspective and history,
+you don't buy the stock
+that had the questionable earnings
+and the bad price action.
+You buy the stock that had the good earnings,
+the good price action.
+That's your Oracle, that's your Broadcom.
+They're getting followed through once again today
+in a technology take that's down.
+I'd be adding to Oracle.
+I did add to Oracle last week.
+Yes, you did.
+Okay, all right.
+Coming up next, we'll do our calls of the day.
+Discretionary's having a pretty good,
+well, you know what?
+It was having a much better day than it is now.
+It's still green.
+We do have calls related to some retail,
+some restaurants, we'll do it next.
+My grandpa did 28 years in the mine.
+I was the third generation.
+That's Chris, a facility engineer from El Paso.
+Meta is investing $10 billion
+to help build El Paso's future for people like Chris.
+Coming here to Meta, it gave me the opportunity,
+the technology that we're bringing in
+really lets me sharpen all my skills.
+Being the one that's able to break the cycle,
+it makes me proud.
+Meta, we don't just build here, we invest here.
+Learn more at meta.com slash building El Paso.
+At Edward Jones,
+we believe rich isn't about having life all figured out.
+It's opening yourself to all the possibilities.
+That's why your dedicated financial advisor
+provides long-term planning built around you,
+meeting you where you are,
+and helping you get closer to where you wanna be.
+So no matter where you're starting from,
+you can move forward with confidence.
+The key to being rich is knowing what counts.
+Let's find your rich, Edward Jones, member SIPC.
+Do you wanna be on CNBC's Disruptor 50 list?
+For the 15th anniversary of D50,
+we're looking for the next generation of companies
+shattering boundaries.
+Go to disruptors.cnbc.com to apply before March 5th.
+Bunch of calls today on, excuse me, retail and restaurants.
+We are pacing for the equal weight discretionary
+to have its best quarter since the third of 2025.
+Your Dollar General got a nice upgrade today
+to a buy at Steful.
+The target goes to 170, right?
+From 145, our dollar store expert
+sees the strongest store foundation in years.
+Yeah, I agree with this call,
+and I think Scott, a lot of the analyst community
+is gonna come around and do the same.
+If you look the percentage of analysts
+that have a buy rating on Dollar General,
+it only sits at about 50%.
+So both Dollar General and Dollar Tree
+are names that we own.
+Keep in mind that both consumer staple names,
+the most recent earnings report,
+indicate blossoming revenue growth once again,
+which is something that we value.
+And I think the analyst community and sentiment
+is kind of positioned very neutral
+and doesn't really or has not yet acknowledged
+what they see in that report.
+I like it, they're a first mover.
+Okay, so UBS today says we believe soft-line stock prices
+will rise over the next few weeks.
+They like on-holding, they like tapestry,
+they like Ralph, they like TJX,
+they like Ross, they like Burlington.
+You own tapestry and Ross.
+Do own tapestry.
+The strength of that franchise has been coach.
+It's been engaging Gen Z.
+The challenge has been Kate Spade.
+We used to talk about Kate Spade years ago quite a bit.
+That's where ultimately the headwind is
+in the price of the stock,
+but it's a recent addition rather to the ETF.
+On the special rebalance on November 19th,
+it was added, happy with the performance so far to date.
+And again, as long as coach remains
+that strength of the franchise,
+I think you'll be rewarded in 27.
+Does that greet you?
+It's becoming quite interesting.
+I mean, if you look at low-income household wage gains,
+those are creating that C-shaped recovery.
+And the fact is that soft lines
+and other true retail apparel,
+those tend to do well at the end of a hiking cycle.
+So we only get one more hike in January.
+You're gonna wanna be positioned in retail
+on the legs of that.
+Okay.
+You bought back Dick's Sporting Goods last week, right?
+I did.
+Yeah, I've been in and out of Dick's Sporting Goods
+for years.
+It traded into the 150s on the earnings.
+I didn't get out then.
+I got out in the 140s.
+I just had this good opportunity trade to buy back and do.
+It's a unique store.
+It's a unique format.
+They spent a lot of money on it.
+They've got pricing pressure, not their pressure on them,
+but with the vendors,
+because they all wanna be in the store.
+So I just think it's a great story
+and continue to do well.
+Management's excellent.
+They really execute.
+Walmart reiterated a buy today.
+145 at Steful,
+as well told you about the Dollar General Call.
+That's a 20% upside move from here.
+Yeah, that's really taking the other side,
+which of what has been a correction,
+this second leg lower
+to complete the overall index W formation.
+Walmart was perceived prior to that to be a safe haven.
+Like Costco, if you pull the lens back here,
+you'll see Walmart has not traded well
+in the month of December.
+The problem with Walmart and Costco,
+that I've seen this over the last 18 months
+because it pops in and out of the ETF
+and I keep trying to identify the metrics
+that's putting it in or taking it out.
+And the valuation argument in the case of both
+these two businesses is warranted.
+It's strong.
+It just reaches a point of extreme valuation
+and the revenue growth isn't there to support it.
+Okay, Darden today, target to 275.
+Morgan Stanley reiterated overweight.
+Target to 295 at B of A.
+That she was well.
+Yeah, we own.
+We own 11 consumer discretionary names.
+We own 10 consumer staple names.
+And right now, if I were to screen collectively,
+the 21 names, ironically or not,
+Darden sits in the top three.
+Shark Ninja is number one.
+Really, really strong near-term momentum.
+A lot of that is built off
+the most recent earnings report.
+I'll tell you candidly, it's puzzling to me
+because I'm not necessarily seeing in front of me
+in an environment that would indicate
+Darden would give us such strong performance.
+All right, Frank Holland has our CNBC News Update today.
+Hi, Frank.
+Hey, good afternoon, Scott.
+Cyberattacks disrupted websites at Duke University
+and Carnegie Mellon University over the weekend.
+Duke told at NBC that access to his business school
+and school store websites
+were restricted following cyberattacks.
+Both of those websites, they remain offline.
+Meanwhile, Carnegie Mellon told the NBC affiliate
+in Pittsburgh that it was dealing
+with a suspected AI-powered cyberattack
+that started last week.
+Boeing said its 777-9 aircraft
+has advanced through 75% of the flight test
+required for certification,
+but the playmaker says it is still waiting
+for GE Aerospace to resolve an engine seal issue
+that was disclosed last week.
+Today's announcement did not include a new estimate
+for when that aircraft could enter commercial service.
+And have you ran in snow at the Pacific Northwest
+this weekend with Seattle
+getting nearly a year's worth of snow
+in just one day on Sunday?
+The storm brought travel to a standstill
+at the Seattle airport
+and caused more than 500,000 power outages.
+More severe weather is forecasted here for the Midwest
+and eastern US later this week.
+Scott, back over to you.
+Frank, appreciate that.
+Thank you, Mike Santolli's Market Memo.
+Coming up next.
+We're back with Senior Markets commentator
+and overtime co-anchor Mike Santolli
+with his Market Memo.
+Boy, things changed last week.
+You know, towards the end of the week,
+we know that by now.
+People want to know now what.
+How would you address that
+by what you look at more than anything else?
+Yeah, I mean, I think first of all,
+the market's operating with a little bit of a cushion
+based on what happened last week.
+You gave more credence to that low,
+just under 7,000 for the S&P.
+You know, being kind of a floor,
+at least you would go on that assumption.
+So you got 4% downside to there.
+I think you've seen some constructive action.
+You know, the NASDAQ in particular,
+not today, but in the last several days
+has asserted itself a little more,
+broke a short term downtrend.
+So I think it's okay, but still more to prove.
+And I think everyone's fixated on exactly
+the same upper levels here for the next stop,
+which would be 74 to 7,500 on the S&P.
+Brett has not been that great.
+And I think one of the reasons for that
+as we've talked about is the rotational market
+just did not let everything go up or down at the same time.
+And so you didn't quite get those depths
+from which you would get escape velocity out of it
+with one of these big momentum pushes.
+But that can change.
+It could obviously build from here.
+You have a little bit in theory
+of seasonal tailwind to work with.
+We'll see.
+I mean, the whole Santa Claus rally period,
+which doesn't start till Thursday,
+has been a non-event the last few years,
+but we'll see if that ends up giving us any clue.
+All right, I'll see you later this afternoon.
+Michael, thank you very much.
+That's Mike Santoli coming up.
+The committee name that Berkshire just boosted its stake in,
+we will debate and trade that coming up.
+All right, welcome back.
+So Berkshire Hathaway we learned
+boost the Delta stake above 10%.
+You happen to own both of these,
+Farmer Jim.
+This is very interesting,
+given how negative Warren Buffett was over the decades
+and having made quite a few actually missteps in airlines,
+which he owned up to.
+I don't really think this was Warren Buffett's legacy.
+I think it's Greg Abel's decision,
+obviously adding to it.
+I mean, the initiation of the position.
+That's fine.
+But they're all sort of disciples
+of the Warren Buffett way of thinking
+you would think, wouldn't you?
+Yeah, well, but I think there's,
+look, I'm not sure that this is relevant,
+but there's a question to whose provenance
+this particular position comes from.
+Was it Todd Combs?
+Was it Ted Wexler?
+Was it Greg Abel?
+I definitely don't think it was Warren Buffett
+who suggested that the best thing
+that would have happened to capitalism
+would have been if Orville and Wilbur Wright
+had been shot down at Kitty Harbor.
+I understand that,
+but I think I would stand by the statement
+that I just made,
+that who cares which person made it?
+Berkshire made it.
+I endorse and applaud the decision
+to add Delta at Berkshire.
+Why is now the right time to do that?
+Because we're in the sixth year of an expansion.
+And what's happened during that timeframe
+is the balance sheet for companies like Delta,
+which historically have been known as indebted,
+and carry low earnings multiple
+because of that indebtedness.
+I mean, there's been a lot of cleanup.
+You go back two years ago,
+this was a company that had $23 billion of net debt.
+At the end of this year,
+it's gonna have about $13 billion of net debt.
+You get to the point where
+the company has so much free cash flow,
+some around three to four billion
+that all they're gonna really be able to do with it
+is buy back shares.
+And that's gonna promote
+a further multiple re-rating,
+which is just going to appreciate the shares
+as both the earnings and the multiple go up.
+Which name do we love the best,
+do we think, on the Berkshire top holdings?
+Apple's the biggest.
+Then Amex and Coca-Cola.
+We already talked about Alphabet,
+so we don't have to do that.
+B of A is interesting.
+Now, again, they have taken the size
+of some of these down,
+including B of A, right?
+I mean, that's been well known,
+I think, for sort of multiple quarters in a row.
+I don't recall off the top of my head
+what has happened most recently,
+but nonetheless, they've taken that down.
+What we've known, Chevron, Occidental, Chubb,
+you just sold Chubb.
+So we sold out at Chubb,
+and I don't want any of the viewers
+to interpret that to mean
+that there's not positive momentum in Chubb
+because there is.
+One of the things that we did
+in enhancing the strategy
+to make it more correlated to momentum
+was insert gross profits
+as a percentage of total assets.
+And the challenge when you do that
+is when you have a lot of physical assets,
+which a lot of the financial sector has,
+that disqualifies you.
+So that's the reason that Chubb's not in there.
+It maintains positive momentum,
+and I endorse it in that regard.
+Okay, Coca-Cola, you have that?
+Coca-Cola has been a really strong name
+in the consumer's staple space,
+along with monster beverage.
+We continue to have ownership there.
+AmEx?
+Don't you own Visa and MasterCard?
+We own Visa and MasterCard.
+They have worked well.
+Corpe, it's another financial sector name
+digitally oriented that we own.
+We only have six financial names right now.
+They like Chevron, you have Exxon.
+And they're both somewhat equivalent.
+I do have to point out that Exxon Mobile
+over any meaningful time period
+has outperformed Chevron,
+but that's rear view mirror looking,
+which I don't like doing.
+I think going forward,
+whether it's Exxon or Chevron,
+you got to own one of these.
+I prefer Exxon Mobile,
+but I really think that the pullback
+in the share prices of these two companies
+is the buying opportunity.
+Okay, speaking of,
+Oliver Renick at the SIBO
+has options action today in the energy patch.
+We will discuss coming up.
+All right, let's play options action
+with Oliver in Chicago at the SIBO global markets.
+I said it was an energy where exactly?
+Particularly in the nuclear stock, Scott,
+but it's actually kind of across the board
+after a 20 year deal between Vistra
+and Amazon.
+That's really injecting some much needed optimism
+in this sub sector of energy.
+Vistra options are extremely lopsided
+with 20,000 calls trading versus just 6,000 puts.
+The biggest bulls in VST
+are buying the 150 strike call expiring
+and Jan 2028.
+They're paying $27 each,
+mostly for the time premium,
+which means they need Vistra to rally
+almost 20% the next year for this to pay off.
+There's also some interesting action in Oklo
+with a lot of two way activity.
+Up at Nosebleed, 100 strike calls
+also in Jan 2028.
+But apparently none of it means old energy
+can't get a boost too.
+In XLE today, there were 30,000 calls bought
+versus just 7,000 puts.
+One of the most bullish ratios
+I've seen in a long time for this group, Scott.
+All right, we'll have more of the day's
+big movers coming up.
+Oliver, thanks and I'll see you this afternoon.
+Oliver Renick.
+This podcast is brought to you by Give Directly.
+Ever donate to charity and wonder where it went?
+With Give Directly, you don't have to.
+They send cash to families
+in extreme poverty across Africa,
+skipping all the middlemen.
+About 87% reaches a family as cash.
+No strings attached
+with the rest covering the cost of getting it there.
+Read the numbers at givedirectly.org slash CNBC.
+Do you wanna be on CNBC's disruptor 50 list?
+For the 15th anniversary of D50,
+we're looking for the next generation
+of companies shattering boundaries.
+Go to disruptors.cnbc.com to apply before March 5th.
+How about Abbey today?
+Signs up to a $2.2 billion deal
+with a Chinese company for an obesity drug.
+Jimmy, set for its sixth positive year in the past seven.
+25% year to date.
+Scott, this might well be the best stock
+in my portfolio.
+And we usually talk about it here in the F block,
+but you gotta consider a stock like this.
+This is what you want in a portfolio
+where it over any time period
+handily beats the S&P 500,
+but here's the kicker with a beta of 0.5,
+meaning you have half the risk of the market
+as measured by the S&P 500,
+but you've got meaningfully outperformance.
+And that's gonna continue.
+I don't particularly care for the China aspect of this,
+but they've got so many drugs
+that are doing well right now.
+So many therapeutic areas.
+This one's a keeper for the long run.
+All right.
+The annual defense bill failing for the first time
+in more than six decades.
+Why does she have Lidos as part of that?
+I do.
+I don't think it was unexpected
+if you look at stocks today.
+Look, there's a management issue
+and I don't think he gets approved
+until a move is made on Hegseff,
+which I think is accurate,
+but do you trust him to deploy the capital?
+It's become too political
+and doesn't often go where it should.
+So I still think defense is a phenomenal place.
+We put a lot of money to events in the private sector
+and it's just a burgeoning, burgeoning place.
+Jimmy, you have Lockheed.
+How's it factoring here?
+Well, look, the failure to pass that bill is a surprise
+to the extent that this is the first time in years
+that's ever happened, I think.
+However, to Steve's point, it was telegraphed.
+It will eventually get approved
+and we need to spend on the products
+that Lockheed Martin produces.
+The F-35 missiles, the Golden Dome.
+So this is the place to be.
+Okay, we will take a break.
+We'll come back with the finals on the other side.
+All right, I hope you join me three o'clock.
+On the closing bell, Adam Parker,
+he had that note on the market today.
+We will discuss Glenn Cature.
+The tech investor will join us too.
+Get his thoughts on where AI is right now.
+Byron Dieter from Bessemer Venture Partners.
+Can't wait for that,
+making their first big investment in sports.
+So we'll discuss that coming up.
+Of course, Anthropic will come up there as well.
+Let's do final trades.
+Mr. Weiss.
+Yeah, as I said on Friday,
+this is probably the biggest short I've had
+in terrorist percentage of the portfolio,
+as far as I can remember.
+And it's IBIT short, but also long BITI.
+Farmer, Jim.
+Respect the strength in Cisco systems.
+Okay.
+Financials, regionals, and asset managers.
+Just for Jimmy, GM.
+All right, good stuff, guys.
+I will see you on the closing bell.
+The exchange begins right now.
+Do you want to be on CNBC's Disruptor 50 list?
+For the 15th anniversary of D50,
+we're looking for the next generation of companies
+shattering boundaries.
+Go to disruptors.cnbc.com
+to apply before March 5th.
