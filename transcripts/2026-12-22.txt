@@ -1,0 +1,1446 @@
+Hey, it's Parker Posey. How did I get here?
+I love improvisation when it comes to acting, but when it comes to a real-life plan, I stick to a script.
+Cue the music.
+Invest in your story with DIA, the only ETF that tracks the Dow.
+From State Street, getting there starts here.
+Before investing, consider the fund's investment objectives, risks, charges, and expenses.
+Visit statestreet.com slash im for prospectus.
+Containing this and other information, read it carefully.
+This podcast is brought to you by GiveDirectly, a non-profit that lets you send cash straight to families in extreme poverty across Africa.
+Of every dollar you give, 87 cents reaches the recipient.
+And more than 200 studies find families earn more, eat better, and more of their kids stay in school even years later.
+Visit the research at GiveDirectly.org slash CNBC.
+I'm Scott Wapner, and you're listening to CNBC's Halftime Report, the podcast, the most profitable hour of the trading day.
+We record this live weekdays at 12 Eastern. Listen in.
+Carl, thanks. Welcome to the Halftime Report. I'm Scott Wapner, front and center this hour.
+Of course, the markets, semis are down on the export ban.
+We'll also have several new moves today from the committee that you don't want to miss.
+Joining me for the hour, Joe Teranova, Stephanie Link, Jenny Harrington, and Josh Brown.
+Let's take a look at the market, see where we're trading at 12 noon in the east.
+Given a little bit back today, there's your NASDAQ down 1.5%.
+Dow fairly negative, the S&P's red, the 10-year still above 5%.
+You want to take the first shot on what you think this export thing means,
+because you've got, you know, NVIDIA and AMD and a lot of the chip equipment names.
+They're kind of everything in the universe is down today.
+All right, so I think there's two ways to look at this.
+I think from a fundamental perspective, I don't expect it very much changes.
+I don't think this is surprising to anyone.
+Is there going to be retaliatory efforts on the part of the Chinese
+when the calendar turns into the new year?
+I don't have the answer for that, but if it is, in fact, it's going to target
+automotive and industrial chips.
+So semi-equipment names maybe will come under pressure in that regard.
+I think looking at it from the perspective of how do I invest in 2027?
+If you tell me we're going to have this continued overhang on the AI trade
+and technology itself, then my response to that would be,
+we need to have the Mag7 not do what they did in 2026.
+They have to take the leadership in 2027, because when I think about
+the totality of 2026, you know, a lot of people like to say,
+well, okay, S&P equal weight outperformed.
+We had this broadening, you were able to escape the Mag7.
+In reality, that's not what happened.
+You were able to get the outperformance because the Mag7 fell down.
+And if you tell me the Mag7 going to fall down again next year,
+you're not going to be able to escape that.
+But how can, if you say if there's going to be a cloud hanging
+over the AI trade, how can the Mag7 then outperform
+if there is that?
+Great question.
+I think that there's this premise that in fact the slowdown
+in CAPEX, the slowdown, the regulatory tightening
+actually benefits some of the hyperscalers like your alphabet,
+like your Microsoft and like your Amazon.
+Okay, so then you've made the, you're essentially saying that
+the infrastructure names, the pics, the shovels,
+and all of those are the ones that are going to be
+potentially hurt if there's an overhang.
+For sure.
+The Mag7s are the ones that can outperform.
+What do you think about that?
+I don't agree.
+I don't agree.
+I think the pics and shovels are going to benefit for a very
+long time.
+You do.
+It does not matter what the actual number of data center,
+the numbers that we're going to be building.
+It doesn't.
+The dollars.
+Well, my point is here, we were expecting 7 trillion in AI
+spend between now and the end of the decade.
+Maybe that number now is more like two or three.
+We were expecting 11,400 data centers to go to
+something like 15, maybe 20,000 by the end of the decade.
+Maybe that gets rolled back a little bit.
+But no matter what, the grid and power needs to be
+upgraded.
+We do not have an upgraded grid to support even today's
+data center bills.
+So we need to see more money being spent on the grid,
+which we will, and we're getting all kinds of
+confirmation from many of the utility companies that
+are increasing their capex.
+And so that is important.
+Power.
+These companies are sold out until 2028, 2029 across
+the spectrum of Scott.
+So look, this today, the export control bill is
+obviously not good news.
+It's another sentiment hit in a group that's already
+de-risked in my mind, right?
+So it increases the Chinese tensions.
+There's no question about it, but anything can
+happen.
+But at the end of the day, I do not think this is
+the end of the AI build out because the demand
+is still there from the hyperskips.
+Let me ask you this.
+What if we decide we don't need as much as we
+thought we did?
+And that I think is a real question, just
+because we have these numbers, that doesn't
+mean they're real numbers.
+That doesn't mean they get to the finish line
+on the numbers that you sound like you're
+banking on, right?
+What happens if we just decide if this whole
+thing is elongated that gives us more time to
+think about all of this and that we just
+decide we don't need what we thought we did
+and then that wouldn't work, right?
+I mean, I listen to the CEO of Amazon.
+I listen to that.
+No, no, no.
+I know what they're saying now.
+I'm not suggesting what they're saying now
+isn't going to happen.
+But if you always believed what they say
+now, you'd never, ever have a problem then
+with anything.
+But they're talking about that.
+I do.
+I understand.
+Like, the bank CEOs, what they were saying
+then, if you listen to then, they weren't
+predicting the now and the now was the
+cliff.
+Well, I listen to them over the next
+three to five years.
+Is it a 20-year cycle, Scott?
+I don't know.
+Does the blue wave put a pause on this
+whole thing and elongates the cycle?
+I don't know.
+What do you mean you don't know?
+Isn't that, like, that's factual now, isn't it?
+I can't know.
+Wait a second.
+I firmly believe that what the CEOs
+are telling us today is that there's
+visibility for the next three to five
+years beyond that.
+We're going to have to see.
+But the spend, it's a lock-up for
+2027.
+So why anyone's worried about 2027?
+I have no idea.
+But 2028, is that going to be a
+down year from the 1.2, 1.3 trillion
+the hyperscalers are going to spend?
+That's a question mark.
+But then you listen to someone like
+Micron and they are sold out until
+the end of 2028.
+So I think we have, look, it's, I
+want to believe that this is a very
+long theme for decades.
+But I don't know that to be the case.
+What I do feel confident is in the
+next three to five years.
+I think the bulls definitely want
+to believe that.
+And if, you know, when you say,
+well, I listened to the Micron
+CEO and you should listen to the
+Micron CEO.
+David Tepper, who a lot of people
+listen to, made some very interesting
+comments last week down in North
+Carolina that are just making the
+rounds it seems today.
+We're in the last 24 hours or so.
+In which he cites the 1929
+investment boom to warn about
+AI capacity and valuations in
+which he says, quote, you know
+what a really high investment
+year was?
+He asked to the room.
+1929, the years that weren't
+31 through 34 goes on to say,
+of course, have we overbuilt?
+I don't know.
+No one knows.
+That's the whole point of this
+conversation.
+Nobody knows.
+But it's hard to make a lot of
+big assumptions when you don't
+know.
+Right.
+And the heck to pay on the other
+side if you assume too much
+can be dramatic.
+Yeah.
+Right?
+So I don't love references to
+1929.
+And I did love Andrew's book
+1929 because what you're able
+to see in it is glimmers of
+what's happening today.
+But I think the U.S.
+economy, the global economy, the
+market structure was so completely
+different that I don't think
+we're lining up for the same kind
+of thing.
+Where I view it a little
+differently than Steph is I
+actually feel better about the
+next 10 years and 20 years to
+say this is a theme that will
+continue.
+But I feel very uncomfortable about
+the next three to five.
+And I don't buy the fact that I
+don't buy that you can really
+count on what Amazon is saying
+or Micron is saying because we're
+moving at light speed, warp
+with zero anticipation the day
+before.
+So I have no confidence in that,
+not no confidence, that's not
+fair.
+I have little confidence in the
+next 12 months.
+I have very little confidence
+in that we can make predictions
+over the next three to five
+years.
+Why don't you, you have little
+confidence in the next 12
+months?
+In predictions for the next
+12 months because there's too
+much ambiguity.
+Like look at,
+In what sense?
+On everything.
+We have, yeah I think so.
+Like what?
+Like we have no idea what the
+fallout's really going to be
+on China sales.
+Right?
+And how that really plays out.
+Like every six percent of
+Nvidia sales we're going to
+China.
+We don't really...
+No but we do.
+I don't feel like we do.
+They never included China in
+their guide ever.
+Right.
+Fine.
+But we knew that they had
+the same...
+And like Megaspeed was like
+not even a top 20 customer.
+But we saw them growing
+revenues every year at what
+60%, 70%.
+We just don't know how
+that's going to play out.
+We just don't know what's
+going to change.
+We just don't know
+politically what's coming
+our way.
+And so much has changed so
+quickly in the last three
+months that I feel off
+kilter and this is where
+I'm in Camp Joe.
+Right?
+Where I actually...
+With the Mag7.
+Right?
+And the CapEx slowing.
+And I think any slowdown
+for CapEx spending turns
+these former...
+I mean think about it
+a year or two ago.
+You're not only in Camp
+Joe.
+You're in Camp No.
+I mean you don't own...
+No, that's not true at all.
+You don't own most of
+the hyperscalers and you
+don't own many of these
+things.
+We own Meta and our
+Discipline Growth Strategy.
+We own the Google
+Convertible Preferreds
+which have a very equity
+like component.
+And why do we own those?
+Why do we own those?
+Because they used to be
+cash cows.
+They went to cash guzzlers
+and we think now
+any slowdown in the rollout
+bumps their cash flow,
+their free cash flow back up
+and we think that that's
+positive because they've had
+all these ratings changes.
+But the bottom line is
+I think as we head into
+2027, I think we're on
+very...
+Like the tectonic plates
+are going to shift
+rapidly.
+We're on...
+I don't know.
+To me like very
+unsound footing
+and if we learn anything
+this year,
+it's no predictions
+into 2026.
+I'm sure someone made
+some predictions.
+Predictions going into
+2026, very few of those
+played out.
+Everyone kept being like,
+oh, this wasn't on
+my bingo card.
+That wasn't on my bingo
+card.
+I think we're going to
+have another year
+like that in 2027
+where all sorts of weird
+stuff comes at us
+that we couldn't
+anticipate.
+Josh, are we in a...
+Are we in as unpredictable
+environment as
+wants us to believe?
+Well, every environment
+is unpredictable.
+Wait, put a caveat on that.
+Hold on.
+Put a caveat on it.
+It's unpredictable
+for the AI build out.
+Jenny, you want the rest
+to go home?
+You can just keep talking.
+Go to the rest of my portfolio.
+Have that at Josh.
+But I just wanted
+the nuance on that
+as you answered that.
+I think the AI build out
+is the unpredictable part.
+All right.
+Listen, I did my hair
+for this.
+So...
+All right.
+Enough.
+Give me a minute.
+Give me a minute.
+You look stunning, darling.
+So I know.
+So I think
+part of the problem
+is every year
+that we go into
+is unpredictable.
+I don't remember
+10 years ago
+when a lot of people
+in the exit of 2016
+talking a lot about
+how 2017 would be
+low volatility.
+We had Donald Trump
+for his first term
+just elected,
+not even inaugurated yet.
+And every Wall Street note
+was like, buckle up.
+This guy's on Twitter.
+He's going to make stocks
+do crazy things,
+blah, blah, blah.
+Would you like to know
+that 2017 was the least
+volatile year
+of the last 25 years?
+It was literally
+the opposite
+of what consensus was.
+So why do we think 27
+will be any different?
+I do think that there will be
+some continuity
+in terms of what work this year
+continuing into next year.
+Unless you tell me
+there's about to be A,
+either like some drastic 180
+and we stop innovating on AI,
+or B,
+all of a sudden
+people are going to
+look at the economy
+as though it's night and day.
+If that happens,
+forget everything I'm about to tell you,
+but if it doesn't,
+cybersecurity
+is still going to be
+the place.
+All we're going to do is have hacks.
+Every week,
+another financial institution,
+I just listened to Jamie Dimon
+explain why they're going to
+have to get ready
+for a post quantum future
+by July of 2027.
+Do you honestly believe
+all of the other publicly traded
+financial institutions
+aren't going to have to do the same thing?
+They were talking about 29
+and 2030
+and now the timetables moved up.
+This is a very obvious theme.
+These stocks look great.
+I don't know why we're focused on
+how many data centers we're going to be.
+It's like the wrong conversation.
+Let me tell you another one.
+LSCC.
+Raise your hand if you've ever heard of it.
+Lattice Semiconductor.
+This stock is the old,
+I think there are two semiconductor names
+within 5% of all time highs.
+This is one of those two.
+Nobody on the air, on this network,
+you can watch for the next 12 hours,
+we'll utter the words Lattice Semiconductor.
+What the hell is going on with the stock
+that it looks like this
+with every other data center
+slash chip stock
+looking like the end of the world?
+Very simple.
+Field programmable gate arrays.
+They install chips that can be programmed
+after they're already in the server.
+This is control plane chips.
+All this company does is raise guidance.
+Why are they able to do that?
+Cyber threats.
+Being able to keep the machinery cool.
+Being able to allow
+somebody that's managing data centers
+to make changes when they have to
+after the install.
+It's the opposite of a GPU
+which is already etched in silicon
+the moment that it's placed into the data center
+can't make any changes.
+There are examples of this
+that we should be talking about
+and not worried about a stock
+that's in a 38% drawdown
+whether it's going to go down 48%
+or 58%.
+The problem is
+we're not thinking about what's working.
+We're so focused on what didn't work
+and when's the turnaround?
+We'll get back to this conversation in a minute
+but there's a headline moving that
+NVIDIA's credit rating has been cut
+by S&P.
+Mackenzie Segalos is following this.
+Looks to be minus.
+That's right Scott.
+S&P global ratings just downgrading
+NVIDIA's long-term credit rating
+by one notch to double A minus
+and a negative outlook.
+They're citing deficiencies in executive oversight
+and internal controls as well as
+potential export control violations.
+Now in this the ratings agency says
+specifically that NVIDIA's review
+of shipments of restricted products to Taiwan
+is a flag here.
+They're also flagging
+ongoing federal and state investigations.
+Those investigations have not yet established
+any violations but S&P is questioning
+whether NVIDIA has the ability to manage
+regulatory and national security risks
+given its strategic importance
+and while NVIDIA has introduced those
+new board level oversight
+provisions strengthened its
+compliance efforts S&P says it's too early
+to judge their effectiveness.
+The agency also leaving the door open
+to another downgrade if investigations
+uncover material export control violations
+or evidence that NVIDIA
+understated its exposure
+to China shares now down nearly
+5% we're out to NVIDIA on this.
+Okay, good stuff.
+Thank you. I appreciate that reporting.
+Josh, I want to take on NVIDIA in general
+as you know
+Jensen Wong was on a podcast and he was talking
+about their new business model
+of renting GPUs
+which he said could be
+one of the biggest recurring revenue models
+ever.
+Among other things that he did say
+the FT is taking a look at the
+export controls and what it would mean
+for NVIDIA as well.
+They say it could put as much as 44
+billion of NVIDIA data center
+revenue at risk next year.
+They use an estimate according to
+Jeffries. Just you want to give me your take
+on the stock right now?
+Yeah, I think the
+70 or 80
+self-sign analysts who cover it
+are not expecting anything good to come out of
+their Asia export business
+and in many cases
+they're asking whatever numbers they have
+in their models already.
+So like
+even if NVIDIA pulls out a decent
+year selling into Asia
+I don't think they'll get any credit to the upside
+for it and if the
+news flow continues to be
+oh it's going to be less, so it's going to be less
+I sort of don't even think that's in the stock right now.
+I don't think
+that that's what people are trading the stock.
+The way to think about NVIDIA
+is the same way
+to have thought about Boeing
+five years ago or
+BP a generation ago
+one of these companies that just has a
+hole blown in the side of it
+and such a massive scandal
+that a large portion of the shareholder base
+has to turn over and a lot of people
+have to take losses before
+the stock can make any forward progress.
+So I've been crystal
+clear on this show over the last couple of weeks
+since this broke. I'm not
+pounding the table, screaming
+this is a buying opportunity, it's eight times
+earnings, blah blah blah. I'm telling people
+literally do anything else. This news
+that has just come across
+the wire. It's another example
+of this phenomenon where negative surprises
+tend to happen in the direction
+of a downtrending stock
+because the market is not stupid
+and people understand that there are more
+shoes to fall. It's too soon
+I can't get excited about it here
+I own it I don't want to own more
+of it. Can we show Lattice one more
+time please because I just want to I feel
+like we got off that to get to the news
+and I just want to
+definitely rushing me.
+So the stock's up a ton obviously
+right and
+I'm just going to read you what somebody who follows
+this show emailed me
+it's rallied everyone knows
+about it right so you're
+what case are you making that is this
+is the beginning of even more
+what don't people know
+that the chart already seems to suggest that
+they do. It's a 24
+it's a 24 billion dollar market cap
+which believe it or not in
+modern times is a stock
+that is continually
+overlooked. We tend to talk about
+on on television and
+retail investors tend to talk about
+video of course AMD Broadcom
+all of the mega cap chip names
+then sometimes we'll go rung down
+we'll talk about chip equipment lamb research
+KLA the point that I'm making
+here is that there are
+20 or 30 data center plays
+that look much better than
+those mega cap chip stocks and that
+we should be thinking about
+what companies have enough
+resilience in their outlook
+that they could potentially do
+what something like a lattice semi has just
+done. I'm not saying go buy
+Empire State Building Charts I'm saying
+there are more of these types of plays we
+I'll give you one Amphenol we own
+this name it's not considered high tech
+it's actually a very old company
+but it's a company that sells
+critical components they're sold out
+for years to come
+and they continue to raise guidance
+and so if you want this AI
+trade a name like
+an Amphenol or a lattice semi
+these are the companies a lattice
+semi does not require more servers
+the play there is FPGAs
+more of them in
+the servers that are already going out
+and it's got the quantum and the cyber
+angle to it because you
+can reprogram the chip once it's already
+in the field to be resilient against
+the hack so I'm trying to point
+out that there are other ways to be
+in this AI trade not everything hinges
+on Jensen or
+to Stephanie's point
+the number of physical facilities
+we're building whether it's
+going to be 200 data centers or 100
+data centers to me that's not
+what people should be focused on for next year
+I mean speaking of other things
+and other ways to take
+advantage of this broad theme
+you bought Cisco last week
+I mean AI has got to be
+somewhere in your thought process right
+yeah it's AI and it's also cyber security
+so AI they
+did very well in their last quarter and they
+raised guidance at AI to be about 9
+billion which is up four and a half times
+versus last year so they're building momentum
+there and then on the cyber security
+front since 2023
+until this year they've made 13
+acquisitions in cyber security you know
+Splunk was the big one but they've
+spent about 30 billion dollars
+at the company trying to beef up this business
+because they see what's going on too so I think
+you kind of have a lot of things going in
+their favor and the stock and
+by the way cash flow is really great at about
+14 billion and they're returning it to
+shareholders and the stock is at about
+16 times fiscal
+28 number so I still think it's reasonable I know
+it's had a nice run but I still think that
+it can do well from here. Jenny you own Cisco
+yeah we've owned it for 13 years
+and we paid $24 for it originally
+and it's one of those stocks that I
+can see still in the portfolio 13
+years from now because the thing is
+this is where I go to I say
+I'm nervous about the next three to five years of the
+AI build out but I'm not nervous over the next
+10 or 20 all new technology
+is built upon the spine of Cisco
+systems right they it doesn't
+matter it doesn't matter if it's micron
+or Nvidia you know Seagate doesn't matter
+who just whatever new technology build
+out is dependent on their systems
+and that I think is going to be permanent I don't
+see anyone ever coming in to replace
+what you know their networks and how they build
+out so that's who I want to own to Steph's
+point you know it's got a decent valuation it's
+got a 4% free cash flow yield sure
+it's up 74% year-to-date but
+it's fine so that that's where I want to be oh and
+by the way the earnings growth over the next two
+years is like you know double digits
+27% next year 10% the years after that
+I think that's reliable earnings growth
+Josh made a comment when he started talking
+and he said something where I thought you were going to go to the halo trade
+Josh where you said I think what
+worked in 26 or something might be in 27
+and I'm really focused on
+reliable earnings
+I think I think Cisco has reliable
+earnings coming up
+so I think can I
+can I agree with Jenny really quickly
+you too that's so important
+that's so important no he agrees on the all the time actually
+he does yeah it's so
+it's so important it's so important
+Michael Hartnett at B of A
+has that off cloud nine list
+and when you look at and I'm not
+suggesting like go buy those stocks they're all
+expensive like they're all 3040
+50 times earnings
+but the names on that list
+are the names that are delivering
+the most visibility
+and the most reliable earnings growth
+and it's not screaming hot growth
+but the Costco's the Walmart's
+the lilies the reason
+why investors are paying up for those
+stocks is not because they're dumb
+like oh this guy doesn't understand the PE
+ratio is high it's because the market
+right now the sentiment of the market
+they're prioritizing
+individual stock holdings
+that are delivering more visibility
+than the rest of the market those stocks
+have a premium they're keeping a premium
+and to Jenny's point Cisco
+belongs on that list
+and there are a lot of other and we're going to talk about
+one later that Stephanie and I both own
+that I also think belongs on that list it's not
+on the list but I think it should go there
+that is a key theme
+in the markets this year and I think there'll be
+some continuity into next year
+we'll save that for after our
+break you own it too right Cisco
+we own Cisco
+Josh mentioned Amphenol we've owned Amphenol
+for six years straight
+for 22 minutes we have talked specifically
+about technology 23
+whatever you have you is 23 you're right
+whatever you view is and by the way
+the names that Stephanie is citing
+I maintain ownership of all those names
+so I'm cheering for the outcome
+that Steph on the infrastructure
+I'm rooting for that outcome
+Stephanie mentioned Micron okay
+I guess the question is
+is it priced in or not because Micron
+is trading awful here's the point
+you asked you began the show
+asking me to react
+to the news surrounding the export
+controls and here's my response
+in 2027 if
+you think you're going to escape the technology
+conversation you are
+absolutely crazy and not paying
+attention to what's going on you could find
+isolated opportunities like Josh
+mentioned with the semiconductor name
+yes we all know cybersecurity
+works well Cisco works well
+yes but you're not escaping
+the technology conversation in
+27 who said we were
+we have had that conversation
+at nauseam throughout the year
+about how you are able
+to invest away because the economy
+is broadening out the opportunities are broadening
+out in other sectors you own
+the S&P equal weight it all comes
+down at the end of the day to
+ownership of technology and what the
+Mac 7 does in 2027
+and the only reason by the way
+that S&P equal weight is outperforming
+year to date is not because we've
+broadened it's because the Mac 7
+on a cap weighted basis is down
+2% okay that's the reason
+all right you good I'm good all out yeah
+all right good I waited
+23 minutes for it yeah I don't
+know if it was worth it but glad you waited
+all right we're going to take a break
+and when we come back I said we have several moves
+there are very big name stocks as well
+we'll do it when we come back
+hey it's Parker Posey
+how did I get here I love
+improvisation when it comes to acting
+but when it comes to a real life plan
+I stick to a script cue the music
+invest in your story with
+DIA the only ETF that tracks
+the Dow from State Street getting there
+starts here before investing consider
+the funds investment objectives risks charges
+and expenses visit state street dot com slash
+I am for prospectus containing this another information
+DIA is subject to risk similar to those
+of stocks all ETFs are subject to risk including
+possible loss of principal Alps distributors
+distributor I'm Dylan and today
+chat GPT got me excited to
+wait in line I wanted to step up my gift
+giving this year okay let's make a list
+it has me who I'm getting gifts for
+it asked me my budget what's your ant
+Lisa do for fun it gave me great options
+for everyone what Max wants is on sale
+it even pointed me to a couple local shops
+I found a great artist nearby who sells stained
+glass now I'm in line at the post office
+and I can't wait to mail this stained glass
+bird to my sister find something
+that means everything with chat GPT
+try today at chat GPT dot com
+time for a quick break to talk about McDonald's
+they say breakfast is
+the most important meal of the day McDonald's
+think so too right now get
+a sausage McMuffin with egg extra value
+meal for five dollars including
+a sausage McMuffin with egg hash
+browns and a small coffee that's right
+just five dollars for all of that
+this deal might be the best part of
+your morning save time by ordering
+ahead in the app at participating McDonald's
+promotion pricing may be lower than meal pricing
+okay Josh mentioned a little
+earlier that he has a new buy
+that Stephanie link has been
+in for a very long time
+it is IBM
+big blue
+why did you finally
+add IBM and then I want to get
+Steph's analysis of what
+what your explanation is here
+yeah I actually want
+I want to hear from Stephanie more than I
+want to hear from myself so I'll do this really quickly
+this is a business that
+I think has transformed under
+CEO Krishna and
+they've successfully transitioned
+50% of of
+revenue to ARR which obviously in
+today's day and age is very important
+that's not all software some of that is consulting
+but these are long-term contracts
+and we were talking about the importance of visibility
+in the last block and IBM
+I think is delivering
+on that visibility and as a result
+shareholders are rewarding it
+it is the global leader in quantum
+computing they've got
+340 partners in their ecosystem
+they also have the largest fleet
+of utility scale quantum computers
+all over the world there are
+90 of them Google has
+one so it's become
+a cybersecurity
+slash AI implementation play
+and arguably the largest
+and it's it's the
+most trusted technology partner the fortune
+500 so the more we hear
+about companies like JP Morgan
+moving up their post-quantum security
+timelines I think the more
+we're going to see IBM
+sitting at or near the 52 week
+high list 20 times earnings
+Dow component 115
+year old company give me my chart
+with the moving averages this is called
+a golden cross 50
+day moving above the 200
+day buyers are in control
+I like to set up among
+stock I don't know what my time frame
+is or even where I think it can get to
+I just know I'd rather be in it
+than watching it from the sidelines
+Stephanie over to you
+well and the stock is still down
+7% in the past year remember last
+quarter they missed and the stock fell
+18% didn't feel good buying
+buying more of it then but it feels
+good now because software is 50%
+of total revenues but it's 100%
+almost 100% of operating profits
+and it's led by red hat which is growing
+double digits and hybrid cloud
+certainly seeing a lot of momentum
+and a lot of orders and visibility
+the mainframe business is mission critical
+45
+45 banks out of the 50 global
+banks use their mainframes
+so that's recurring
+revenue and then of course you mentioned
+quantum leader they're going to spend 10 billion
+dollars on quantum and over the next decade
+they think they can see 30 billion in revenues
+so there's that and then finally I think the
+free cash flow story is underestimated
+they raised the free cash flow
+story by a billion dollars last quarter
+they're going to see something like 14
+15 billion dollars this year
+and they have raised or they've had a dividend
+of it since 1916
+so I like the story
+I think Arvin Krishna is doing an amazing job
+hey Steph remember when we got in a
+pissing match with Jim Tano's over this
+oh sure like when it was like 100
+those were the fun days
+okay great Josh the other
+one you had is Palantir
+what you bought which is coming
+off its fourth straight positive week
+yeah
+there's a there's a reason
+this one's working as well as it has been
+and it separated itself
+from a lot of other company
+a lot of other tech stocks that people
+used to compare it to I think it's
+become pretty clear they have
+earned the trust of some of the largest
+sovereigns governments
+Fortune 500 companies
+and what they're doing
+basically is at the forefront
+of showing companies how to take all
+this incredible AI that everybody
+so excited about and actually turn
+it into earnings notice I didn't
+say revenue they're teaching companies
+to implement AI they are
+also on long-term
+contracts and I just feel like the
+market is rewarding this company
+for what it's been able to accomplish on sovereign
+AI and if you see Alex
+Karp give an interview he's going to say
+sovereign AI probably within
+the first 30 seconds of him talking
+just like when you meet somebody who went to
+the University of Michigan they'll
+tell you like within a sentence and the
+reason why is that he believes
+companies should own their data and
+Thropic shouldn't own it I happen to
+agree with that and it and
+Palantir is really the company that
+is making the most of that happen so
+I'd like to set up technically it looks
+great probably breaks out within a
+day or two to a fresh high
+we have time for one more yeah we're
+going to do it you sold the
+of a yeah
+I feel like this was like the
+slow walk up to the inevitable
+in some respects right
+you've been frustrated about this for a
+little bit haven't you for sure and I
+actually started selling it about a month
+ago to add to Wells Fargo so now
+Wells Fargo is the my biggest
+financial position again again right
+because it was it wasn't
+it was it wasn't now it is
+and and so the B of A look it's it's
+a very cheap stock I've owned it for
+many many years and so I've done fairly
+well with it but it's been disappointing
+on the positive operating leverage
+story they're supposed to cut costs
+see better revenue so you see better
+earnings well now they're going to have
+to spend more than $14 billion this
+year on cybersecurity all the banks
+Josh mentioned it earlier all the banks
+are going to have to spend a lot more
+on cybersecurity sooner than they
+thought so I think the operating
+market is going to be a little bit
+more of a gap lift with Wells Fargo
+they have 20 billion in excess capital
+they're seeing net interest margins
+bottom and the stock really also
+hasn't done that well so I wanted to
+put more money into that one yeah I
+mean and the and the commentary
+around it have been stories written
+about frustrated investors etc etc so
+I think you mirror what kind of is
+in the narrative has become yeah
+all right Leslie Picker has a CNBC
+news update for us hey less hey
+seven years for the U.S. to get its
+measles elimination status back
+director Erica Schwartz laid out the
+plan on a call with reporters which
+includes boosting vaccination rates
+and rebuilding community trust
+in public health at least 22 people
+have died this year from measles
+compared to three last year
+the federal aviation administration is
+set to meet in early January to
+reduce flights at San Diego
+International Airport due to
+congestion concerns the agency told
+us consistently one of the most delay
+prone airports in the country
+and increased operations would exceed
+the airport's existing capacity
+and a federal appeals court
+dismissed the Trump administration's lawsuit
+that challenged Alaska senator elect
+Mary Peltola's victory
+the DOJ argued at president Trump's
+request that a Peltola win
+shouldn't be certified because of a
+spoiler candidate on the ballot the
+appeals court said it would not overrule
+a district court dismissal
+of the DOJ's case Scott I'll send
+back to you all right Leslie I appreciate
+that thank you that's Leslie pick it up next
+the CNBC all America
+economic survey it turns
+20 with some new information
+on how you feel about the stock market
+Steve Leesman joins us next
+it is the 20th anniversary
+of the CNBC all America
+economic survey that is the champion
+of it right there Steve Leesman our
+senior economics reporter congrats
+I'd like to know what we've learned
+and what we think now about
+how those who have been pulled
+think about the stock market
+in the months and not years ahead Steve
+thanks Scott you know what began
+humbly in 06 as a holiday
+surveys become a continuous chronicle
+of Americans views on the economy
+personal politics culture and technology trends
+and the stock market spanning from
+the great financial crisis through the
+COVID pandemic and the Bush Obama
+Biden and Trump eras there have been
+78 surveys almost 65,000
+Americans interviews among the findings
+Americans have usually been unsatisfied
+with the economy slightly more than half
+the time respondents believe the economy will get worse
+rather than get better and then look to the right
+there since the pandemic that has been
+the view in almost all of the surveys
+but the public more
+upbeat on stocks than they are on
+the economy in 17 of 19 years
+more people said it was a good time
+to invest and said the economy was good
+and I think they were right about that
+we've asked a series by the way of technology questions
+and one theme has emerged
+Americans are quick adopters of tech
+but they're wary about it at the same time
+and we're getting that right now our survey
+from this month to over the point home
+58% using AI but 41%
+want to pause development until congress
+passes regulation 9%
+want to halt it all together
+but some portion of those opponents are using
+AI and for fun last year
+we asked Americans if you had a stock
+to stuff a stocking with
+what stock would you stuff
+here are the top choices by popularity
+and their year-to-date returns
+that portfolio by the way
+equal shares in equal amounts in each share
+would have yielded 2%
+total and that's the comparison
+year-to-date yielding 6%
+we've stuck to consistent process
+betting our questions with Republican
+and Democratic pollsters throughout
+there's an amazing series of graphics
+on CNBC.com telling the 20-year journey
+through time, space and money
+with the All-America Economic Survey
+so the stock market is not the economy
+is that supposed to be
+my take away from 20 years
+of this by virtue of what you showed at the beginning
+Scott that is a great take away
+which is the following
+people are making a distinction
+between the stock market and the economy
+and I know you're sort of half joking
+but that is both true in reality
+and true in the minds of the public
+that they're saying hey the stock market's good
+but the economy well
+I'm not saying that the economy is so great
+but one important thing that I didn't get to mention
+Scott if you look at people's expectation
+for wages they used
+55% when we first started
+we're looking for wage increases the next year
+that's only a third now
+so if you want to know why people are maybe downbeat
+on the economy I would look to that wage number
+very specifically
+I don't even know if I was half joking
+I mean it was interesting to see that
+I guess I could take away too that
+if the stock market had performed
+worse the view of
+would be worse as well
+as part of this survey
+they are tied in some respects
+it's just a matter of how tightly
+I think people can make money in the stock market
+while their personal situation
+personal finance situation when it comes to their jobs
+may be more difficult
+I think people have found that out
+we've had pretty consistent numbers
+in terms of involvement in the stock market
+they've creeped up a little bit
+but 50-55% folks report
+owning stocks and then of course
+they tend to have a bunch of people
+that are owning $50,000 of stocks
+or more we call them the financial elite
+they tend to be much more upbeat
+on the stock market and of course
+your returns are better and have been better
+over this period of time
+if you have been invested in the stock market
+so I think that probably plays into why this group
+has a better view by the way of the economy
+Interesting
+Congrats on the 20
+Thanks Scott, appreciate it
+coming up Josh Brown's best stocks in the market
+two new names are on the list
+he'll tell you which next
+Best stocks in the market according to
+Josh Brown
+and the spotlight is today
+on which names
+We're going to talk about health food
+Yum Brands and Chipotle
+Yum
+I think the main point I want to make here is just because
+the stock makes it to the best stocks in the market
+doesn't automatically means that
+you want to own it sometimes
+what you want to do is allow a stock
+to provide more evidence
+that it's worthy of being held
+and what you're looking at is the behavior
+of the buyers and sellers
+Yum is a great example, give me a one year chart
+you can clearly see there's a problem
+every time this name gets to
+170 they smack it right back down
+it just made another attempt
+last week it's actually having a good year
+it's up 10.5%
+year to date which is better than most of the group
+up 21%
+over the last three months including dividends
+but has not yet broken out
+so I would use
+a half a position here obviously
+the big story is they sold pizza hut
+they got $2.4 billion
+in net proceeds that's not a great
+business to be in too competitive
+now they're going to focus in on
+Taco Bell and
+that'll sort of be the growth
+engine here and of course fried chicken
+traders can use 157 as a stop
+what I would say is
+small position now on a breakout
+above 170 with convincing
+volume that's where you want to be
+adding because it tells you
+the people that were sellers or lukewarm on the name
+have been cleaned up you also have a golden
+cross here for what it's worth
+although again we're not in an uptrend
+Chipotle is a little bit
+messier the stock
+give me a little bit more slack
+in the hose the stocks got a
+failed breakout over 40 earlier
+this month it
+failed and it fell 17%
+that's never a great sign
+nevertheless it is on the list
+combination of fundamentals and
+technicals it's on the list it's
+just too messy of a set up right
+right at this moment so we
+provided some stops for people that happen to own it
+the name I like best
+of this group still on the list
+I've traded it before this year is QSR
+to me
+this is the cleanest most obvious one
+let's put that chart up real quick
+and then we'll see if anyone else has something to say
+this is a stock that's wrestled
+with that level three times now
+I do think third time is a charm
+80 to 82 dollars has been resistance
+if and when it breaks out
+and I think it's just a matter of when
+this thing could run to 100 bucks
+didn't you sell it back in early October
+this is the better set up of the three
+didn't you sell that in early October
+yes
+how's that factor into your thought on what you think
+it sounds like you're bullish on the name
+would you buy it back
+could sell it two or three times before it
+actually breaks out one of the important
+things when you're using technicals
+is you have to remove your opinion and your feelings
+do you like buying a stock at
+79 and then selling it out at
+75 I don't know anybody that does
+sometimes that's going to happen
+when you're trading the kids
+not writing a $79 stock
+down to 49 because
+you don't want to be embarrassed that you were wrong
+so what we're saying here very
+simply this is a stock making its third attempt
+to breach that
+80 $82 level
+possibly it works we
+don't know for sure we're always
+talking about stops and
+where we might be wrong and we write the column
+and the reason why is because
+we're wrong all the time yeah
+all right thank you Oliver
+can I just say one quick
+thing on the restaurant brands on the restaurant companies thanks
+I think you need to be really really
+careful on these my screen right now is
+lit up on all the food stocks so
+we can read your comments General Mills
+for mail all of them with huge yields
+but when I start digging into them
+the GLP 1s are real the growth
+rate in humans in Americans taking
+gilpea ones is like a ninety one percent
+annualized rate over last year's
+you've got twelve percent of Americans on
+gilpea ones right now and whether
+you're looking at restaurants or consumer
+staples that do food you need to
+really careful it's a headwind that's kind
+of insurmountable I think okay
+options actions that
+ChatGPT got me excited to wait in line.
+I wanted to step up my gift-giving this year.
+Okay, let's make a list.
+It asked me who I'm getting gifts for.
+It asked me my budget.
+What's your Aunt Lisa do for fun?
+It gave me great options for everyone.
+What Max wants is on sale.
+It even pointed me to a couple local shops.
+I found a great artist nearby who sells stained glass.
+Now I'm in line at the post office
+and I can't wait to mail this stained glass bird
+to my sister.
+Find something that means everything with ChatGPT.
+Try today at ChatGPT.com.
+This episode is brought to you by Schwab Market Update,
+an original podcast from Charles Schwab.
+Schwab Market Update, an original podcast from Charles Schwab,
+provides an information-packed daily market preview
+on stock updates, US and global economic news,
+monetary policy decisions,
+and key results and statistics
+that may impact your trading.
+Download the latest episode
+and subscribe at Schwab.com slash Market Update podcast
+or find Schwab Market Update
+wherever you get your podcasts.
+Verizon knows that holiday math can be complicated.
+Gifts for four kids, six teachers, two dogs.
+What else?
+Know it doesn't need math?
+Simplicity plan from Verizon.
+One plan, one price.
+Just $30 a line per month for the whole family.
+The holidays are complicated.
+Switching to Verizon is simple.
+For new customers, $30 per line includes
+auto pay and switch discount,
+additional taxes fees in terms of buy.
+Let's go to Chicago, Options Action,
+Oliver Wrenn, if we're looking at energy today.
+That's right, Scott.
+Crude oil is gaining a bit of momentum again.
+It's up about 10% in the past week.
+Options action in the USO ETF
+points to higher prices ahead.
+The most popular contract today
+is the 145 strike call expiring Jan 2028.
+That needs the fund to gain 19% the next year
+to pay off for the time premium
+purchased in that contract.
+Meanwhile, energy producers
+are one of the few groups of stocks
+with higher than average options
+volume on a quiet day.
+Chevron, Exxon, Occidental, Petrobras,
+they're all cooking.
+Chevron stands out with volume twice the average
+and over 80% of the premium trading there
+is tied to calls.
+The 210 strike in February is the most popular.
+For more speculative action,
+check out the 65 strike calls
+in Occidental for next September.
+A few thousand of those traded today
+and need Oxi to climb almost 30%, Scott.
+All right, Oliver, thank you.
+Oliver Rennick, we'll take a break.
+We'll come back.
+We'll do finals on the other side.
+I'll see a three closing bell, Liz and Saunders.
+Jeff DeGraft, Malcolm, Ethridge, and Young You Ma.
+Josh Brown, what's your final trade?
+Sticking with Netflix.
+Looks like it wants to break its downtrend.
+XPO, a freight company in our discipline growth strategy,
+huge earnings grow at the head
+and just named a talk pick at Barclays.
+All right, thank you very much.
+Union Pacific, I like the deal.
+I think it gets approved first half of next year.
+Casey's General Consumer Staple.
+Yep, continues to move higher.
+And an interesting week with the Dollar General, right?
+We talked about that, you on that too.
+And Dollar Tree, both those names.
+All right, I'll see you at three, the exchange is now.
+You've been listening
+to CNBC's halftime report, the podcast.
+You can always catch us live weekdays at 12 Eastern,
+only on CNBC.
+All opinions expressed by the halftime report participants
+are solely their opinions and do not reflect the opinions
+of CNBC or its parent company or affiliates
+and may have been previously disseminated by them
+on television, radio, internet, or another medium.
+You should not treat any opinion expressed on this podcast
+as a specific inducement to make a particular investment
+or follow a particular strategy,
+but only as an expression of opinion.
+Such opinions are based upon information
+that halftime report participants consider reliable,
+but neither CNBC nor its affiliates and or subsidiaries
+warrant its completeness or accuracy,
+and it should not be relied upon as such.
+To view the full halftime report disclaimer,
+please visit CNBC.com forward slash halftime report disclaimer.
+How did I get here?
+I've spent 20 years building motorcycles.
+I've been building something from a family too.
+Invest in where you're going,
+get the growth potential of mid-cap companies
+from one ETF with MDY, from State Street.
+Before investing, consider the fund's investment objectives,
+risks, charges, and expenses.
+Visit statestreet.com slash IM
+for a prospectus containing this and other information.
+Read it carefully.
+MDY is subject to risks similar to those of stocks.
+All ETFs are subject to risk,
+including possible loss of principle.
+Alps Distributors ain't Distributor.
