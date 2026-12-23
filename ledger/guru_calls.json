@@ -47649,6 +47649,10 @@
     "14d": {
      "pct": -4.04,
      "win": false
+    },
+    "21d": {
+     "pct": 2.25,
+     "win": true
     }
    }
   },
@@ -47674,6 +47678,10 @@
     "14d": {
      "pct": -4.04,
      "win": false
+    },
+    "21d": {
+     "pct": 2.25,
+     "win": true
     }
    }
   },
@@ -47699,6 +47707,10 @@
     "14d": {
      "pct": -4.04,
      "win": false
+    },
+    "21d": {
+     "pct": 2.25,
+     "win": true
     }
    }
   },
@@ -47723,6 +47735,10 @@
     },
     "14d": {
      "pct": -4.04,
+     "win": null
+    },
+    "21d": {
+     "pct": 2.25,
      "win": null
     }
    }
@@ -47749,6 +47765,10 @@
     "14d": {
      "pct": -12.37,
      "win": null
+    },
+    "21d": {
+     "pct": -5.36,
+     "win": null
     }
    }
   },
@@ -47773,6 +47793,10 @@
     },
     "14d": {
      "pct": -12.37,
+     "win": false
+    },
+    "21d": {
+     "pct": -5.36,
      "win": false
     }
    }
@@ -47799,6 +47823,10 @@
     "14d": {
      "pct": -12.37,
      "win": true
+    },
+    "21d": {
+     "pct": -5.36,
+     "win": true
     }
    }
   },
@@ -47823,6 +47851,10 @@
     },
     "14d": {
      "pct": -12.37,
+     "win": true
+    },
+    "21d": {
+     "pct": -5.36,
      "win": true
     }
    }
@@ -48173,6 +48205,10 @@
     "14d": {
      "pct": -12.37,
      "win": false
+    },
+    "21d": {
+     "pct": -5.36,
+     "win": false
     }
    }
   },
@@ -48197,6 +48233,10 @@
     },
     "14d": {
      "pct": -12.37,
+     "win": true
+    },
+    "21d": {
+     "pct": -5.36,
      "win": true
     }
    }
@@ -48223,6 +48263,10 @@
     "14d": {
      "pct": -12.37,
      "win": true
+    },
+    "21d": {
+     "pct": -5.36,
+     "win": true
     }
    }
   },
@@ -48247,6 +48291,10 @@
     },
     "14d": {
      "pct": -30.5,
+     "win": false
+    },
+    "21d": {
+     "pct": -16.28,
      "win": false
     }
    }
@@ -48273,6 +48321,10 @@
     "14d": {
      "pct": -30.5,
      "win": false
+    },
+    "21d": {
+     "pct": -16.28,
+     "win": false
     }
    }
   },
@@ -48298,6 +48350,10 @@
     "14d": {
      "pct": -12.37,
      "win": false
+    },
+    "21d": {
+     "pct": -5.36,
+     "win": false
     }
    }
   },
@@ -48322,6 +48378,10 @@
     },
     "14d": {
      "pct": -12.37,
+     "win": null
+    },
+    "21d": {
+     "pct": -5.36,
      "win": null
     }
    }
@@ -48580,6 +48640,10 @@
     "14d": {
      "pct": -12.11,
      "win": false
+    },
+    "21d": {
+     "pct": -5.84,
+     "win": false
     }
    }
   },
@@ -48604,6 +48668,10 @@
     },
     "14d": {
      "pct": 4.05,
+     "win": true
+    },
+    "21d": {
+     "pct": 14.05,
      "win": true
     }
    }
@@ -48630,6 +48698,10 @@
     "14d": {
      "pct": 7.12,
      "win": true
+    },
+    "21d": {
+     "pct": 15.86,
+     "win": true
     }
    }
   },
@@ -48654,6 +48726,10 @@
     },
     "14d": {
      "pct": -9.68,
+     "win": true
+    },
+    "21d": {
+     "pct": -1.69,
      "win": true
     }
    }
@@ -48680,6 +48756,10 @@
     "14d": {
      "pct": -4.0,
      "win": false
+    },
+    "21d": {
+     "pct": 3.01,
+     "win": true
     }
    }
   },
@@ -48705,6 +48785,10 @@
     "14d": {
      "pct": -2.11,
      "win": false
+    },
+    "21d": {
+     "pct": 4.2,
+     "win": true
     }
    }
   },
@@ -48730,6 +48814,10 @@
     "14d": {
      "pct": -2.11,
      "win": true
+    },
+    "21d": {
+     "pct": 4.2,
+     "win": false
     }
    }
   },
@@ -48754,6 +48842,10 @@
     },
     "14d": {
      "pct": -11.54,
+     "win": true
+    },
+    "21d": {
+     "pct": -2.01,
      "win": true
     }
    }
@@ -48780,6 +48872,10 @@
     "14d": {
      "pct": 4.45,
      "win": true
+    },
+    "21d": {
+     "pct": 22.95,
+     "win": true
     }
    }
   },
@@ -48805,6 +48901,10 @@
     "14d": {
      "pct": -12.4,
      "win": true
+    },
+    "21d": {
+     "pct": 0.0,
+     "win": false
     }
    }
   },
@@ -48830,6 +48930,10 @@
     "14d": {
      "pct": -12.4,
      "win": true
+    },
+    "21d": {
+     "pct": 0.0,
+     "win": false
     }
    }
   },
@@ -48854,6 +48958,10 @@
     },
     "14d": {
      "pct": 7.35,
+     "win": false
+    },
+    "21d": {
+     "pct": 23.28,
      "win": false
     }
    }
@@ -48880,6 +48988,10 @@
     "14d": {
      "pct": -4.51,
      "win": false
+    },
+    "21d": {
+     "pct": 18.04,
+     "win": true
     }
    }
   },
@@ -48904,6 +49016,10 @@
     },
     "14d": {
      "pct": -12.37,
+     "win": false
+    },
+    "21d": {
+     "pct": -5.36,
      "win": false
     }
    }
@@ -48930,6 +49046,10 @@
     "14d": {
      "pct": -12.37,
      "win": true
+    },
+    "21d": {
+     "pct": -5.36,
+     "win": true
     }
    }
   },
@@ -48954,6 +49074,10 @@
     },
     "14d": {
      "pct": -12.37,
+     "win": true
+    },
+    "21d": {
+     "pct": -5.36,
      "win": true
     }
    }
@@ -48980,6 +49104,10 @@
     "14d": {
      "pct": -12.37,
      "win": false
+    },
+    "21d": {
+     "pct": -5.36,
+     "win": false
     }
    }
   },
@@ -49004,6 +49132,10 @@
     },
     "14d": {
      "pct": -12.37,
+     "win": false
+    },
+    "21d": {
+     "pct": -5.36,
      "win": false
     }
    }
@@ -49030,6 +49162,10 @@
     "14d": {
      "pct": -12.37,
      "win": true
+    },
+    "21d": {
+     "pct": -5.36,
+     "win": true
     }
    }
   },
@@ -49055,6 +49191,10 @@
     "14d": {
      "pct": -3.39,
      "win": false
+    },
+    "21d": {
+     "pct": 7.02,
+     "win": true
     }
    }
   },
@@ -49230,6 +49370,10 @@
     "14d": {
      "pct": -18.96,
      "win": false
+    },
+    "21d": {
+     "pct": -7.28,
+     "win": false
     }
    }
   },
@@ -49254,6 +49398,10 @@
     },
     "14d": {
      "pct": -4.84,
+     "win": null
+    },
+    "21d": {
+     "pct": -0.2,
      "win": null
     }
    }
@@ -49530,6 +49678,10 @@
     "14d": {
      "pct": -18.96,
      "win": false
+    },
+    "21d": {
+     "pct": -7.28,
+     "win": false
     }
    }
   },
@@ -49554,6 +49706,10 @@
     },
     "14d": {
      "pct": -12.37,
+     "win": false
+    },
+    "21d": {
+     "pct": -5.36,
      "win": false
     }
    }
@@ -50825,6 +50981,10 @@
     "7d": {
      "pct": -1.51,
      "win": true
+    },
+    "14d": {
+     "pct": 6.36,
+     "win": false
     }
    }
   },
@@ -50846,6 +51006,10 @@
     "7d": {
      "pct": -1.51,
      "win": true
+    },
+    "14d": {
+     "pct": 6.36,
+     "win": false
     }
    }
   },
@@ -50867,6 +51031,10 @@
     "7d": {
      "pct": -1.51,
      "win": false
+    },
+    "14d": {
+     "pct": 6.36,
+     "win": true
     }
    }
   },
@@ -50888,6 +51056,10 @@
     "7d": {
      "pct": -1.51,
      "win": true
+    },
+    "14d": {
+     "pct": 6.36,
+     "win": false
     }
    }
   },
@@ -50908,6 +51080,10 @@
    "outcomes": {
     "7d": {
      "pct": -2.47,
+     "win": true
+    },
+    "14d": {
+     "pct": -6.27,
      "win": true
     }
    }
@@ -50930,6 +51106,10 @@
     "7d": {
      "pct": -1.51,
      "win": null
+    },
+    "14d": {
+     "pct": 6.36,
+     "win": null
     }
    }
   },
@@ -50951,6 +51131,10 @@
     "7d": {
      "pct": -1.51,
      "win": false
+    },
+    "14d": {
+     "pct": 6.36,
+     "win": true
     }
    }
   },
@@ -50972,6 +51156,10 @@
     "7d": {
      "pct": -14.01,
      "win": false
+    },
+    "14d": {
+     "pct": 9.85,
+     "win": true
     }
    }
   },
@@ -50993,6 +51181,10 @@
     "7d": {
      "pct": -14.01,
      "win": true
+    },
+    "14d": {
+     "pct": 9.85,
+     "win": false
     }
    }
   },
@@ -51014,6 +51206,10 @@
     "7d": {
      "pct": -7.39,
      "win": false
+    },
+    "14d": {
+     "pct": 4.34,
+     "win": true
     }
    }
   },
@@ -51035,6 +51231,10 @@
     "7d": {
      "pct": -7.39,
      "win": true
+    },
+    "14d": {
+     "pct": 4.34,
+     "win": false
     }
    }
   },
@@ -51055,6 +51255,10 @@
    "outcomes": {
     "7d": {
      "pct": -4.64,
+     "win": false
+    },
+    "14d": {
+     "pct": -5.72,
      "win": false
     }
    }
@@ -51077,6 +51281,10 @@
     "7d": {
      "pct": -1.51,
      "win": false
+    },
+    "14d": {
+     "pct": 6.36,
+     "win": true
     }
    }
   },
@@ -51098,6 +51306,10 @@
     "7d": {
      "pct": -9.93,
      "win": false
+    },
+    "14d": {
+     "pct": 6.04,
+     "win": true
     }
    }
   },
@@ -51119,6 +51331,10 @@
     "7d": {
      "pct": -13.04,
      "win": false
+    },
+    "14d": {
+     "pct": 1.73,
+     "win": true
     }
    }
   },
@@ -51140,6 +51356,10 @@
     "7d": {
      "pct": -12.56,
      "win": false
+    },
+    "14d": {
+     "pct": 21.29,
+     "win": true
     }
    }
   },
@@ -51160,6 +51380,10 @@
    "outcomes": {
     "7d": {
      "pct": -9.93,
+     "win": null
+    },
+    "14d": {
+     "pct": 6.04,
      "win": null
     }
    }
@@ -51182,6 +51406,10 @@
     "7d": {
      "pct": -1.51,
      "win": true
+    },
+    "14d": {
+     "pct": 6.36,
+     "win": false
     }
    }
   },
@@ -51203,6 +51431,10 @@
     "7d": {
      "pct": -1.51,
      "win": false
+    },
+    "14d": {
+     "pct": 6.36,
+     "win": true
     }
    }
   },
@@ -51224,6 +51456,10 @@
     "7d": {
      "pct": -1.51,
      "win": true
+    },
+    "14d": {
+     "pct": 6.36,
+     "win": false
     }
    }
   },
@@ -51245,6 +51481,10 @@
     "7d": {
      "pct": -1.51,
      "win": false
+    },
+    "14d": {
+     "pct": 6.36,
+     "win": true
     }
    }
   },
@@ -51265,6 +51505,10 @@
    "outcomes": {
     "7d": {
      "pct": 11.02,
+     "win": true
+    },
+    "14d": {
+     "pct": 27.53,
      "win": true
     }
    }
@@ -51287,6 +51531,10 @@
     "7d": {
      "pct": -5.19,
      "win": false
+    },
+    "14d": {
+     "pct": -7.21,
+     "win": false
     }
    }
   },
@@ -51307,6 +51555,10 @@
    "outcomes": {
     "7d": {
      "pct": -5.19,
+     "win": true
+    },
+    "14d": {
+     "pct": -7.21,
      "win": true
     }
    }
@@ -51329,6 +51581,10 @@
     "7d": {
      "pct": -1.51,
      "win": true
+    },
+    "14d": {
+     "pct": 6.36,
+     "win": false
     }
    }
   },
@@ -51350,6 +51606,10 @@
     "7d": {
      "pct": -1.51,
      "win": false
+    },
+    "14d": {
+     "pct": 6.36,
+     "win": true
     }
    }
   },
@@ -51371,6 +51631,10 @@
     "7d": {
      "pct": -6.62,
      "win": false
+    },
+    "14d": {
+     "pct": 0.04,
+     "win": true
     }
    }
   },
@@ -51391,6 +51655,10 @@
    "outcomes": {
     "7d": {
      "pct": 9.07,
+     "win": true
+    },
+    "14d": {
+     "pct": 17.97,
      "win": true
     }
    }
@@ -51413,6 +51681,10 @@
     "7d": {
      "pct": -7.35,
      "win": true
+    },
+    "14d": {
+     "pct": 0.84,
+     "win": false
     }
    }
   },
@@ -51434,6 +51706,10 @@
     "7d": {
      "pct": -7.35,
      "win": false
+    },
+    "14d": {
+     "pct": 0.84,
+     "win": true
     }
    }
   },
@@ -51455,6 +51731,10 @@
     "7d": {
      "pct": -0.78,
      "win": false
+    },
+    "14d": {
+     "pct": 5.63,
+     "win": true
     }
    }
   },
@@ -51476,6 +51756,10 @@
     "7d": {
      "pct": -5.16,
      "win": true
+    },
+    "14d": {
+     "pct": 5.06,
+     "win": false
     }
    }
   },
@@ -51497,6 +51781,10 @@
     "7d": {
      "pct": -0.94,
      "win": false
+    },
+    "14d": {
+     "pct": 16.6,
+     "win": true
     }
    }
   },
@@ -51518,6 +51806,10 @@
     "7d": {
      "pct": -6.79,
      "win": false
+    },
+    "14d": {
+     "pct": 6.4,
+     "win": true
     }
    }
   },
@@ -51538,6 +51830,10 @@
    "outcomes": {
     "7d": {
      "pct": 12.22,
+     "win": false
+    },
+    "14d": {
+     "pct": 28.87,
      "win": false
     }
    }
@@ -51560,6 +51856,10 @@
     "7d": {
      "pct": -4.71,
      "win": false
+    },
+    "14d": {
+     "pct": 17.79,
+     "win": true
     }
    }
   },
@@ -51581,6 +51881,10 @@
     "7d": {
      "pct": -1.51,
      "win": false
+    },
+    "14d": {
+     "pct": 6.36,
+     "win": true
     }
    }
   },
@@ -51601,6 +51905,10 @@
    "outcomes": {
     "7d": {
      "pct": -1.51,
+     "win": null
+    },
+    "14d": {
+     "pct": 6.36,
      "win": null
     }
    }
@@ -51623,6 +51931,10 @@
     "7d": {
      "pct": -1.51,
      "win": false
+    },
+    "14d": {
+     "pct": 6.36,
+     "win": true
     }
    }
   },
@@ -51643,6 +51955,10 @@
    "outcomes": {
     "7d": {
      "pct": -1.51,
+     "win": null
+    },
+    "14d": {
+     "pct": 6.36,
      "win": null
     }
    }
@@ -53068,7 +53384,12 @@
    "video_title": "SpaceX Hasn't Said A Word About This",
    "date": "2026-12-12",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 7.99,
+     "win": null
+    }
+   }
   },
   {
    "ticker": "XLK",
@@ -53105,7 +53426,12 @@
    "video_title": "Tesla Stock Price Analysis | Top $TSLA Levels To Watch for December 14th, 2026",
    "date": "2026-12-12",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 7.99,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -53121,7 +53447,12 @@
    "video_title": "Tesla Stock Price Analysis | Top $TSLA Levels To Watch for December 14th, 2026",
    "date": "2026-12-12",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 7.99,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -53137,7 +53468,12 @@
    "video_title": "Tesla Stock Price Analysis | Top $TSLA Levels To Watch for December 14th, 2026",
    "date": "2026-12-12",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 7.99,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -53153,7 +53489,12 @@
    "video_title": "Tesla Stock Price Analysis | Top $TSLA Levels To Watch for December 14th, 2026",
    "date": "2026-12-12",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 7.99,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -53169,7 +53510,12 @@
    "video_title": "Tesla Stock Price Analysis | Top $TSLA Levels To Watch for December 14th, 2026",
    "date": "2026-12-12",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 7.99,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -53185,7 +53531,12 @@
    "video_title": "Tesla Stock Price Analysis | Top $TSLA Levels To Watch for December 14th, 2026",
    "date": "2026-12-12",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 7.99,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "MSFT",
@@ -53201,7 +53552,12 @@
    "video_title": "MU, META, SPCX: Where Big Opportunities Are Emerging | Wicked Market Leaders",
    "date": "2026-12-12",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 7.14,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "MSFT",
@@ -53217,7 +53573,12 @@
    "video_title": "MU, META, SPCX: Where Big Opportunities Are Emerging | Wicked Market Leaders",
    "date": "2026-12-12",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 7.14,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "META",
@@ -53233,7 +53594,12 @@
    "video_title": "MU, META, SPCX: Where Big Opportunities Are Emerging | Wicked Market Leaders",
    "date": "2026-12-12",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 9.61,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "MU",
@@ -53249,7 +53615,12 @@
    "video_title": "MU, META, SPCX: Where Big Opportunities Are Emerging | Wicked Market Leaders",
    "date": "2026-12-12",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 8.16,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "MU",
@@ -53265,7 +53636,12 @@
    "video_title": "MU, META, SPCX: Where Big Opportunities Are Emerging | Wicked Market Leaders",
    "date": "2026-12-12",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 8.16,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "SPCX",
@@ -53281,7 +53657,12 @@
    "video_title": "MU, META, SPCX: Where Big Opportunities Are Emerging | Wicked Market Leaders",
    "date": "2026-12-12",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 3.28,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "GOOGL",
@@ -53297,7 +53678,12 @@
    "video_title": "MU, META, SPCX: Where Big Opportunities Are Emerging | Wicked Market Leaders",
    "date": "2026-12-12",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 8.84,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "GOOGL",
@@ -53313,7 +53699,12 @@
    "video_title": "MU, META, SPCX: Where Big Opportunities Are Emerging | Wicked Market Leaders",
    "date": "2026-12-12",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 8.84,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "AMZN",
@@ -53329,7 +53720,12 @@
    "video_title": "MU, META, SPCX: Where Big Opportunities Are Emerging | Wicked Market Leaders",
    "date": "2026-12-12",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 6.45,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "TSM",
@@ -53345,7 +53741,12 @@
    "video_title": "MU, META, SPCX: Where Big Opportunities Are Emerging | Wicked Market Leaders",
    "date": "2026-12-12",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 10.78,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "PLTR",
@@ -53361,7 +53762,12 @@
    "video_title": "MU, META, SPCX: Where Big Opportunities Are Emerging | Wicked Market Leaders",
    "date": "2026-12-12",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 17.71,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "INTC",
@@ -53377,7 +53783,12 @@
    "video_title": "MU, META, SPCX: Where Big Opportunities Are Emerging | Wicked Market Leaders",
    "date": "2026-12-12",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 14.15,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "INTC",
@@ -53393,7 +53804,12 @@
    "video_title": "MU, META, SPCX: Where Big Opportunities Are Emerging | Wicked Market Leaders",
    "date": "2026-12-12",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 14.15,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "AVGO",
@@ -53409,7 +53825,12 @@
    "video_title": "MU, META, SPCX: Where Big Opportunities Are Emerging | Wicked Market Leaders",
    "date": "2026-12-12",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 14.84,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "AVGO",
@@ -53425,7 +53846,12 @@
    "video_title": "MU, META, SPCX: Where Big Opportunities Are Emerging | Wicked Market Leaders",
    "date": "2026-12-12",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 14.84,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "AMD",
@@ -53441,7 +53867,12 @@
    "video_title": "MU, META, SPCX: Where Big Opportunities Are Emerging | Wicked Market Leaders",
    "date": "2026-12-12",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 23.61,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "GOOGL",
@@ -53457,7 +53888,12 @@
    "video_title": "Why GOOGL Could Be the Best Buy of 2027",
    "date": "2026-12-12",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 8.84,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "GOOGL",
@@ -53473,7 +53909,12 @@
    "video_title": "Why GOOGL Could Be the Best Buy of 2027",
    "date": "2026-12-12",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 8.84,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "GOOGL",
@@ -53489,7 +53930,12 @@
    "video_title": "Why GOOGL Could Be the Best Buy of 2027",
    "date": "2026-12-12",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 8.84,
+     "win": null
+    }
+   }
   },
   {
    "ticker": "SPY",
@@ -53505,7 +53951,12 @@
    "video_title": "Is this the best buying opportunity in years? Tom Lee explains.",
    "date": "2026-12-14",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 4.88,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "SPY",
@@ -53521,7 +53972,12 @@
    "video_title": "Stock Market Weekly Outlook: Short-Term Bearish, Long-Term Buy Zone (S&P 500, Nasdaq, Dow)",
    "date": "2026-12-13",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 4.88,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "SPY",
@@ -53537,7 +53993,12 @@
    "video_title": "Stock Market Weekly Outlook: Short-Term Bearish, Long-Term Buy Zone (S&P 500, Nasdaq, Dow)",
    "date": "2026-12-13",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 4.88,
+     "win": null
+    }
+   }
   },
   {
    "ticker": "SPY",
@@ -53553,7 +54014,12 @@
    "video_title": "Stock Market Weekly Outlook: Short-Term Bearish, Long-Term Buy Zone (S&P 500, Nasdaq, Dow)",
    "date": "2026-12-13",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 4.88,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "QQQ",
@@ -53569,7 +54035,12 @@
    "video_title": "Stock Market Weekly Outlook: Short-Term Bearish, Long-Term Buy Zone (S&P 500, Nasdaq, Dow)",
    "date": "2026-12-13",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 7.31,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "SOXX",
@@ -53585,7 +54056,12 @@
    "video_title": "We Called the Semiconductor Top in July. Now They're at Our Strongest Support (NVDA, MU, AMD, INTC)",
    "date": "2026-12-14",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 14.04,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "SMH",
@@ -53601,7 +54077,12 @@
    "video_title": "We Called the Semiconductor Top in July. Now They're at Our Strongest Support (NVDA, MU, AMD, INTC)",
    "date": "2026-12-14",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 12.3,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "NVDA",
@@ -53617,7 +54098,12 @@
    "video_title": "We Called the Semiconductor Top in July. Now They're at Our Strongest Support (NVDA, MU, AMD, INTC)",
    "date": "2026-12-14",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 14.42,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "MU",
@@ -53633,7 +54119,12 @@
    "video_title": "We Called the Semiconductor Top in July. Now They're at Our Strongest Support (NVDA, MU, AMD, INTC)",
    "date": "2026-12-14",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 8.16,
+     "win": null
+    }
+   }
   },
   {
    "ticker": "INTC",
@@ -53649,7 +54140,12 @@
    "video_title": "We Called the Semiconductor Top in July. Now They're at Our Strongest Support (NVDA, MU, AMD, INTC)",
    "date": "2026-12-14",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 14.15,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "AMD",
@@ -53665,7 +54161,12 @@
    "video_title": "We Called the Semiconductor Top in July. Now They're at Our Strongest Support (NVDA, MU, AMD, INTC)",
    "date": "2026-12-14",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 23.61,
+     "win": null
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -53681,7 +54182,12 @@
    "video_title": "#TSLA FLASHES SIGNS OF STABILIZATION \u2014 IS A 20% RALLY NEXT? #Tesla #daytrading",
    "date": "2026-12-14",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 7.99,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -53697,7 +54203,12 @@
    "video_title": "#TSLA FLASHES SIGNS OF STABILIZATION \u2014 IS A 20% RALLY NEXT? #Tesla #daytrading",
    "date": "2026-12-14",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 7.99,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -53713,7 +54224,12 @@
    "video_title": "#TSLA FLASHES SIGNS OF STABILIZATION \u2014 IS A 20% RALLY NEXT? #Tesla #daytrading",
    "date": "2026-12-14",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 7.99,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -53729,7 +54245,12 @@
    "video_title": "#TSLA FLASHES SIGNS OF STABILIZATION \u2014 IS A 20% RALLY NEXT? #Tesla #daytrading",
    "date": "2026-12-14",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 7.99,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "SPLV",
@@ -53745,7 +54266,12 @@
    "video_title": "The Biggest Mistake Tom Lee Has Seen Since 2009",
    "date": "2026-12-14",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 0.17,
+     "win": null
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -53761,7 +54287,12 @@
    "video_title": "Elon Just Dropped Huge Robotaxi News",
    "date": "2026-12-14",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 7.99,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -53777,7 +54308,12 @@
    "video_title": "SpaceX's CFO Just Told Wall Street What's Coming",
    "date": "2026-12-13",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 7.99,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -53793,7 +54329,12 @@
    "video_title": "Tesla Stock Price Analysis | Top $TSLA Levels To Watch for December 15th, 2026",
    "date": "2026-12-14",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 7.99,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -53809,7 +54350,12 @@
    "video_title": "Tesla Stock Price Analysis | Top $TSLA Levels To Watch for December 15th, 2026",
    "date": "2026-12-14",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 7.99,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -53825,7 +54371,12 @@
    "video_title": "Tesla Stock Price Analysis | Top $TSLA Levels To Watch for December 15th, 2026",
    "date": "2026-12-14",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 7.99,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -53841,7 +54392,12 @@
    "video_title": "Tesla Stock Price Analysis | Top $TSLA Levels To Watch for December 15th, 2026",
    "date": "2026-12-14",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 7.99,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "TSLA",
