@@ -182,6 +182,7 @@
   "Ae1lDrL2uBE",
   "AiJwPv0YAgs",
   "AzKiOetyM-s",
+  "B0yaj9OQQqs",
   "B2sxfVtzCy8",
   "B6PVM0BUPQI",
   "BBFOi4QHXQA",
@@ -231,6 +232,7 @@
   "Dv2px5EDiQU",
   "DzNgK37vw7U",
   "E4T2kmiVYvA",
+  "EBn66T5-8Bk",
   "ECZTn0E1Abc",
   "EIAGqOk-0p4",
   "EILADPAOtBA",
@@ -252,7 +254,9 @@
   "FKvG2EObUnI",
   "FP0tqMtRSJ8",
   "FRJQj-U5vqo",
+  "FX2XEqr3EDc",
   "FYPfwiVdRUA",
+  "FZozu3cuy-Y",
   "Fl6llR1BH0I",
   "G6DqbjiVHtw",
   "G6QPJXvJnDE",
@@ -288,6 +292,7 @@
   "I5fEMrGiJdc",
   "I8ohFCf_Yno",
   "IBr13nHEfrA",
+  "IJ5fMxXvXlY",
   "INeP25CkCTw",
   "IUc0POTlW3E",
   "Ibmiyd9z1bg",
@@ -297,6 +302,7 @@
   "IkXL_a8JRbk",
   "IrbWZt7D7MA",
   "J0SyJxYOZzM",
+  "J1EYuvEZuzg",
   "J5CqKiLX0s4",
   "J9rNp6zhH6E",
   "JAJ_dtES5EY",
@@ -446,6 +452,7 @@
   "SrJU7v5w4QM",
   "T4J2OkkCSLc",
   "T4bNo4TkexM",
+  "T6tflPDlBtw",
   "TAtMrl9TIPs",
   "TCLEjejxxYU",
   "TRLF-gmywRI",
@@ -464,6 +471,7 @@
   "UCURRxaO_Bo",
   "UJ59CDS6bD4",
   "UMNFZ089-Lw",
+  "US0xmYpLzeo",
   "UTnyfksk3DU",
   "U_E75_RJ4zw",
   "U_qTZhaPDZw",
@@ -519,6 +527,7 @@
   "XGHA3Jsb-qc",
   "X_ebY6Pfr7Y",
   "XaiJrx-W_ec",
+  "XkjKQQ49Vfg",
   "Xu8MpVJQ0nY",
   "XuPrR1SgQQE",
   "Xx3dvXz3kxA",
@@ -590,6 +599,7 @@
   "cBnuFwFw5xw",
   "cCcdM2DG8tc",
   "cGE_cwGU5Es",
+  "cIL-t-VgivQ",
   "cIV01FlF634",
   "cOMtx8uVH5o",
   "cQoY1cZlyVw",
@@ -615,6 +625,7 @@
   "e3HUOmaPz9c",
   "e8apt5AomBE",
   "e96OwaC942A",
+  "eDaWk7GsBHM",
   "eTplBPaoUH8",
   "egclgbSvsnU",
   "ejXqZMLc8hc",
@@ -658,6 +669,7 @@
   "h-NtDIX3eDk",
   "h4xjrOR0M00",
   "hA-sCumU1rw",
+  "hAjCs8qF47U",
   "hM6DkOks3pU",
   "hMprXab8x8E",
   "he9Hu8kOoqk",
@@ -669,6 +681,7 @@
   "i11aiYt-z40",
   "i5Jjxu4Adnc",
   "i5fNFF32guQ",
+  "i6R27pzNo-w",
   "i6lOe2ZN5gw",
   "i8hPENPr5tM",
   "iOZlNVxszfA",
@@ -789,6 +802,7 @@
   "qOpwbmLHQ9k",
   "qQUiGv95gnY",
   "qUtbnjJap3Y",
+  "qctB7XvBd8E",
   "qmoVVZKoLwI",
   "qoh_rrgcUQ4",
   "qtZuKb9eXWk",
@@ -824,6 +838,7 @@
   "sbHTbey3P0Q",
   "sf7cTDV_RQE",
   "sm8QIRKeg94",
+  "snrhEVYzFvw",
   "swdPtm85NPo",
   "t01kgLTrAlM",
   "t5VD85kqB0o",
@@ -875,6 +890,7 @@
   "xQqVoxL33jE",
   "xVvBK8DTKf4",
   "xWsNURtofAc",
+  "xZFf6AAcT2g",
   "xbCFYcjoDtg",
   "xl9YnaC3Eqg",
   "xqN2PlbptsE",
@@ -47881,6 +47897,10 @@
     "14d": {
      "pct": -13.73,
      "win": true
+    },
+    "21d": {
+     "pct": -7.61,
+     "win": true
     }
    }
   },
@@ -47905,6 +47925,10 @@
     },
     "14d": {
      "pct": -13.73,
+     "win": true
+    },
+    "21d": {
+     "pct": -7.61,
      "win": true
     }
    }
@@ -47931,6 +47955,10 @@
     "14d": {
      "pct": -13.73,
      "win": false
+    },
+    "21d": {
+     "pct": -7.61,
+     "win": false
     }
    }
   },
@@ -47955,6 +47983,10 @@
     },
     "14d": {
      "pct": -13.73,
+     "win": false
+    },
+    "21d": {
+     "pct": -7.61,
      "win": false
     }
    }
@@ -47981,6 +48013,10 @@
     "14d": {
      "pct": -13.73,
      "win": false
+    },
+    "21d": {
+     "pct": -7.61,
+     "win": false
     }
    }
   },
@@ -48005,6 +48041,10 @@
     },
     "14d": {
      "pct": -13.73,
+     "win": false
+    },
+    "21d": {
+     "pct": -7.61,
      "win": false
     }
    }
@@ -49220,6 +49260,10 @@
     "14d": {
      "pct": -13.73,
      "win": true
+    },
+    "21d": {
+     "pct": -7.61,
+     "win": true
     }
    }
   },
@@ -49244,6 +49288,10 @@
     },
     "14d": {
      "pct": -13.73,
+     "win": true
+    },
+    "21d": {
+     "pct": -7.61,
      "win": true
     }
    }
@@ -49270,6 +49318,10 @@
     "14d": {
      "pct": -13.73,
      "win": false
+    },
+    "21d": {
+     "pct": -7.61,
+     "win": false
     }
    }
   },
@@ -49294,6 +49346,10 @@
     },
     "14d": {
      "pct": -13.73,
+     "win": false
+    },
+    "21d": {
+     "pct": -7.61,
      "win": false
     }
    }
@@ -49320,6 +49376,10 @@
     "14d": {
      "pct": -13.73,
      "win": true
+    },
+    "21d": {
+     "pct": -7.61,
+     "win": true
     }
    }
   },
@@ -49344,6 +49404,10 @@
     },
     "14d": {
      "pct": -13.73,
+     "win": true
+    },
+    "21d": {
+     "pct": -7.61,
      "win": true
     }
    }
@@ -49428,6 +49492,10 @@
     "14d": {
      "pct": -23.9,
      "win": null
+    },
+    "21d": {
+     "pct": -13.88,
+     "win": null
     }
    }
   },
@@ -49452,6 +49520,10 @@
     },
     "14d": {
      "pct": -17.44,
+     "win": false
+    },
+    "21d": {
+     "pct": -10.24,
      "win": false
     }
    }
@@ -49478,6 +49550,10 @@
     "14d": {
      "pct": -17.44,
      "win": null
+    },
+    "21d": {
+     "pct": -10.24,
+     "win": null
     }
    }
   },
@@ -49502,6 +49578,10 @@
     },
     "14d": {
      "pct": -24.97,
+     "win": false
+    },
+    "21d": {
+     "pct": -21.8,
      "win": false
     }
    }
@@ -49528,6 +49608,10 @@
     "14d": {
      "pct": -24.97,
      "win": null
+    },
+    "21d": {
+     "pct": -21.8,
+     "win": null
     }
    }
   },
@@ -49553,6 +49637,10 @@
     "14d": {
      "pct": -19.18,
      "win": false
+    },
+    "21d": {
+     "pct": 2.43,
+     "win": true
     }
    }
   },
@@ -49577,6 +49665,10 @@
     },
     "14d": {
      "pct": -12.32,
+     "win": false
+    },
+    "21d": {
+     "pct": -4.98,
      "win": false
     }
    }
@@ -49603,6 +49695,10 @@
     "14d": {
      "pct": -12.32,
      "win": null
+    },
+    "21d": {
+     "pct": -4.98,
+     "win": null
     }
    }
   },
@@ -49627,6 +49723,10 @@
     },
     "14d": {
      "pct": -23.9,
+     "win": false
+    },
+    "21d": {
+     "pct": -13.88,
      "win": false
     }
    }
@@ -49653,6 +49753,10 @@
     "14d": {
      "pct": -10.33,
      "win": false
+    },
+    "21d": {
+     "pct": 2.57,
+     "win": true
     }
    }
   },
@@ -49736,6 +49840,10 @@
     "14d": {
      "pct": -14.37,
      "win": null
+    },
+    "21d": {
+     "pct": -7.2,
+     "win": null
     }
    }
   },
@@ -49760,6 +49868,10 @@
     },
     "14d": {
      "pct": -14.37,
+     "win": false
+    },
+    "21d": {
+     "pct": -7.2,
      "win": false
     }
    }
@@ -49960,6 +50072,10 @@
     "14d": {
      "pct": -5.78,
      "win": false
+    },
+    "21d": {
+     "pct": -0.6,
+     "win": false
     }
    }
   },
@@ -49984,6 +50100,10 @@
     },
     "14d": {
      "pct": -14.37,
+     "win": true
+    },
+    "21d": {
+     "pct": -7.2,
      "win": true
     }
    }
@@ -50010,6 +50130,10 @@
     "14d": {
      "pct": -14.37,
      "win": true
+    },
+    "21d": {
+     "pct": -7.2,
+     "win": true
     }
    }
   },
@@ -50034,6 +50158,10 @@
     },
     "14d": {
      "pct": -14.37,
+     "win": false
+    },
+    "21d": {
+     "pct": -7.2,
      "win": false
     }
    }
@@ -50060,6 +50188,10 @@
     "14d": {
      "pct": -14.37,
      "win": false
+    },
+    "21d": {
+     "pct": -7.2,
+     "win": false
     }
    }
   },
@@ -50084,6 +50216,10 @@
     },
     "14d": {
      "pct": -14.37,
+     "win": false
+    },
+    "21d": {
+     "pct": -7.2,
      "win": false
     }
    }
@@ -50110,6 +50246,10 @@
     "14d": {
      "pct": -14.37,
      "win": true
+    },
+    "21d": {
+     "pct": -7.2,
+     "win": true
     }
    }
   },
@@ -50134,6 +50274,10 @@
     },
     "14d": {
      "pct": -14.37,
+     "win": true
+    },
+    "21d": {
+     "pct": -7.2,
      "win": true
     }
    }
@@ -50160,6 +50304,10 @@
     "14d": {
      "pct": -14.37,
      "win": false
+    },
+    "21d": {
+     "pct": -7.2,
+     "win": false
     }
    }
   },
@@ -50184,6 +50332,10 @@
     },
     "14d": {
      "pct": -14.37,
+     "win": false
+    },
+    "21d": {
+     "pct": -7.2,
      "win": false
     }
    }
@@ -50210,6 +50362,10 @@
     "14d": {
      "pct": -14.37,
      "win": false
+    },
+    "21d": {
+     "pct": -7.2,
+     "win": false
     }
    }
   },
@@ -50234,6 +50390,10 @@
     },
     "14d": {
      "pct": -14.37,
+     "win": true
+    },
+    "21d": {
+     "pct": -7.2,
      "win": true
     }
    }
@@ -50260,6 +50420,10 @@
     "14d": {
      "pct": -14.37,
      "win": true
+    },
+    "21d": {
+     "pct": -7.2,
+     "win": true
     }
    }
   },
@@ -50285,6 +50449,10 @@
     "14d": {
      "pct": -14.37,
      "win": true
+    },
+    "21d": {
+     "pct": -7.2,
+     "win": true
     }
    }
   },
@@ -50309,6 +50477,10 @@
     },
     "14d": {
      "pct": -14.37,
+     "win": true
+    },
+    "21d": {
+     "pct": -7.2,
      "win": true
     }
    }
@@ -50434,6 +50606,10 @@
     },
     "14d": {
      "pct": -24.07,
+     "win": null
+    },
+    "21d": {
+     "pct": -5.63,
      "win": null
     }
    }
@@ -50585,6 +50761,10 @@
     "14d": {
      "pct": -12.47,
      "win": false
+    },
+    "21d": {
+     "pct": -3.35,
+     "win": false
     }
    }
   },
@@ -50609,6 +50789,10 @@
     },
     "14d": {
      "pct": -4.42,
+     "win": null
+    },
+    "21d": {
+     "pct": 3.94,
      "win": null
     }
    }
@@ -50635,6 +50819,10 @@
     "14d": {
      "pct": 1.5,
      "win": true
+    },
+    "21d": {
+     "pct": 12.97,
+     "win": true
     }
    }
   },
@@ -50659,6 +50847,10 @@
     },
     "14d": {
      "pct": -11.18,
+     "win": false
+    },
+    "21d": {
+     "pct": -3.48,
      "win": false
     }
    }
@@ -50685,6 +50877,10 @@
     "14d": {
      "pct": -23.9,
      "win": false
+    },
+    "21d": {
+     "pct": -13.88,
+     "win": false
     }
    }
   },
@@ -50709,6 +50905,10 @@
     },
     "14d": {
      "pct": -13.73,
+     "win": false
+    },
+    "21d": {
+     "pct": -7.61,
      "win": false
     }
    }
@@ -51981,6 +52181,10 @@
     "7d": {
      "pct": 0.41,
      "win": false
+    },
+    "14d": {
+     "pct": 7.53,
+     "win": false
     }
    }
   },
@@ -52001,6 +52205,10 @@
    "outcomes": {
     "7d": {
      "pct": 0.41,
+     "win": false
+    },
+    "14d": {
+     "pct": 7.53,
      "win": false
     }
    }
@@ -52023,6 +52231,10 @@
     "7d": {
      "pct": 0.41,
      "win": true
+    },
+    "14d": {
+     "pct": 7.53,
+     "win": true
     }
    }
   },
@@ -52043,6 +52255,10 @@
    "outcomes": {
     "7d": {
      "pct": 0.41,
+     "win": false
+    },
+    "14d": {
+     "pct": 7.53,
      "win": false
     }
    }
@@ -52065,6 +52281,10 @@
     "7d": {
      "pct": 0.41,
      "win": true
+    },
+    "14d": {
+     "pct": 7.53,
+     "win": true
     }
    }
   },
@@ -52086,6 +52306,10 @@
     "7d": {
      "pct": -1.95,
      "win": false
+    },
+    "14d": {
+     "pct": 7.38,
+     "win": true
     }
    }
   },
@@ -52107,6 +52331,10 @@
     "7d": {
      "pct": -1.95,
      "win": false
+    },
+    "14d": {
+     "pct": 7.38,
+     "win": true
     }
    }
   },
@@ -52128,6 +52356,10 @@
     "7d": {
      "pct": -3.15,
      "win": false
+    },
+    "14d": {
+     "pct": 4.95,
+     "win": true
     }
    }
   },
@@ -52148,6 +52380,10 @@
    "outcomes": {
     "7d": {
      "pct": 0.41,
+     "win": true
+    },
+    "14d": {
+     "pct": 7.53,
      "win": true
     }
    }
@@ -52170,6 +52406,10 @@
     "7d": {
      "pct": 0.41,
      "win": true
+    },
+    "14d": {
+     "pct": 7.53,
+     "win": true
     }
    }
   },
@@ -52191,6 +52431,10 @@
     "7d": {
      "pct": 0.41,
      "win": true
+    },
+    "14d": {
+     "pct": 7.53,
+     "win": true
     }
    }
   },
@@ -52211,6 +52455,10 @@
    "outcomes": {
     "7d": {
      "pct": 0.41,
+     "win": false
+    },
+    "14d": {
+     "pct": 7.53,
      "win": false
     }
    }
@@ -52716,6 +52964,10 @@
     "7d": {
      "pct": 4.17,
      "win": true
+    },
+    "14d": {
+     "pct": 12.89,
+     "win": true
     }
    }
   },
@@ -52736,6 +52988,10 @@
    "outcomes": {
     "7d": {
      "pct": 4.17,
+     "win": true
+    },
+    "14d": {
+     "pct": 12.89,
      "win": true
     }
    }
@@ -52758,6 +53014,10 @@
     "7d": {
      "pct": 4.17,
      "win": false
+    },
+    "14d": {
+     "pct": 12.89,
+     "win": false
     }
    }
   },
@@ -52778,6 +53038,10 @@
    "outcomes": {
     "7d": {
      "pct": 4.17,
+     "win": false
+    },
+    "14d": {
+     "pct": 12.89,
      "win": false
     }
    }
@@ -52800,6 +53064,10 @@
     "7d": {
      "pct": 4.17,
      "win": false
+    },
+    "14d": {
+     "pct": 12.89,
+     "win": false
     }
    }
   },
@@ -52821,6 +53089,10 @@
     "7d": {
      "pct": 4.17,
      "win": false
+    },
+    "14d": {
+     "pct": 12.89,
+     "win": false
     }
    }
   },
@@ -52841,6 +53113,10 @@
    "outcomes": {
     "7d": {
      "pct": 4.17,
+     "win": true
+    },
+    "14d": {
+     "pct": 12.89,
      "win": true
     }
    }
@@ -52926,6 +53202,10 @@
     "7d": {
      "pct": 4.17,
      "win": true
+    },
+    "14d": {
+     "pct": 12.89,
+     "win": true
     }
    }
   },
@@ -52946,6 +53226,10 @@
    "outcomes": {
     "7d": {
      "pct": 4.17,
+     "win": true
+    },
+    "14d": {
+     "pct": 12.89,
      "win": true
     }
    }
@@ -52989,6 +53273,10 @@
     "7d": {
      "pct": 4.17,
      "win": true
+    },
+    "14d": {
+     "pct": 12.89,
+     "win": true
     }
    }
   },
@@ -53009,6 +53297,10 @@
    "outcomes": {
     "7d": {
      "pct": 6.69,
+     "win": null
+    },
+    "14d": {
+     "pct": 12.27,
      "win": null
     }
    }
@@ -53031,6 +53323,10 @@
     "7d": {
      "pct": 6.69,
      "win": false
+    },
+    "14d": {
+     "pct": 12.27,
+     "win": false
     }
    }
   },
@@ -53052,6 +53348,10 @@
     "7d": {
      "pct": -7.18,
      "win": false
+    },
+    "14d": {
+     "pct": 6.02,
+     "win": true
     }
    }
   },
@@ -53073,6 +53373,10 @@
     "7d": {
      "pct": -7.18,
      "win": null
+    },
+    "14d": {
+     "pct": 6.02,
+     "win": null
     }
    }
   },
@@ -53093,6 +53397,10 @@
    "outcomes": {
     "7d": {
      "pct": 0.95,
+     "win": true
+    },
+    "14d": {
+     "pct": 5.59,
      "win": true
     }
    }
@@ -53199,6 +53507,10 @@
     "7d": {
      "pct": -1.79,
      "win": false
+    },
+    "14d": {
+     "pct": 0.83,
+     "win": true
     }
    }
   },
@@ -53220,6 +53532,10 @@
     "7d": {
      "pct": -1.79,
      "win": true
+    },
+    "14d": {
+     "pct": 0.83,
+     "win": false
     }
    }
   },
@@ -53241,6 +53557,10 @@
     "7d": {
      "pct": 2.57,
      "win": false
+    },
+    "14d": {
+     "pct": 13.61,
+     "win": false
     }
    }
   },
@@ -53261,6 +53581,10 @@
    "outcomes": {
     "7d": {
      "pct": 2.57,
+     "win": true
+    },
+    "14d": {
+     "pct": 13.61,
      "win": true
     }
    }
@@ -54413,7 +54737,12 @@
    "video_title": "#TSLA SURGES AGAINST THE MARKET \u2014 WHAT ARE BUYERS SEEING? #Tesla #daytrading",
    "date": "2026-12-15",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 7.09,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -54429,7 +54758,12 @@
    "video_title": "#TSLA SURGES AGAINST THE MARKET \u2014 WHAT ARE BUYERS SEEING? #Tesla #daytrading",
    "date": "2026-12-15",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 7.09,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -54445,7 +54779,12 @@
    "video_title": "#TSLA SURGES AGAINST THE MARKET \u2014 WHAT ARE BUYERS SEEING? #Tesla #daytrading",
    "date": "2026-12-15",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 7.09,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -54461,7 +54800,12 @@
    "video_title": "#TSLA SURGES AGAINST THE MARKET \u2014 WHAT ARE BUYERS SEEING? #Tesla #daytrading",
    "date": "2026-12-15",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 7.09,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -54477,7 +54821,12 @@
    "video_title": "#TSLA SURGES AGAINST THE MARKET \u2014 WHAT ARE BUYERS SEEING? #Tesla #daytrading",
    "date": "2026-12-15",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 7.09,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -54493,7 +54842,12 @@
    "video_title": "#TSLA SURGES AGAINST THE MARKET \u2014 WHAT ARE BUYERS SEEING? #Tesla #daytrading",
    "date": "2026-12-15",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 7.09,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -54509,7 +54863,12 @@
    "video_title": "Tesla Stock Price Analysis | Top $TSLA Levels To Watch for December 16th, 2026",
    "date": "2026-12-15",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 7.09,
+     "win": null
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -54525,7 +54884,12 @@
    "video_title": "Tesla Stock Price Analysis | Top $TSLA Levels To Watch for December 16th, 2026",
    "date": "2026-12-15",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 7.09,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -54541,7 +54905,12 @@
    "video_title": "Tesla Stock Price Analysis | Top $TSLA Levels To Watch for December 16th, 2026",
    "date": "2026-12-15",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 7.09,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -54557,7 +54926,12 @@
    "video_title": "Tesla Stock Price Analysis | Top $TSLA Levels To Watch for December 16th, 2026",
    "date": "2026-12-15",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 7.09,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -54573,7 +54947,12 @@
    "video_title": "Tesla Stock Price Analysis | Top $TSLA Levels To Watch for December 16th, 2026",
    "date": "2026-12-15",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 7.09,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "UBER",
@@ -54589,7 +54968,12 @@
    "video_title": "Tesla Stock Price Analysis | Top $TSLA Levels To Watch for December 16th, 2026",
    "date": "2026-12-15",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 5.75,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -54605,7 +54989,12 @@
    "video_title": "Why Is Brad Gerstner Suddenly Buying Tesla?",
    "date": "2026-12-15",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 7.09,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -54621,7 +55010,12 @@
    "video_title": "Why Is Brad Gerstner Suddenly Buying Tesla?",
    "date": "2026-12-15",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 7.09,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -54637,7 +55031,12 @@
    "video_title": "Why Is Brad Gerstner Suddenly Buying Tesla?",
    "date": "2026-12-15",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 7.09,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -54653,7 +55052,12 @@
    "video_title": "Why Is Brad Gerstner Suddenly Buying Tesla?",
    "date": "2026-12-15",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 7.09,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "NVDA",
@@ -54669,7 +55073,12 @@
    "video_title": "Why Is Brad Gerstner Suddenly Buying Tesla?",
    "date": "2026-12-15",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 13.18,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "BMNR",
@@ -54685,7 +55094,12 @@
    "video_title": "Chop, Bear, or Fast Recovery? Tom Lee on 2027",
    "date": "2026-12-15",
    "affiliated": true,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 17.22,
+     "win": null
+    }
+   }
   },
   {
    "ticker": "BMNR",
@@ -54701,7 +55115,12 @@
    "video_title": "Chop, Bear, or Fast Recovery? Tom Lee on 2027",
    "date": "2026-12-15",
    "affiliated": true,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 17.22,
+     "win": null
+    }
+   }
   },
   {
    "ticker": "BMNR",
@@ -54717,7 +55136,12 @@
    "video_title": "Chop, Bear, or Fast Recovery? Tom Lee on 2027",
    "date": "2026-12-15",
    "affiliated": true,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 17.22,
+     "win": null
+    }
+   }
   },
   {
    "ticker": "BMNR",
@@ -54733,7 +55157,12 @@
    "video_title": "Chop, Bear, or Fast Recovery? Tom Lee on 2027",
    "date": "2026-12-15",
    "affiliated": true,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 17.22,
+     "win": null
+    }
+   }
   },
   {
    "ticker": "BMNR",
@@ -54749,7 +55178,12 @@
    "video_title": "Chop, Bear, or Fast Recovery? Tom Lee on 2027",
    "date": "2026-12-15",
    "affiliated": true,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 17.22,
+     "win": null
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -54765,7 +55199,12 @@
    "video_title": "Europe Approved FSD. Tesla's Next Move Is Bigger",
    "date": "2026-12-15",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 7.09,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -54781,7 +55220,12 @@
    "video_title": "Europe Approved FSD. Tesla's Next Move Is Bigger",
    "date": "2026-12-15",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 7.09,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "NBIS",
@@ -54797,7 +55241,12 @@
    "video_title": "Semis, Neo Clouds & Memory in Our Strongest Buy Zone (Fed Day)",
    "date": "2026-12-16",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 2.04,
+     "win": null
+    }
+   }
   },
   {
    "ticker": "NBIS",
@@ -54813,7 +55262,12 @@
    "video_title": "Semis, Neo Clouds & Memory in Our Strongest Buy Zone (Fed Day)",
    "date": "2026-12-16",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 2.04,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "IREN",
@@ -54829,7 +55283,12 @@
    "video_title": "Semis, Neo Clouds & Memory in Our Strongest Buy Zone (Fed Day)",
    "date": "2026-12-16",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 2.93,
+     "win": null
+    }
+   }
   },
   {
    "ticker": "CRWV",
@@ -54845,7 +55304,12 @@
    "video_title": "Semis, Neo Clouds & Memory in Our Strongest Buy Zone (Fed Day)",
    "date": "2026-12-16",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 18.19,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "CRWV",
@@ -54861,7 +55325,12 @@
    "video_title": "Semis, Neo Clouds & Memory in Our Strongest Buy Zone (Fed Day)",
    "date": "2026-12-16",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 18.19,
+     "win": null
+    }
+   }
   },
   {
    "ticker": "SPCX",
@@ -54877,7 +55346,12 @@
    "video_title": "SPCX Just Flipped Bullish, Here's Why I'm Waiting to Buy ($150 Resistance & Targets)",
    "date": "2026-12-16",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 5.23,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "SPCX",
@@ -54893,7 +55367,12 @@
    "video_title": "SPCX Just Flipped Bullish, Here's Why I'm Waiting to Buy ($150 Resistance & Targets)",
    "date": "2026-12-16",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 5.23,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -54909,7 +55388,12 @@
    "video_title": "Tesla Stock Price Analysis | Top $TSLA Levels To Watch for December 17th, 2026",
    "date": "2026-12-16",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 8.38,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -54925,7 +55409,12 @@
    "video_title": "Tesla Stock Price Analysis | Top $TSLA Levels To Watch for December 17th, 2026",
    "date": "2026-12-16",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 8.38,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -54941,7 +55430,12 @@
    "video_title": "Tesla Stock Price Analysis | Top $TSLA Levels To Watch for December 17th, 2026",
    "date": "2026-12-16",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 8.38,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -54957,7 +55451,12 @@
    "video_title": "Tesla Stock Price Analysis | Top $TSLA Levels To Watch for December 17th, 2026",
    "date": "2026-12-16",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 8.38,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -54973,7 +55472,12 @@
    "video_title": "Tesla Stock Price Analysis | Top $TSLA Levels To Watch for December 17th, 2026",
    "date": "2026-12-16",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 8.38,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "SPY",
@@ -55037,7 +55541,12 @@
    "video_title": "#TSLA KEEPS DEFYING THE MARKET SELLOFF \u2013 CAN IT REACH $400 BY FRIDAY? #Tesla #daytrading",
    "date": "2026-12-16",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 8.38,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -55053,7 +55562,12 @@
    "video_title": "#TSLA KEEPS DEFYING THE MARKET SELLOFF \u2013 CAN IT REACH $400 BY FRIDAY? #Tesla #daytrading",
    "date": "2026-12-16",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 8.38,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -55069,7 +55583,12 @@
    "video_title": "#TSLA KEEPS DEFYING THE MARKET SELLOFF \u2013 CAN IT REACH $400 BY FRIDAY? #Tesla #daytrading",
    "date": "2026-12-16",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 8.38,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -55085,7 +55604,12 @@
    "video_title": "#TSLA KEEPS DEFYING THE MARKET SELLOFF \u2013 CAN IT REACH $400 BY FRIDAY? #Tesla #daytrading",
    "date": "2026-12-16",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 8.38,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -55101,7 +55625,12 @@
    "video_title": "#TSLA KEEPS DEFYING THE MARKET SELLOFF \u2013 CAN IT REACH $400 BY FRIDAY? #Tesla #daytrading",
    "date": "2026-12-16",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 8.38,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -55117,7 +55646,12 @@
    "video_title": "#TSLA KEEPS DEFYING THE MARKET SELLOFF \u2013 CAN IT REACH $400 BY FRIDAY? #Tesla #daytrading",
    "date": "2026-12-16",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 8.38,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -55133,7 +55667,12 @@
    "video_title": "#TSLA KEEPS DEFYING THE MARKET SELLOFF \u2013 CAN IT REACH $400 BY FRIDAY? #Tesla #daytrading",
    "date": "2026-12-16",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 8.38,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -55149,7 +55688,12 @@
    "video_title": "Every Tesla AND SpaceX Investor Needs To Watch This",
    "date": "2026-12-16",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 8.38,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -55165,7 +55709,12 @@
    "video_title": "Wait\u2026 Tesla Already Built HOW Many Optimus Robots?",
    "date": "2026-12-16",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 8.38,
+     "win": null
+    }
+   }
   },
   {
    "ticker": "NVDA",
@@ -56509,7 +57058,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK HUGE MOVE TOMORROW! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
    "date": "2026-12-16",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 8.38,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "SPY",
@@ -56525,7 +57079,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK HUGE MOVE TOMORROW! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
    "date": "2026-12-16",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 5.5,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "QQQ",
@@ -56541,7 +57100,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK HUGE MOVE TOMORROW! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
    "date": "2026-12-16",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 6.0,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "IWM",
@@ -56557,7 +57121,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK HUGE MOVE TOMORROW! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
    "date": "2026-12-16",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 3.18,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "SPCX",
@@ -56573,7 +57142,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK HUGE MOVE TOMORROW! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
    "date": "2026-12-16",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 5.23,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "NVDA",
@@ -56589,7 +57163,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK HUGE MOVE TOMORROW! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
    "date": "2026-12-16",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 14.22,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "AMD",
@@ -56605,7 +57184,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK HUGE MOVE TOMORROW! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
    "date": "2026-12-16",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 7.3,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "AAPL",
@@ -56621,7 +57205,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK HUGE MOVE TOMORROW! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
    "date": "2026-12-16",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 4.86,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "AMZN",
@@ -56637,7 +57226,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK HUGE MOVE TOMORROW! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
    "date": "2026-12-16",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 9.17,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "META",
@@ -56653,7 +57247,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK HUGE MOVE TOMORROW! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
    "date": "2026-12-16",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 7.72,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "GOOGL",
@@ -56669,7 +57268,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK HUGE MOVE TOMORROW! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
    "date": "2026-12-16",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 8.8,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "MSFT",
@@ -56685,7 +57289,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK HUGE MOVE TOMORROW! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
    "date": "2026-12-16",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 8.98,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "ORCL",
@@ -56701,7 +57310,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK HUGE MOVE TOMORROW! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
    "date": "2026-12-16",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 4.8,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "NFLX",
@@ -56717,7 +57331,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK HUGE MOVE TOMORROW! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
    "date": "2026-12-16",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 8.64,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "PLTR",
@@ -56733,7 +57352,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK HUGE MOVE TOMORROW! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
    "date": "2026-12-16",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 13.59,
+     "win": null
+    }
+   }
   },
   {
    "ticker": "COIN",
@@ -56749,7 +57373,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK HUGE MOVE TOMORROW! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
    "date": "2026-12-16",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 13.47,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "SOXX",
@@ -56765,7 +57394,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK HUGE MOVE TOMORROW! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
    "date": "2026-12-16",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 4.6,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "MU",
@@ -56781,7 +57415,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK HUGE MOVE TOMORROW! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
    "date": "2026-12-16",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": -3.84,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -57389,7 +58028,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK IS ABOUT TO EXPLODE! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
    "date": "2026-12-15",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 7.09,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "SPCX",
@@ -57405,7 +58049,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK IS ABOUT TO EXPLODE! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
    "date": "2026-12-15",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 0.74,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "SPY",
@@ -57421,7 +58070,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK IS ABOUT TO EXPLODE! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
    "date": "2026-12-15",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 5.83,
+     "win": null
+    }
+   }
   },
   {
    "ticker": "QQQ",
@@ -57437,7 +58091,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK IS ABOUT TO EXPLODE! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
    "date": "2026-12-15",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 6.81,
+     "win": null
+    }
+   }
   },
   {
    "ticker": "IWM",
@@ -57453,7 +58112,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK IS ABOUT TO EXPLODE! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
    "date": "2026-12-15",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 3.51,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "NVDA",
@@ -57469,7 +58133,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK IS ABOUT TO EXPLODE! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
    "date": "2026-12-15",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 13.18,
+     "win": null
+    }
+   }
   },
   {
    "ticker": "AMD",
@@ -57485,7 +58154,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK IS ABOUT TO EXPLODE! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
    "date": "2026-12-15",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 14.39,
+     "win": null
+    }
+   }
   },
   {
    "ticker": "AAPL",
@@ -57501,7 +58175,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK IS ABOUT TO EXPLODE! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
    "date": "2026-12-15",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 4.23,
+     "win": null
+    }
+   }
   },
   {
    "ticker": "AMZN",
@@ -57517,7 +58196,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK IS ABOUT TO EXPLODE! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
    "date": "2026-12-15",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 8.75,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "META",
@@ -57533,7 +58217,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK IS ABOUT TO EXPLODE! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
    "date": "2026-12-15",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 11.3,
+     "win": null
+    }
+   }
   },
   {
    "ticker": "GOOGL",
@@ -57549,7 +58238,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK IS ABOUT TO EXPLODE! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
    "date": "2026-12-15",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 10.42,
+     "win": null
+    }
+   }
   },
   {
    "ticker": "MSFT",
@@ -57565,7 +58259,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK IS ABOUT TO EXPLODE! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
    "date": "2026-12-15",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 8.67,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "PLTR",
@@ -57581,7 +58280,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK IS ABOUT TO EXPLODE! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
    "date": "2026-12-15",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 15.62,
+     "win": null
+    }
+   }
   },
   {
    "ticker": "MU",
@@ -57597,7 +58301,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK IS ABOUT TO EXPLODE! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
    "date": "2026-12-15",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 4.13,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -57917,7 +58626,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK PUMP & DUMP? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
    "date": "2026-12-15",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 7.09,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "SPY",
@@ -57933,7 +58647,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK PUMP & DUMP? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
    "date": "2026-12-15",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 5.83,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "QQQ",
@@ -57949,7 +58668,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK PUMP & DUMP? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
    "date": "2026-12-15",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 6.81,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "IWM",
@@ -57965,7 +58689,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK PUMP & DUMP? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
    "date": "2026-12-15",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 3.51,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "SPCX",
@@ -57981,7 +58710,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK PUMP & DUMP? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
    "date": "2026-12-15",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 0.74,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "NVDA",
@@ -57997,7 +58731,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK PUMP & DUMP? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
    "date": "2026-12-15",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 13.18,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "AMD",
@@ -58013,7 +58752,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK PUMP & DUMP? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
    "date": "2026-12-15",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 14.39,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "AAPL",
@@ -58029,7 +58773,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK PUMP & DUMP? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
    "date": "2026-12-15",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 4.23,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "AMZN",
@@ -58045,7 +58794,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK PUMP & DUMP? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
    "date": "2026-12-15",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 8.75,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "META",
@@ -58061,7 +58815,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK PUMP & DUMP? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
    "date": "2026-12-15",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 11.3,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "GOOGL",
@@ -58077,7 +58836,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK PUMP & DUMP? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
    "date": "2026-12-15",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 10.42,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "MSFT",
@@ -58093,7 +58857,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK PUMP & DUMP? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
    "date": "2026-12-15",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 8.67,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "ORCL",
@@ -58109,7 +58878,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK PUMP & DUMP? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
    "date": "2026-12-15",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 8.99,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "NFLX",
@@ -58125,7 +58899,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK PUMP & DUMP? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
    "date": "2026-12-15",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 7.91,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "PLTR",
@@ -58141,7 +58920,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK PUMP & DUMP? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
    "date": "2026-12-15",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 15.62,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "MU",
@@ -58157,7 +58941,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK PUMP & DUMP? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
    "date": "2026-12-15",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 4.13,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "SOXX",
@@ -58749,7 +59538,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK TEMPORARY BOUNCE? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
    "date": "2026-12-16",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 8.38,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "SPY",
@@ -58765,7 +59559,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK TEMPORARY BOUNCE? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
    "date": "2026-12-16",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 5.5,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "QQQ",
@@ -58781,7 +59580,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK TEMPORARY BOUNCE? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
    "date": "2026-12-16",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 6.0,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "IWM",
@@ -58797,7 +59601,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK TEMPORARY BOUNCE? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
    "date": "2026-12-16",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 3.18,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "SPCX",
@@ -58813,7 +59622,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK TEMPORARY BOUNCE? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
    "date": "2026-12-16",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 5.23,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "NVDA",
@@ -58829,7 +59643,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK TEMPORARY BOUNCE? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
    "date": "2026-12-16",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 14.22,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "AMD",
@@ -58845,7 +59664,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK TEMPORARY BOUNCE? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
    "date": "2026-12-16",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 7.3,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "AAPL",
@@ -58861,7 +59685,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK TEMPORARY BOUNCE? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
    "date": "2026-12-16",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 4.86,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "AMZN",
@@ -58877,7 +59706,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK TEMPORARY BOUNCE? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
    "date": "2026-12-16",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 9.17,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "META",
@@ -58893,7 +59727,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK TEMPORARY BOUNCE? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
    "date": "2026-12-16",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 7.72,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "GOOGL",
@@ -58909,7 +59748,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK TEMPORARY BOUNCE? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
    "date": "2026-12-16",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 8.8,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "MSFT",
@@ -58925,7 +59769,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK TEMPORARY BOUNCE? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
    "date": "2026-12-16",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 8.98,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "ORCL",
@@ -58941,7 +59790,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK TEMPORARY BOUNCE? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
    "date": "2026-12-16",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 4.8,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "PLTR",
@@ -58957,7 +59811,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK TEMPORARY BOUNCE? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
    "date": "2026-12-16",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 13.59,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "COIN",
@@ -58973,7 +59832,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK TEMPORARY BOUNCE? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
    "date": "2026-12-16",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 13.47,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "MU",
@@ -58989,7 +59853,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK TEMPORARY BOUNCE? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
    "date": "2026-12-16",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": -3.84,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -59485,7 +60354,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK BIG DATA AT 9:45 AM ET! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
    "date": "2026-12-16",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 8.38,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "SPY",
@@ -59501,7 +60375,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK BIG DATA AT 9:45 AM ET! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
    "date": "2026-12-16",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 5.5,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "QQQ",
@@ -59517,7 +60396,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK BIG DATA AT 9:45 AM ET! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
    "date": "2026-12-16",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 6.0,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "IWM",
@@ -59533,7 +60417,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK BIG DATA AT 9:45 AM ET! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
    "date": "2026-12-16",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 3.18,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "SPCX",
@@ -59549,7 +60438,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK BIG DATA AT 9:45 AM ET! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
    "date": "2026-12-16",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 5.23,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "NVDA",
@@ -59565,7 +60459,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK BIG DATA AT 9:45 AM ET! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
    "date": "2026-12-16",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 14.22,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "AMD",
@@ -59581,7 +60480,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK BIG DATA AT 9:45 AM ET! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
    "date": "2026-12-16",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 7.3,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "AAPL",
@@ -59597,7 +60501,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK BIG DATA AT 9:45 AM ET! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
    "date": "2026-12-16",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 4.86,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "AMZN",
@@ -59613,7 +60522,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK BIG DATA AT 9:45 AM ET! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
    "date": "2026-12-16",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 9.17,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "META",
@@ -59629,7 +60543,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK BIG DATA AT 9:45 AM ET! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
    "date": "2026-12-16",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 7.72,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "GOOGL",
@@ -59645,7 +60564,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK BIG DATA AT 9:45 AM ET! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
    "date": "2026-12-16",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 8.8,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "MSFT",
@@ -59661,7 +60585,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK BIG DATA AT 9:45 AM ET! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
    "date": "2026-12-16",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 8.98,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "ORCL",
@@ -59677,7 +60606,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK BIG DATA AT 9:45 AM ET! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
    "date": "2026-12-16",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 4.8,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "PLTR",
@@ -59693,7 +60627,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK BIG DATA AT 9:45 AM ET! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
    "date": "2026-12-16",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 13.59,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "MU",
@@ -59709,7 +60648,12 @@
    "video_title": "\ud83d\udea8 TESLA STOCK BIG DATA AT 9:45 AM ET! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
    "date": "2026-12-16",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": -3.84,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -60428,6 +61372,2246 @@
    "channel": "Brighter with Herbert",
    "video_title": "Tesla Just Passed 3,000 Robotaxis And Beat Waymo",
    "date": "2026-12-21",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "SPCX",
+   "direction": "long",
+   "kind": "opinion",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "horizon_days": null,
+   "quote": "I think Elon is setting his company up to not only deal with the bottlenecks of the future, but actually be part of that single point of failure that everybody else has to buy from.",
+   "video_id": "B0yaj9OQQqs",
+   "channel": "Brighter with Herbert",
+   "video_title": "Big Telecom Tried To Stop SpaceX. Too Late.",
+   "date": "2026-12-22",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "long",
+   "kind": "opinion",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "horizon_days": null,
+   "quote": "the combined Tesla, SpaceX energy uh entity are at the core of probably the three biggest industrial constraints over the next decade.",
+   "video_id": "B0yaj9OQQqs",
+   "channel": "Brighter with Herbert",
+   "video_title": "Big Telecom Tried To Stop SpaceX. Too Late.",
+   "date": "2026-12-22",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "long",
+   "kind": "opinion",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "horizon_days": null,
+   "quote": "The direction of the math is solid. No driver, a cheap car, and a lot of paid miles is the cheapest way anyone has found to move a person across town.",
+   "video_id": "EBn66T5-8Bk",
+   "channel": "Brighter with Herbert",
+   "video_title": "Tesla's Robotaxi Math Is Uber's Worst Nightmare",
+   "date": "2026-12-23",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "long",
+   "kind": "call",
+   "entry": 393,
+   "stop": 386.5,
+   "target": 400,
+   "horizon_days": 7,
+   "quote": "If we take out the 393s, we're looking for a continuation towards um the 395s and then 398s to $400 area",
+   "video_id": "FX2XEqr3EDc",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA WARNING FOR TOMORROW! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
+   "date": "2026-12-22",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "SPCX",
+   "direction": "long",
+   "kind": "call",
+   "entry": 151.3,
+   "stop": 148,
+   "target": 152.7,
+   "horizon_days": null,
+   "quote": "We need to get back above 151.3, however, for a bigger push towards 152.7. If that breaks, we could keep on pumping. If we lose 148, we're looking for a bigger drops.",
+   "video_id": "FX2XEqr3EDc",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA WARNING FOR TOMORROW! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
+   "date": "2026-12-22",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "SPY",
+   "direction": "long",
+   "kind": "call",
+   "entry": 728.3,
+   "stop": null,
+   "target": 740,
+   "horizon_days": null,
+   "quote": "If Spy could hold above at least 728.3, that's going to be a good sign for bulls.",
+   "video_id": "FX2XEqr3EDc",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA WARNING FOR TOMORROW! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
+   "date": "2026-12-22",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "QQQ",
+   "direction": "long",
+   "kind": "call",
+   "entry": 667.7,
+   "stop": 666,
+   "target": 670,
+   "horizon_days": null,
+   "quote": "Hold above 667.7, we're looking for 668 then a move closer to the 670s. If you lose your support 666, you could retest 665 and 663.5.",
+   "video_id": "FX2XEqr3EDc",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA WARNING FOR TOMORROW! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
+   "date": "2026-12-22",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "ES",
+   "direction": "long",
+   "kind": "call",
+   "entry": 7375,
+   "stop": 7329,
+   "target": 7400,
+   "horizon_days": null,
+   "quote": "I want to see if 7375 holds. If so, we're looking for an attempt for 7400 very soon. I do not want to see us lose 7329",
+   "video_id": "FX2XEqr3EDc",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA WARNING FOR TOMORROW! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
+   "date": "2026-12-22",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "NQ",
+   "direction": "long",
+   "kind": "call",
+   "entry": 27750,
+   "stop": null,
+   "target": 28000,
+   "horizon_days": null,
+   "quote": "On NQ, you want to see us hold above 27,750. If so, we could be looking for 27,800 and 28,000 very, very soon.",
+   "video_id": "FX2XEqr3EDc",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA WARNING FOR TOMORROW! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
+   "date": "2026-12-22",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "IWM",
+   "direction": "long",
+   "kind": "call",
+   "entry": 265.7,
+   "stop": null,
+   "target": 268,
+   "horizon_days": null,
+   "quote": "we want to see us hold above our 265.7 area. If that holds, we're looking for a push back up towards 266.8 then 268.",
+   "video_id": "FX2XEqr3EDc",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA WARNING FOR TOMORROW! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
+   "date": "2026-12-22",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "NVDA",
+   "direction": "long",
+   "kind": "call",
+   "entry": 136.5,
+   "stop": 134,
+   "target": 138,
+   "horizon_days": null,
+   "quote": "Nvidia needs to take out 136.5. If we break this, we could be looking for an attempt for 137.5 to 138",
+   "video_id": "FX2XEqr3EDc",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA WARNING FOR TOMORROW! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
+   "date": "2026-12-22",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "AMD",
+   "direction": "long",
+   "kind": "call",
+   "entry": 467.7,
+   "stop": null,
+   "target": 500,
+   "horizon_days": null,
+   "quote": "I do want to see us hold above 467.7 for now. If we do, I'm looking for 485 and possibly a pump towards the 500 area",
+   "video_id": "FX2XEqr3EDc",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA WARNING FOR TOMORROW! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
+   "date": "2026-12-22",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "AAPL",
+   "direction": "long",
+   "kind": "call",
+   "entry": 343,
+   "stop": 340.8,
+   "target": 348,
+   "horizon_days": null,
+   "quote": "we have to get back above 343 to try to push back up towards 345.8. If we take that out, we could keep on running towards 347.5 to 348. If we end up losing 340.8",
+   "video_id": "FX2XEqr3EDc",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA WARNING FOR TOMORROW! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
+   "date": "2026-12-22",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "AMZN",
+   "direction": "long",
+   "kind": "call",
+   "entry": null,
+   "stop": null,
+   "target": 275,
+   "horizon_days": null,
+   "quote": "Amazon looks very bullish, looking for a test of 272.5 then eventually 273.5 is coming, followed by 275.",
+   "video_id": "FX2XEqr3EDc",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA WARNING FOR TOMORROW! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
+   "date": "2026-12-22",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "META",
+   "direction": "long",
+   "kind": "call",
+   "entry": 740,
+   "stop": null,
+   "target": 745,
+   "horizon_days": null,
+   "quote": "I think Meta looks more bullish, looking for 740. If that breaks, we could keep on running towards 742 and 745.",
+   "video_id": "FX2XEqr3EDc",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA WARNING FOR TOMORROW! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
+   "date": "2026-12-22",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "GOOGL",
+   "direction": "long",
+   "kind": "call",
+   "entry": 284,
+   "stop": null,
+   "target": 290,
+   "horizon_days": null,
+   "quote": "On Google, we look more bullish as long as we hold above 284, looking for a push towards 288 to 290.",
+   "video_id": "FX2XEqr3EDc",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA WARNING FOR TOMORROW! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
+   "date": "2026-12-22",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "MSFT",
+   "direction": "long",
+   "kind": "call",
+   "entry": null,
+   "stop": null,
+   "target": 462.5,
+   "horizon_days": null,
+   "quote": "Microsoft is looking for more upside. If we hold these EMAs, we could keep on pushing towards 462.5.",
+   "video_id": "FX2XEqr3EDc",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA WARNING FOR TOMORROW! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
+   "date": "2026-12-22",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "ORCL",
+   "direction": "long",
+   "kind": "call",
+   "entry": 118.13,
+   "stop": null,
+   "target": 120,
+   "horizon_days": null,
+   "quote": "Oracle needs to get back above 118.13. If so, then we could be looking for the 120s.",
+   "video_id": "FX2XEqr3EDc",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA WARNING FOR TOMORROW! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
+   "date": "2026-12-22",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "PLTR",
+   "direction": "long",
+   "kind": "call",
+   "entry": 200.5,
+   "stop": null,
+   "target": 210,
+   "horizon_days": null,
+   "quote": "Palantir is looking for more upside as long as 200.5 holds, we could be looking for 208 and 210.",
+   "video_id": "FX2XEqr3EDc",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA WARNING FOR TOMORROW! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
+   "date": "2026-12-22",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "MU",
+   "direction": "long",
+   "kind": "call",
+   "entry": 775,
+   "stop": null,
+   "target": 788,
+   "horizon_days": null,
+   "quote": "MU needs to get back above 775. If so, 780 and 788 are also possible targets.",
+   "video_id": "FX2XEqr3EDc",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA WARNING FOR TOMORROW! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
+   "date": "2026-12-22",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "long",
+   "kind": "opinion",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "horizon_days": null,
+   "quote": "I think it's very positive and I think FSD will definitely get demand up. They're already at capacity.",
+   "video_id": "FZozu3cuy-Y",
+   "channel": "Brighter with Herbert",
+   "video_title": "Tesla FSD In Germany Is A Bigger Deal Than You Think",
+   "date": "2026-12-22",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "long",
+   "kind": "call",
+   "entry": null,
+   "stop": null,
+   "target": 422.51,
+   "horizon_days": 35,
+   "quote": "So buying the upper 340s selling 42251 that is the two-sided framework as we continue now into January.",
+   "video_id": "IJ5fMxXvXlY",
+   "channel": "Wicked Stocks",
+   "video_title": "Tesla Stock Price Analysis | Top $TSLA Levels To Watch for December 24th, 2026",
+   "date": "2026-12-23",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "short",
+   "kind": "opinion",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "horizon_days": 180,
+   "quote": "it is highly susceptible to longerterm bearish continuation into the 230s 260s over the next half year or so holding below 42251.",
+   "video_id": "IJ5fMxXvXlY",
+   "channel": "Wicked Stocks",
+   "video_title": "Tesla Stock Price Analysis | Top $TSLA Levels To Watch for December 24th, 2026",
+   "date": "2026-12-23",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "short",
+   "kind": "call",
+   "entry": 349.25,
+   "stop": null,
+   "target": 268.09,
+   "horizon_days": 60,
+   "quote": "if over the next few weeks we close below 349 and a quarter, the market has indicated as much 26809 then a 1 to2month target",
+   "video_id": "IJ5fMxXvXlY",
+   "channel": "Wicked Stocks",
+   "video_title": "Tesla Stock Price Analysis | Top $TSLA Levels To Watch for December 24th, 2026",
+   "date": "2026-12-23",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "short",
+   "kind": "call",
+   "entry": 422.51,
+   "stop": 437.79,
+   "target": null,
+   "horizon_days": null,
+   "quote": "you could scale into a short position, sell some at 42251. If we push through it, sell the balance at 43779.",
+   "video_id": "IJ5fMxXvXlY",
+   "channel": "Wicked Stocks",
+   "video_title": "Tesla Stock Price Analysis | Top $TSLA Levels To Watch for December 24th, 2026",
+   "date": "2026-12-23",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "long",
+   "kind": "call",
+   "entry": 437.79,
+   "stop": null,
+   "target": 498.83,
+   "horizon_days": 90,
+   "quote": "rather closing above 43779. I would expect 49883, that December all-time high from 25 within a couple two, three months.",
+   "video_id": "IJ5fMxXvXlY",
+   "channel": "Wicked Stocks",
+   "video_title": "Tesla Stock Price Analysis | Top $TSLA Levels To Watch for December 24th, 2026",
+   "date": "2026-12-23",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "long",
+   "kind": "call",
+   "entry": 397.3,
+   "stop": null,
+   "target": 422.51,
+   "horizon_days": 5,
+   "quote": "Closing above 39730 is a 3 to 5day swing trade up to 42251.",
+   "video_id": "IJ5fMxXvXlY",
+   "channel": "Wicked Stocks",
+   "video_title": "Tesla Stock Price Analysis | Top $TSLA Levels To Watch for December 24th, 2026",
+   "date": "2026-12-23",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "short",
+   "kind": "call",
+   "entry": 397.3,
+   "stop": null,
+   "target": 367.51,
+   "horizon_days": 5,
+   "quote": "Until then, one may sell 39730 anticipating 36751, a 58 downside Fibonacci over the following 3 to 5 days.",
+   "video_id": "IJ5fMxXvXlY",
+   "channel": "Wicked Stocks",
+   "video_title": "Tesla Stock Price Analysis | Top $TSLA Levels To Watch for December 24th, 2026",
+   "date": "2026-12-23",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "short",
+   "kind": "call",
+   "entry": 367.51,
+   "stop": null,
+   "target": null,
+   "horizon_days": 5,
+   "quote": "If we close below 6751, there's another 3 to 5day swing trade southbound into the upper 340s.",
+   "video_id": "IJ5fMxXvXlY",
+   "channel": "Wicked Stocks",
+   "video_title": "Tesla Stock Price Analysis | Top $TSLA Levels To Watch for December 24th, 2026",
+   "date": "2026-12-23",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "long",
+   "kind": "call",
+   "entry": 390,
+   "stop": null,
+   "target": 393,
+   "horizon_days": null,
+   "quote": "So above 390, look for like 393. Above 393 is more bullish.",
+   "video_id": "J1EYuvEZuzg",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA STOCK TEPMORARY PULLBACK? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
+   "date": "2026-12-22",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "short",
+   "kind": "call",
+   "entry": 385,
+   "stop": null,
+   "target": 380,
+   "horizon_days": null,
+   "quote": "If we lose 385, be prepared for a bigger decline. The low 380s, 382, 380, and 378 are very possible.",
+   "video_id": "J1EYuvEZuzg",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA STOCK TEPMORARY PULLBACK? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
+   "date": "2026-12-22",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "SPCX",
+   "direction": "long",
+   "kind": "call",
+   "entry": 150,
+   "stop": null,
+   "target": 154,
+   "horizon_days": null,
+   "quote": "We're watching 150 to see if it holds. If it does, we're looking for an attempt for like 154.",
+   "video_id": "J1EYuvEZuzg",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA STOCK TEPMORARY PULLBACK? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
+   "date": "2026-12-22",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "SPCX",
+   "direction": "short",
+   "kind": "call",
+   "entry": 150,
+   "stop": null,
+   "target": 148,
+   "horizon_days": null,
+   "quote": "If we lose 150, we could be looking for a decline back down towards 148.",
+   "video_id": "J1EYuvEZuzg",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA STOCK TEPMORARY PULLBACK? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
+   "date": "2026-12-22",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "SPY",
+   "direction": "short",
+   "kind": "call",
+   "entry": 727,
+   "stop": null,
+   "target": 725,
+   "horizon_days": null,
+   "quote": "On Spy, we're watching to see if um the 727 to 728 area holds. If not, 725 is coming, followed by 723.3 and 722.8.",
+   "video_id": "J1EYuvEZuzg",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA STOCK TEPMORARY PULLBACK? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
+   "date": "2026-12-22",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "QQQ",
+   "direction": "short",
+   "kind": "call",
+   "entry": 668,
+   "stop": null,
+   "target": 665,
+   "horizon_days": null,
+   "quote": "If we lose 668 on QQQ, watch 665 the low 660s",
+   "video_id": "J1EYuvEZuzg",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA STOCK TEPMORARY PULLBACK? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
+   "date": "2026-12-22",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "QQQ",
+   "direction": "long",
+   "kind": "call",
+   "entry": 668,
+   "stop": null,
+   "target": 672,
+   "horizon_days": null,
+   "quote": "if we hold 668, we could bounce for like 672 and possibly 675.",
+   "video_id": "J1EYuvEZuzg",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA STOCK TEPMORARY PULLBACK? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
+   "date": "2026-12-22",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "ES",
+   "direction": "short",
+   "kind": "call",
+   "entry": 7375,
+   "stop": null,
+   "target": 7350,
+   "horizon_days": null,
+   "quote": "On ES, we're watching um 7375. If that fails, we're looking for 7350",
+   "video_id": "J1EYuvEZuzg",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA STOCK TEPMORARY PULLBACK? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
+   "date": "2026-12-22",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "NQ",
+   "direction": "short",
+   "kind": "call",
+   "entry": null,
+   "stop": null,
+   "target": 27580,
+   "horizon_days": null,
+   "quote": "On NQ, we're looking for 27,715 to 27,580. Could be looking for a decline here and we'll see if buyers defend.",
+   "video_id": "J1EYuvEZuzg",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA STOCK TEPMORARY PULLBACK? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
+   "date": "2026-12-22",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "IWM",
+   "direction": "short",
+   "kind": "call",
+   "entry": 265.5,
+   "stop": null,
+   "target": 264,
+   "horizon_days": null,
+   "quote": "we're watching 265.8 to 265.5 flat. If that fails us, we could be looking for 264",
+   "video_id": "J1EYuvEZuzg",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA STOCK TEPMORARY PULLBACK? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
+   "date": "2026-12-22",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "NVDA",
+   "direction": "neutral",
+   "kind": "call",
+   "entry": 132.5,
+   "stop": null,
+   "target": null,
+   "horizon_days": null,
+   "quote": "Nvidia has 134 and 132.5 as a key support. We'll see if buyers defend around there.",
+   "video_id": "J1EYuvEZuzg",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA STOCK TEPMORARY PULLBACK? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
+   "date": "2026-12-22",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "AMD",
+   "direction": "long",
+   "kind": "call",
+   "entry": 471,
+   "stop": null,
+   "target": null,
+   "horizon_days": null,
+   "quote": "AMD has a big support at 471 to 468. If we hold this, we bounce. If not, we could be um falling more",
+   "video_id": "J1EYuvEZuzg",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA STOCK TEPMORARY PULLBACK? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
+   "date": "2026-12-22",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "AAPL",
+   "direction": "neutral",
+   "kind": "call",
+   "entry": 342,
+   "stop": null,
+   "target": null,
+   "horizon_days": null,
+   "quote": "Apple has 343 to 342. We'll see if that holds. If we could bounce off that",
+   "video_id": "J1EYuvEZuzg",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA STOCK TEPMORARY PULLBACK? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
+   "date": "2026-12-22",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "AMZN",
+   "direction": "long",
+   "kind": "call",
+   "entry": 270,
+   "stop": null,
+   "target": 272,
+   "horizon_days": null,
+   "quote": "above 270, we're looking for 272 on Amazon.",
+   "video_id": "J1EYuvEZuzg",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA STOCK TEPMORARY PULLBACK? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
+   "date": "2026-12-22",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "META",
+   "direction": "long",
+   "kind": "call",
+   "entry": 720,
+   "stop": null,
+   "target": null,
+   "horizon_days": null,
+   "quote": "But if we do hold 720, then we could be looking for a bounce on Meta.",
+   "video_id": "J1EYuvEZuzg",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA STOCK TEPMORARY PULLBACK? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
+   "date": "2026-12-22",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "GOOGL",
+   "direction": "long",
+   "kind": "call",
+   "entry": 284,
+   "stop": null,
+   "target": 288,
+   "horizon_days": null,
+   "quote": "If [snorts] Google holds 284, we're looking for a push for like 288.",
+   "video_id": "J1EYuvEZuzg",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA STOCK TEPMORARY PULLBACK? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
+   "date": "2026-12-22",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "MSFT",
+   "direction": "short",
+   "kind": "call",
+   "entry": 460,
+   "stop": null,
+   "target": 458,
+   "horizon_days": null,
+   "quote": "if Microsoft loses 460, we're looking for 458.",
+   "video_id": "J1EYuvEZuzg",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA STOCK TEPMORARY PULLBACK? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
+   "date": "2026-12-22",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "PLTR",
+   "direction": "neutral",
+   "kind": "call",
+   "entry": 199.7,
+   "stop": null,
+   "target": null,
+   "horizon_days": null,
+   "quote": "Palantir, we're watching 199.7. We're going to see if that holds. If not, we could keep on falling.",
+   "video_id": "J1EYuvEZuzg",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA STOCK TEPMORARY PULLBACK? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
+   "date": "2026-12-22",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "MU",
+   "direction": "short",
+   "kind": "call",
+   "entry": 750,
+   "stop": null,
+   "target": 730,
+   "horizon_days": null,
+   "quote": "MU has support at 750. If that fails us, 730s are possible.",
+   "video_id": "J1EYuvEZuzg",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA STOCK TEPMORARY PULLBACK? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
+   "date": "2026-12-22",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "MU",
+   "direction": "long",
+   "kind": "call",
+   "entry": 765,
+   "stop": null,
+   "target": null,
+   "horizon_days": null,
+   "quote": "We have to get back above 765 for a bigger bounce.",
+   "video_id": "J1EYuvEZuzg",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA STOCK TEPMORARY PULLBACK? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
+   "date": "2026-12-22",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "SPY",
+   "direction": "long",
+   "kind": "call",
+   "entry": 700,
+   "stop": null,
+   "target": null,
+   "horizon_days": 365,
+   "quote": "basically buying anything sub 700 with a long-term mindset of 12 to 24 months, in my opinion, is pretty much a really, really good outlook.",
+   "video_id": "T6tflPDlBtw",
+   "channel": "Traders Helping Traders",
+   "video_title": "SPY & QQQ Just Flipped Green for the First Time Since April (First Real Bottom Sign)",
+   "date": "2026-12-23",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "SPY",
+   "direction": "long",
+   "kind": "opinion",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "horizon_days": 120,
+   "quote": "That daily band needs to hold green and if it can, we're going to see a huge rally over the next 3 to 4 months right back to all-time highs.",
+   "video_id": "T6tflPDlBtw",
+   "channel": "Traders Helping Traders",
+   "video_title": "SPY & QQQ Just Flipped Green for the First Time Since April (First Real Bottom Sign)",
+   "date": "2026-12-23",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "QQQ",
+   "direction": "long",
+   "kind": "opinion",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "horizon_days": null,
+   "quote": "The Nasdaq is now green. We're waiting for the BX. This to me also looks like a bottom signal.",
+   "video_id": "T6tflPDlBtw",
+   "channel": "Traders Helping Traders",
+   "video_title": "SPY & QQQ Just Flipped Green for the First Time Since April (First Real Bottom Sign)",
+   "date": "2026-12-23",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "long",
+   "kind": "call",
+   "entry": 397.3,
+   "stop": null,
+   "target": 422.51,
+   "horizon_days": 5,
+   "quote": "Closing above 397 30 is a go long strategy to 422 51 within 3 to 5 days.",
+   "video_id": "US0xmYpLzeo",
+   "channel": "Wicked Stocks",
+   "video_title": "Tesla Stock Price Analysis | Top $TSLA Levels To Watch for December 23rd, 2026",
+   "date": "2026-12-22",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "short",
+   "kind": "call",
+   "entry": 422.51,
+   "stop": null,
+   "target": null,
+   "horizon_days": null,
+   "quote": "This offers solid sellable resistance, whether you're long liquidating a long position or playing the short side, you can do either at 422.51.",
+   "video_id": "US0xmYpLzeo",
+   "channel": "Wicked Stocks",
+   "video_title": "Tesla Stock Price Analysis | Top $TSLA Levels To Watch for December 23rd, 2026",
+   "date": "2026-12-22",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "short",
+   "kind": "call",
+   "entry": 367.51,
+   "stop": null,
+   "target": 348.83,
+   "horizon_days": 5,
+   "quote": "three to five day sell signal with a settlement below 36751.",
+   "video_id": "US0xmYpLzeo",
+   "channel": "Wicked Stocks",
+   "video_title": "Tesla Stock Price Analysis | Top $TSLA Levels To Watch for December 23rd, 2026",
+   "date": "2026-12-22",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "short",
+   "kind": "call",
+   "entry": 397.3,
+   "stop": null,
+   "target": 367.51,
+   "horizon_days": 5,
+   "quote": "Until then, we have this sort of three to five day two-sided framework where you could sell 9730 and buy 6751.",
+   "video_id": "US0xmYpLzeo",
+   "channel": "Wicked Stocks",
+   "video_title": "Tesla Stock Price Analysis | Top $TSLA Levels To Watch for December 23rd, 2026",
+   "date": "2026-12-22",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "long",
+   "kind": "call",
+   "entry": 367.51,
+   "stop": null,
+   "target": 397.3,
+   "horizon_days": 5,
+   "quote": "Until then, we have this sort of three to five day two-sided framework where you could sell 9730 and buy 6751.",
+   "video_id": "US0xmYpLzeo",
+   "channel": "Wicked Stocks",
+   "video_title": "Tesla Stock Price Analysis | Top $TSLA Levels To Watch for December 23rd, 2026",
+   "date": "2026-12-22",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "long",
+   "kind": "call",
+   "entry": 348.83,
+   "stop": null,
+   "target": 422.51,
+   "horizon_days": null,
+   "quote": "348.83 is a rising two-third speed line, actually captured the lows a couple of weeks ago quite well",
+   "video_id": "US0xmYpLzeo",
+   "channel": "Wicked Stocks",
+   "video_title": "Tesla Stock Price Analysis | Top $TSLA Levels To Watch for December 23rd, 2026",
+   "date": "2026-12-22",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "long",
+   "kind": "call",
+   "entry": 437.79,
+   "stop": null,
+   "target": 498.83,
+   "horizon_days": 60,
+   "quote": "It would be a settlement in the coming week, two, three, or four above 437 79 that would shift our focus more decisively into the bullish side",
+   "video_id": "US0xmYpLzeo",
+   "channel": "Wicked Stocks",
+   "video_title": "Tesla Stock Price Analysis | Top $TSLA Levels To Watch for December 23rd, 2026",
+   "date": "2026-12-22",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "short",
+   "kind": "call",
+   "entry": 349.25,
+   "stop": null,
+   "target": 268.09,
+   "horizon_days": 180,
+   "quote": "The real uh indicator uh for clearly anticipating 268.09 would be a settlement below this support level at 349 and a quarter.",
+   "video_id": "US0xmYpLzeo",
+   "channel": "Wicked Stocks",
+   "video_title": "Tesla Stock Price Analysis | Top $TSLA Levels To Watch for December 23rd, 2026",
+   "date": "2026-12-22",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "long",
+   "kind": "call",
+   "entry": 395,
+   "stop": 393,
+   "target": 400,
+   "horizon_days": 1,
+   "quote": "Above 395 is more bullish, and we could be looking for 398 to $400 very soon, maybe as soon as tomorrow. But if we don't hold 393, also be prepared for us to dip back down to like 390",
+   "video_id": "cIL-t-VgivQ",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA MAY PUMP TOMORROW? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
+   "date": "2026-12-24",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "long",
+   "kind": "opinion",
+   "entry": null,
+   "stop": null,
+   "target": 420,
+   "horizon_days": null,
+   "quote": "I think it's very bullish and there's potential to run for the 420 area possibly heading into January.",
+   "video_id": "cIL-t-VgivQ",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA MAY PUMP TOMORROW? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
+   "date": "2026-12-24",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "SPCX",
+   "direction": "long",
+   "kind": "call",
+   "entry": null,
+   "stop": 152.6,
+   "target": 159,
+   "horizon_days": null,
+   "quote": "I do not want to see SpaceX lose 152.6. We could retrace a bit for like 152.5, then we'll see if we bounce and continue to rally for 159.",
+   "video_id": "cIL-t-VgivQ",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA MAY PUMP TOMORROW? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
+   "date": "2026-12-24",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "SPY",
+   "direction": "long",
+   "kind": "call",
+   "entry": null,
+   "stop": 733,
+   "target": 740,
+   "horizon_days": null,
+   "quote": "we could keep on pushing closer to 738 to 740 if this trend continues.",
+   "video_id": "cIL-t-VgivQ",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA MAY PUMP TOMORROW? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
+   "date": "2026-12-24",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "QQQ",
+   "direction": "long",
+   "kind": "call",
+   "entry": null,
+   "stop": 675,
+   "target": 682,
+   "horizon_days": null,
+   "quote": "If we hold above 675 to 6 676, there's a chance we dip and then bounce and continue to push towards the 682 area.",
+   "video_id": "cIL-t-VgivQ",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA MAY PUMP TOMORROW? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
+   "date": "2026-12-24",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "IWM",
+   "direction": "long",
+   "kind": "call",
+   "entry": null,
+   "stop": null,
+   "target": 270,
+   "horizon_days": null,
+   "quote": "As long as the EMAs here hold, we could keep on pushing for 268 and 270 very soon.",
+   "video_id": "cIL-t-VgivQ",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA MAY PUMP TOMORROW? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
+   "date": "2026-12-24",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "NVDA",
+   "direction": "long",
+   "kind": "call",
+   "entry": 140,
+   "stop": null,
+   "target": 143.8,
+   "horizon_days": null,
+   "quote": "on Nvidia, I want to see if we could hold above 140. If so, we could be looking for an attempt for 142 then possibly 143.8",
+   "video_id": "cIL-t-VgivQ",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA MAY PUMP TOMORROW? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
+   "date": "2026-12-24",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "AMD",
+   "direction": "long",
+   "kind": "call",
+   "entry": 490,
+   "stop": null,
+   "target": 500,
+   "horizon_days": null,
+   "quote": "AMD looks more bullish. I do want to see us take out 490 first. If so, 495 and 500 are very possible.",
+   "video_id": "cIL-t-VgivQ",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA MAY PUMP TOMORROW? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
+   "date": "2026-12-24",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "AAPL",
+   "direction": "long",
+   "kind": "call",
+   "entry": 343,
+   "stop": 340,
+   "target": 345,
+   "horizon_days": null,
+   "quote": "as long as we're above 343. We could keep on going for 344 and then 345 for even more upside. As long as we don't lose 340, there is potential to continue.",
+   "video_id": "cIL-t-VgivQ",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA MAY PUMP TOMORROW? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
+   "date": "2026-12-24",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "AMZN",
+   "direction": "long",
+   "kind": "call",
+   "entry": null,
+   "stop": null,
+   "target": 275,
+   "horizon_days": null,
+   "quote": "On Amazon, we look more bullish, looking for a push back up towards the 274 to 275 area or above.",
+   "video_id": "cIL-t-VgivQ",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA MAY PUMP TOMORROW? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
+   "date": "2026-12-24",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "META",
+   "direction": "neutral",
+   "kind": "call",
+   "entry": null,
+   "stop": 723,
+   "target": 727,
+   "horizon_days": null,
+   "quote": "as long as you don't lose 723, we're going to be fine. We're in a consolidation.",
+   "video_id": "cIL-t-VgivQ",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA MAY PUMP TOMORROW? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
+   "date": "2026-12-24",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "GOOGL",
+   "direction": "neutral",
+   "kind": "call",
+   "entry": null,
+   "stop": null,
+   "target": 285,
+   "horizon_days": null,
+   "quote": "Same thing with Google, it might retest 288, turn back down to 285 and continue to consolidate.",
+   "video_id": "cIL-t-VgivQ",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA MAY PUMP TOMORROW? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
+   "date": "2026-12-24",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "MSFT",
+   "direction": "long",
+   "kind": "call",
+   "entry": 462,
+   "stop": null,
+   "target": 465,
+   "horizon_days": null,
+   "quote": "Microsoft looks more bullish. I want to see this hold above 462 to keep on pushing for 464 and 465.",
+   "video_id": "cIL-t-VgivQ",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA MAY PUMP TOMORROW? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
+   "date": "2026-12-24",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "ORCL",
+   "direction": "long",
+   "kind": "call",
+   "entry": 119.7,
+   "stop": null,
+   "target": null,
+   "horizon_days": null,
+   "quote": "Oracle needs to take out 119.7. If it does, it could keep on pushing.",
+   "video_id": "cIL-t-VgivQ",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA MAY PUMP TOMORROW? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
+   "date": "2026-12-24",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "NFLX",
+   "direction": "long",
+   "kind": "call",
+   "entry": null,
+   "stop": null,
+   "target": 66.5,
+   "horizon_days": null,
+   "quote": "Netflix is trying to break out looking for 65 plus and 66.5.",
+   "video_id": "cIL-t-VgivQ",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA MAY PUMP TOMORROW? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
+   "date": "2026-12-24",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "PLTR",
+   "direction": "long",
+   "kind": "call",
+   "entry": null,
+   "stop": null,
+   "target": 210,
+   "horizon_days": null,
+   "quote": "Palantir is on an uptrend. It might retest 205 before trying to break out higher for the 210s.",
+   "video_id": "cIL-t-VgivQ",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA MAY PUMP TOMORROW? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
+   "date": "2026-12-24",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "INTC",
+   "direction": "long",
+   "kind": "call",
+   "entry": null,
+   "stop": null,
+   "target": 60,
+   "horizon_days": null,
+   "quote": "Could dip here before trying to break out from what we have an inverse head and shoulders like pattern, which could favor a dip and a bounce and a continuation for 59 to 60.",
+   "video_id": "cIL-t-VgivQ",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA MAY PUMP TOMORROW? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
+   "date": "2026-12-24",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "MU",
+   "direction": "long",
+   "kind": "call",
+   "entry": 773.7,
+   "stop": 754,
+   "target": 780,
+   "horizon_days": null,
+   "quote": "I do not want to see us lose 754. Could consolidate here, but if we get above 773.7, we could be looking for 779 to 780",
+   "video_id": "cIL-t-VgivQ",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA MAY PUMP TOMORROW? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
+   "date": "2026-12-24",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "short",
+   "kind": "call",
+   "entry": 422.51,
+   "stop": null,
+   "target": null,
+   "horizon_days": null,
+   "quote": "This offers solid sellable resistance. Whether you're long liquidating a long position or playing the short side, you can do either at 42251",
+   "video_id": "eDaWk7GsBHM",
+   "channel": "Wicked Stocks",
+   "video_title": "#TSLA HOLDS KEY SUPPORT \u2014 IS $422 NEXT? #Tesla #daytrading",
+   "date": "2026-12-23",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "long",
+   "kind": "call",
+   "entry": 348.83,
+   "stop": null,
+   "target": 422.51,
+   "horizon_days": 35,
+   "quote": "in terms of the 3 to 5 week dynamic, the two-sided framework we find ourselves in is buying the upper 340s",
+   "video_id": "eDaWk7GsBHM",
+   "channel": "Wicked Stocks",
+   "video_title": "#TSLA HOLDS KEY SUPPORT \u2014 IS $422 NEXT? #Tesla #daytrading",
+   "date": "2026-12-23",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "long",
+   "kind": "call",
+   "entry": 397.3,
+   "stop": null,
+   "target": 422.51,
+   "horizon_days": 7,
+   "quote": "Closing above 39730 is a go long strategy to 42251 by the end of next week.",
+   "video_id": "eDaWk7GsBHM",
+   "channel": "Wicked Stocks",
+   "video_title": "#TSLA HOLDS KEY SUPPORT \u2014 IS $422 NEXT? #Tesla #daytrading",
+   "date": "2026-12-23",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "long",
+   "kind": "call",
+   "entry": 397.3,
+   "stop": null,
+   "target": 408.35,
+   "horizon_days": 1,
+   "quote": "pushing through 39730 today. 40835 is in reach.",
+   "video_id": "eDaWk7GsBHM",
+   "channel": "Wicked Stocks",
+   "video_title": "#TSLA HOLDS KEY SUPPORT \u2014 IS $422 NEXT? #Tesla #daytrading",
+   "date": "2026-12-23",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "long",
+   "kind": "call",
+   "entry": 437.79,
+   "stop": null,
+   "target": 498.83,
+   "horizon_days": 60,
+   "quote": "It would be a settlement in the coming week 2, three or four above 43779 that would shift our focus more decisively into the bullish side of the equation. then anticipating that all-time high of 49883",
+   "video_id": "eDaWk7GsBHM",
+   "channel": "Wicked Stocks",
+   "video_title": "#TSLA HOLDS KEY SUPPORT \u2014 IS $422 NEXT? #Tesla #daytrading",
+   "date": "2026-12-23",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "short",
+   "kind": "call",
+   "entry": 349.25,
+   "stop": null,
+   "target": 268.9,
+   "horizon_days": 180,
+   "quote": "The real indicator for clearly anticipating 2689 would be a settlement below this support level at 349 and a quarter.",
+   "video_id": "eDaWk7GsBHM",
+   "channel": "Wicked Stocks",
+   "video_title": "#TSLA HOLDS KEY SUPPORT \u2014 IS $422 NEXT? #Tesla #daytrading",
+   "date": "2026-12-23",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "short",
+   "kind": "call",
+   "entry": 382.29,
+   "stop": null,
+   "target": 367.51,
+   "horizon_days": 1,
+   "quote": "if we do happen to break or open below 38229 36751 is in play today",
+   "video_id": "eDaWk7GsBHM",
+   "channel": "Wicked Stocks",
+   "video_title": "#TSLA HOLDS KEY SUPPORT \u2014 IS $422 NEXT? #Tesla #daytrading",
+   "date": "2026-12-23",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "long",
+   "kind": "call",
+   "entry": null,
+   "stop": 382,
+   "target": 395,
+   "horizon_days": null,
+   "quote": "We're still bullish overall. As long as we don't end up losing like 382, I think we're going to be just fine.",
+   "video_id": "hAjCs8qF47U",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA HUGE PCE REACTION! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
+   "date": "2026-12-23",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "SPCX",
+   "direction": "long",
+   "kind": "call",
+   "entry": null,
+   "stop": 151.7,
+   "target": 155.5,
+   "horizon_days": null,
+   "quote": "SpaceX is holding up nicely as long as we're above 151.7. As long as we don't lose this, we could continue to push for 154 and basically 155.5.",
+   "video_id": "hAjCs8qF47U",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA HUGE PCE REACTION! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
+   "date": "2026-12-23",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "SPY",
+   "direction": "short",
+   "kind": "call",
+   "entry": null,
+   "stop": null,
+   "target": 725.8,
+   "horizon_days": null,
+   "quote": "So be prepared for 728.2, 727, 720 um 725.8 for example is possible.",
+   "video_id": "hAjCs8qF47U",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA HUGE PCE REACTION! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
+   "date": "2026-12-23",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "QQQ",
+   "direction": "short",
+   "kind": "call",
+   "entry": null,
+   "stop": null,
+   "target": 663.6,
+   "horizon_days": null,
+   "quote": "The triple Q could retest 666. If that fails us, 665, 663.6 and beyond are all possible.",
+   "video_id": "hAjCs8qF47U",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA HUGE PCE REACTION! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
+   "date": "2026-12-23",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "IWM",
+   "direction": "short",
+   "kind": "call",
+   "entry": null,
+   "stop": null,
+   "target": 262,
+   "horizon_days": null,
+   "quote": "On the IWM, we could be looking for a retest of 265.5 and possibly 262.",
+   "video_id": "hAjCs8qF47U",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA HUGE PCE REACTION! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
+   "date": "2026-12-23",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "NVDA",
+   "direction": "neutral",
+   "kind": "call",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "horizon_days": null,
+   "quote": "Nvidia might retest 132.5 and we'll see if we bounce or not. If we take out 135.76, we're looking for a push.",
+   "video_id": "hAjCs8qF47U",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA HUGE PCE REACTION! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
+   "date": "2026-12-23",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "AMD",
+   "direction": "short",
+   "kind": "call",
+   "entry": null,
+   "stop": null,
+   "target": 468,
+   "horizon_days": null,
+   "quote": "AMD may also be um coming back down towards 468.",
+   "video_id": "hAjCs8qF47U",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA HUGE PCE REACTION! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
+   "date": "2026-12-23",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "AAPL",
+   "direction": "long",
+   "kind": "call",
+   "entry": 343,
+   "stop": null,
+   "target": null,
+   "horizon_days": null,
+   "quote": "Apple looks a little bit more bullish. I do want to see Apple take out 343 to keep going.",
+   "video_id": "hAjCs8qF47U",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA HUGE PCE REACTION! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
+   "date": "2026-12-23",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "AMZN",
+   "direction": "long",
+   "kind": "call",
+   "entry": 272,
+   "stop": null,
+   "target": 275,
+   "horizon_days": null,
+   "quote": "Amazon is consolidating. We'll see if this could take out um 272 to keep on pushing for 275.",
+   "video_id": "hAjCs8qF47U",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA HUGE PCE REACTION! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
+   "date": "2026-12-23",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "META",
+   "direction": "long",
+   "kind": "call",
+   "entry": 737,
+   "stop": null,
+   "target": 740,
+   "horizon_days": null,
+   "quote": "Meta has to take out 737 to push for 740.",
+   "video_id": "hAjCs8qF47U",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA HUGE PCE REACTION! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
+   "date": "2026-12-23",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "GOOGL",
+   "direction": "short",
+   "kind": "call",
+   "entry": null,
+   "stop": null,
+   "target": 282.5,
+   "horizon_days": null,
+   "quote": "Google is retracing towards 284 and 282.5",
+   "video_id": "hAjCs8qF47U",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA HUGE PCE REACTION! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
+   "date": "2026-12-23",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "MSFT",
+   "direction": "short",
+   "kind": "call",
+   "entry": null,
+   "stop": null,
+   "target": 455,
+   "horizon_days": null,
+   "quote": "Microsoft is looking for a dip back down towards 455 so keep that in mind.",
+   "video_id": "hAjCs8qF47U",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA HUGE PCE REACTION! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
+   "date": "2026-12-23",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "MU",
+   "direction": "short",
+   "kind": "call",
+   "entry": null,
+   "stop": null,
+   "target": 460,
+   "horizon_days": null,
+   "quote": "MU is looking for a dip back down to 460 and then possibly even the low 450s",
+   "video_id": "hAjCs8qF47U",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA HUGE PCE REACTION! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
+   "date": "2026-12-23",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "long",
+   "kind": "call",
+   "entry": 393,
+   "stop": 385,
+   "target": 400,
+   "horizon_days": 7,
+   "quote": "I do want to see Tesla take out the 393s. Above that, we could easily push for 395, 398 and 400 plus if we keep on running.",
+   "video_id": "i6R27pzNo-w",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA STOCK HUGE MOVE TOMORROW! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
+   "date": "2026-12-23",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "SPCX",
+   "direction": "long",
+   "kind": "call",
+   "entry": 151.5,
+   "stop": null,
+   "target": 154.5,
+   "horizon_days": null,
+   "quote": "If it holds up above 151.5, this could also keep on climbing for 154.5 to 155 and possibly even 156.8.",
+   "video_id": "i6R27pzNo-w",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA STOCK HUGE MOVE TOMORROW! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
+   "date": "2026-12-23",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "SPY",
+   "direction": "long",
+   "kind": "call",
+   "entry": 728,
+   "stop": 724,
+   "target": 730,
+   "horizon_days": null,
+   "quote": "The bullish case is hold above 728, then we could be running for 730 to 731.5",
+   "video_id": "i6R27pzNo-w",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA STOCK HUGE MOVE TOMORROW! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
+   "date": "2026-12-23",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "QQQ",
+   "direction": "long",
+   "kind": "call",
+   "entry": 672,
+   "stop": 663.5,
+   "target": 675,
+   "horizon_days": null,
+   "quote": "If we take out 672, we could be looking for 675 and possibly a pump to the 680s.",
+   "video_id": "i6R27pzNo-w",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA STOCK HUGE MOVE TOMORROW! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
+   "date": "2026-12-23",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "IWM",
+   "direction": "long",
+   "kind": "call",
+   "entry": 266.5,
+   "stop": 265,
+   "target": 267.5,
+   "horizon_days": null,
+   "quote": "If we take out this resistance, especially around that 266.5 area, we could keep on going for like 267.5.",
+   "video_id": "i6R27pzNo-w",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA STOCK HUGE MOVE TOMORROW! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
+   "date": "2026-12-23",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "NVDA",
+   "direction": "long",
+   "kind": "call",
+   "entry": 136.8,
+   "stop": 134,
+   "target": 138,
+   "horizon_days": null,
+   "quote": "I do want to see Nvidia take out 136.8 to push for 138. Above 138, I will uh lean more bullish. Lose 134, I'm going to be turning more bearish",
+   "video_id": "i6R27pzNo-w",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA STOCK HUGE MOVE TOMORROW! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
+   "date": "2026-12-23",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "AMD",
+   "direction": "long",
+   "kind": "call",
+   "entry": 484.8,
+   "stop": 468,
+   "target": 490,
+   "horizon_days": null,
+   "quote": "AMD looks like it wants to push for 484.8. If that breaks, we're looking for 490.",
+   "video_id": "i6R27pzNo-w",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA STOCK HUGE MOVE TOMORROW! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
+   "date": "2026-12-23",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "AAPL",
+   "direction": "long",
+   "kind": "call",
+   "entry": 340,
+   "stop": null,
+   "target": 350,
+   "horizon_days": null,
+   "quote": "We're going to see if 340 holds. If not, 338 is possible.",
+   "video_id": "i6R27pzNo-w",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA STOCK HUGE MOVE TOMORROW! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
+   "date": "2026-12-23",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "AMZN",
+   "direction": "long",
+   "kind": "call",
+   "entry": 272.5,
+   "stop": 272,
+   "target": 275,
+   "horizon_days": null,
+   "quote": "Amazon looks more bullish. I want to see if we hold above 272.5. If so, 275 is possible. If we lose 272, we could be dipping to 270.",
+   "video_id": "i6R27pzNo-w",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA STOCK HUGE MOVE TOMORROW! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
+   "date": "2026-12-23",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "META",
+   "direction": "long",
+   "kind": "call",
+   "entry": 736,
+   "stop": null,
+   "target": null,
+   "horizon_days": null,
+   "quote": "Meta has a resistance right here at 736. If we break this, we run. If not, we could be returning to 725.",
+   "video_id": "i6R27pzNo-w",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA STOCK HUGE MOVE TOMORROW! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
+   "date": "2026-12-23",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "GOOGL",
+   "direction": "long",
+   "kind": "call",
+   "entry": 288,
+   "stop": 285,
+   "target": 290,
+   "horizon_days": null,
+   "quote": "Google looks more bullish. If we take out 288, we're looking for a push back up to the 290s.",
+   "video_id": "i6R27pzNo-w",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA STOCK HUGE MOVE TOMORROW! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
+   "date": "2026-12-23",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "MSFT",
+   "direction": "long",
+   "kind": "call",
+   "entry": 462,
+   "stop": 456,
+   "target": null,
+   "horizon_days": null,
+   "quote": "if we end up losing 456, we're looking for a dip back down to 453.5. If we take out 462, we're looking for a push higher",
+   "video_id": "i6R27pzNo-w",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA STOCK HUGE MOVE TOMORROW! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
+   "date": "2026-12-23",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "ORCL",
+   "direction": "long",
+   "kind": "call",
+   "entry": null,
+   "stop": null,
+   "target": 120,
+   "horizon_days": null,
+   "quote": "Oracle's looking for a a push as well towards the 120 area",
+   "video_id": "i6R27pzNo-w",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA STOCK HUGE MOVE TOMORROW! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
+   "date": "2026-12-23",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "NFLX",
+   "direction": "short",
+   "kind": "call",
+   "entry": 62.9,
+   "stop": null,
+   "target": 62.5,
+   "horizon_days": null,
+   "quote": "Netflix is showing some weakness. If we don't hold 62.9, we could be looking for a dip to 62.5.",
+   "video_id": "i6R27pzNo-w",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA STOCK HUGE MOVE TOMORROW! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
+   "date": "2026-12-23",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "PLTR",
+   "direction": "long",
+   "kind": "call",
+   "entry": null,
+   "stop": null,
+   "target": 208,
+   "horizon_days": null,
+   "quote": "Palantir is looking for like it wants to push to 208 to 10.",
+   "video_id": "i6R27pzNo-w",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA STOCK HUGE MOVE TOMORROW! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
+   "date": "2026-12-23",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "INTC",
+   "direction": "long",
+   "kind": "call",
+   "entry": 57.1,
+   "stop": null,
+   "target": 57.8,
+   "horizon_days": null,
+   "quote": "Intel needs to hold above 57.1 to push back up towards 57.8",
+   "video_id": "i6R27pzNo-w",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA STOCK HUGE MOVE TOMORROW! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
+   "date": "2026-12-23",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "MU",
+   "direction": "long",
+   "kind": "call",
+   "entry": 790,
+   "stop": 765,
+   "target": 800,
+   "horizon_days": null,
+   "quote": "MU is looking for 788 and 790. If that holds, we could be looking for the 800s very soon. Losing 765 tends to be more bearish",
+   "video_id": "i6R27pzNo-w",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA STOCK HUGE MOVE TOMORROW! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
+   "date": "2026-12-23",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "IONQ",
+   "direction": "exit",
+   "kind": "call",
+   "entry": 28.91,
+   "stop": null,
+   "target": null,
+   "horizon_days": null,
+   "quote": "You can see I entered at 2891, sold at 3484.",
+   "video_id": "qctB7XvBd8E",
+   "channel": "Traders Helping Traders",
+   "video_title": "10 Real Swing Trades Reviewed (Winners & Losers Using 1 Exact Setup)",
+   "date": "2026-12-22",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "RKLB",
+   "direction": "exit",
+   "kind": "call",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "horizon_days": null,
+   "quote": "Rocket Lab. This is one I just closed today, actually, this morning. This is a winner right here.",
+   "video_id": "qctB7XvBd8E",
+   "channel": "Traders Helping Traders",
+   "video_title": "10 Real Swing Trades Reviewed (Winners & Losers Using 1 Exact Setup)",
+   "date": "2026-12-22",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TTWO",
+   "direction": "short",
+   "kind": "opinion",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "horizon_days": null,
+   "quote": "Now Take-Two looks like it's probably going to push into this band and then plunge its way out.",
+   "video_id": "qctB7XvBd8E",
+   "channel": "Traders Helping Traders",
+   "video_title": "10 Real Swing Trades Reviewed (Winners & Losers Using 1 Exact Setup)",
+   "date": "2026-12-22",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "long",
+   "kind": "call",
+   "entry": 395,
+   "stop": 393,
+   "target": 400,
+   "horizon_days": null,
+   "quote": "I want to see Tesla accept 395 first for confirmation. If we do that, we could easily just keep on continuing to run.",
+   "video_id": "snrhEVYzFvw",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA 227,525 EU SALES! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
+   "date": "2026-12-23",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "SPY",
+   "direction": "long",
+   "kind": "call",
+   "entry": 731.5,
+   "stop": null,
+   "target": 735,
+   "horizon_days": null,
+   "quote": "We're watching 731.5. If we take this out, we could keep on going as well. 732 is possible, followed by the highs we saw on Monday.",
+   "video_id": "snrhEVYzFvw",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA 227,525 EU SALES! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
+   "date": "2026-12-23",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "QQQ",
+   "direction": "long",
+   "kind": "call",
+   "entry": null,
+   "stop": 672,
+   "target": 678,
+   "horizon_days": null,
+   "quote": "as long as we could hold above 672, we're looking like we want to see 674.5 to 675. Above that, we could see 676 and 678.",
+   "video_id": "snrhEVYzFvw",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA 227,525 EU SALES! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
+   "date": "2026-12-23",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "IWM",
+   "direction": "long",
+   "kind": "call",
+   "entry": 266.25,
+   "stop": null,
+   "target": null,
+   "horizon_days": null,
+   "quote": "we're going to be looking to see if this could take out res- resistance at 266.25. If we do, we could keep on running.",
+   "video_id": "snrhEVYzFvw",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA 227,525 EU SALES! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
+   "date": "2026-12-23",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "SPCX",
+   "direction": "long",
+   "kind": "call",
+   "entry": 160,
+   "stop": null,
+   "target": 165,
+   "horizon_days": null,
+   "quote": "SpaceX got a breakout, looking for 160 is a tough resistance. We got to take that out or very close to that 160 area to keep on running for 162.",
+   "video_id": "snrhEVYzFvw",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA 227,525 EU SALES! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
+   "date": "2026-12-23",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "NVDA",
+   "direction": "long",
+   "kind": "call",
+   "entry": null,
+   "stop": 138,
+   "target": 141.6,
+   "horizon_days": null,
+   "quote": "we could attempt to continue to push to 141.64, 140 to 141.6. As long as we don't lose 138, we look more bullish.",
+   "video_id": "snrhEVYzFvw",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA 227,525 EU SALES! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
+   "date": "2026-12-23",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "AMD",
+   "direction": "long",
+   "kind": "call",
+   "entry": 480,
+   "stop": null,
+   "target": 485,
+   "horizon_days": null,
+   "quote": "On AMD, we're going to be watching the 480 area. If that breaks, we have 485 likely coming.",
+   "video_id": "snrhEVYzFvw",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA 227,525 EU SALES! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
+   "date": "2026-12-23",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "AAPL",
+   "direction": "long",
+   "kind": "call",
+   "entry": 342.9,
+   "stop": null,
+   "target": 344,
+   "horizon_days": null,
+   "quote": "we're going to be watching this 342.9 area. If that breaks, we could be looking for an attempt to get back up towards 343.8 to 344.",
+   "video_id": "snrhEVYzFvw",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA 227,525 EU SALES! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
+   "date": "2026-12-23",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "AMZN",
+   "direction": "long",
+   "kind": "call",
+   "entry": null,
+   "stop": null,
+   "target": 272.5,
+   "horizon_days": null,
+   "quote": "On Amazon, we look more bullish as long as we hold our key support. We're looking for that 272.5 area or above.",
+   "video_id": "snrhEVYzFvw",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA 227,525 EU SALES! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
+   "date": "2026-12-23",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "META",
+   "direction": "long",
+   "kind": "call",
+   "entry": null,
+   "stop": null,
+   "target": 737,
+   "horizon_days": null,
+   "quote": "As long as we hold our 20 EMA, we could keep on pushing towards um 734 and then 737.",
+   "video_id": "snrhEVYzFvw",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA 227,525 EU SALES! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
+   "date": "2026-12-23",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "GOOGL",
+   "direction": "long",
+   "kind": "call",
+   "entry": null,
+   "stop": 284,
+   "target": 287.25,
+   "horizon_days": null,
+   "quote": "we're going to see if we could hold above this 284 area. As long as that holds, we're looking for 285 and then 287.25.",
+   "video_id": "snrhEVYzFvw",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA 227,525 EU SALES! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
+   "date": "2026-12-23",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "MSFT",
+   "direction": "long",
+   "kind": "call",
+   "entry": null,
+   "stop": null,
+   "target": 460,
+   "horizon_days": null,
+   "quote": "On Microsoft, we're going to see if we hold above these EMAs. As long as they hold, we could be looking for the 460s very soon.",
+   "video_id": "snrhEVYzFvw",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA 227,525 EU SALES! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
+   "date": "2026-12-23",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "ORCL",
+   "direction": "long",
+   "kind": "call",
+   "entry": null,
+   "stop": 118,
+   "target": 120,
+   "horizon_days": null,
+   "quote": "Oracle needs to hold above 118. As long as that holds, we're looking for the 120s.",
+   "video_id": "snrhEVYzFvw",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA 227,525 EU SALES! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
+   "date": "2026-12-23",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "PLTR",
+   "direction": "long",
+   "kind": "call",
+   "entry": null,
+   "stop": null,
+   "target": 210,
+   "horizon_days": null,
+   "quote": "As long as they hold up, we could continue to uptrend looking for a push towards the 210s.",
+   "video_id": "snrhEVYzFvw",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA 227,525 EU SALES! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
+   "date": "2026-12-23",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "MU",
+   "direction": "long",
+   "kind": "call",
+   "entry": 773.8,
+   "stop": null,
+   "target": null,
+   "horizon_days": null,
+   "quote": "MU is holding up well. I want to see if we get back above 773.8.",
+   "video_id": "snrhEVYzFvw",
+   "channel": "Rey Jay's Trades",
+   "video_title": "\ud83d\udea8 TESLA 227,525 EU SALES! TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
+   "date": "2026-12-23",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "short",
+   "kind": "call",
+   "entry": 382.29,
+   "stop": null,
+   "target": 367.51,
+   "horizon_days": 1,
+   "quote": "if we close today below 382 29, we should tomorrow test 367 51.",
+   "video_id": "xZFf6AAcT2g",
+   "channel": "Wicked Stocks",
+   "video_title": "#TSLA FAILED BREAKOUT PUTS $367 BACK IN PLAY #Tesla #daytrading",
+   "date": "2026-12-22",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "short",
+   "kind": "call",
+   "entry": 367.51,
+   "stop": null,
+   "target": 348.33,
+   "horizon_days": null,
+   "quote": "It would be a settlement below 367 51 that would then signal a retest within several days of the 348 33 348 23 region",
+   "video_id": "xZFf6AAcT2g",
+   "channel": "Wicked Stocks",
+   "video_title": "#TSLA FAILED BREAKOUT PUTS $367 BACK IN PLAY #Tesla #daytrading",
+   "date": "2026-12-22",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "short",
+   "kind": "call",
+   "entry": 348.33,
+   "stop": null,
+   "target": 297.38,
+   "horizon_days": 21,
+   "quote": "If we close below 348 33 over the next week or two, we then expect 297 38 the July low within about two to three weeks.",
+   "video_id": "xZFf6AAcT2g",
+   "channel": "Wicked Stocks",
+   "video_title": "#TSLA FAILED BREAKOUT PUTS $367 BACK IN PLAY #Tesla #daytrading",
+   "date": "2026-12-22",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "long",
+   "kind": "call",
+   "entry": 397.3,
+   "stop": null,
+   "target": 422.51,
+   "horizon_days": 5,
+   "quote": "closing today above 397 30, especially after that little reversal that played out on Monday",
+   "video_id": "xZFf6AAcT2g",
+   "channel": "Wicked Stocks",
+   "video_title": "#TSLA FAILED BREAKOUT PUTS $367 BACK IN PLAY #Tesla #daytrading",
+   "date": "2026-12-22",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "long",
+   "kind": "call",
+   "entry": 437.79,
+   "stop": null,
+   "target": 498.83,
+   "horizon_days": 60,
+   "quote": "So go long, stay long with a weekly settlement above 437.79.",
+   "video_id": "xZFf6AAcT2g",
+   "channel": "Wicked Stocks",
+   "video_title": "#TSLA FAILED BREAKOUT PUTS $367 BACK IN PLAY #Tesla #daytrading",
+   "date": "2026-12-22",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "short",
+   "kind": "call",
+   "entry": 422.51,
+   "stop": 437.79,
+   "target": null,
+   "horizon_days": null,
+   "quote": "Until then, you can aggressively sell the low 420s to upper 430s on a mid and even longer term basis.",
+   "video_id": "xZFf6AAcT2g",
+   "channel": "Wicked Stocks",
+   "video_title": "#TSLA FAILED BREAKOUT PUTS $367 BACK IN PLAY #Tesla #daytrading",
+   "date": "2026-12-22",
+   "affiliated": false,
+   "outcomes": {}
+  },
+  {
+   "ticker": "TSLA",
+   "direction": "short",
+   "kind": "call",
+   "entry": 349.25,
+   "stop": null,
+   "target": null,
+   "horizon_days": null,
+   "quote": "Any settlement on a weekly basis below 349.25 is an aggressive southbound pivot as we move into later Q1.",
+   "video_id": "xZFf6AAcT2g",
+   "channel": "Wicked Stocks",
+   "video_title": "#TSLA FAILED BREAKOUT PUTS $367 BACK IN PLAY #Tesla #daytrading",
+   "date": "2026-12-22",
    "affiliated": false,
    "outcomes": {}
   }
