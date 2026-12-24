@@ -7,9 +7,33 @@
 <description>Narrated daily YouTube channel digests and CNBC Halftime Report summaries, generated automatically.</description>
 <itunes:author>trading-suite automations</itunes:author>
 <item>
+<title>YouTube digest — 2026-12-24</title>
+<enclosure url="https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/youtube/2026-12-24.mp3" length="966096" type="audio/mpeg"/>
+<guid isPermaLink="false">https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/youtube/2026-12-24.mp3</guid>
+<pubDate>Thu, 24 Dec 2026 07:00:00 +0000</pubDate>
+</item>
+<item>
+<title>YouTube digest — 2026-12-23</title>
+<enclosure url="https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/youtube/2026-12-23.mp3" length="0" type="audio/mpeg"/>
+<guid isPermaLink="false">https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/youtube/2026-12-23.mp3</guid>
+<pubDate>Wed, 23 Dec 2026 07:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Halftime Report — 2026-12-23</title>
+<enclosure url="https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/halftime/2026-12-23.mp3" length="1626768" type="audio/mpeg"/>
+<guid isPermaLink="false">https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/halftime/2026-12-23.mp3</guid>
+<pubDate>Wed, 23 Dec 2026 07:00:00 +0000</pubDate>
+</item>
+<item>
 <title>YouTube digest — 2026-12-22</title>
 <enclosure url="https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/youtube/2026-12-22.mp3" length="1177632" type="audio/mpeg"/>
 <guid isPermaLink="false">https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/youtube/2026-12-22.mp3</guid>
+<pubDate>Tue, 22 Dec 2026 07:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Halftime Report — 2026-12-22</title>
+<enclosure url="https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/halftime/2026-12-22.mp3" length="0" type="audio/mpeg"/>
+<guid isPermaLink="false">https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/halftime/2026-12-22.mp3</guid>
 <pubDate>Tue, 22 Dec 2026 07:00:00 +0000</pubDate>
 </item>
 <item>
@@ -245,30 +269,6 @@
 <enclosure url="https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/halftime/2026-11-25.mp3" length="2834928" type="audio/mpeg"/>
 <guid isPermaLink="false">https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/halftime/2026-11-25.mp3</guid>
 <pubDate>Wed, 25 Nov 2026 07:00:00 +0000</pubDate>
-</item>
-<item>
-<title>YouTube digest — 2026-11-24</title>
-<enclosure url="https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/youtube/2026-11-24.mp3" length="7116768" type="audio/mpeg"/>
-<guid isPermaLink="false">https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/youtube/2026-11-24.mp3</guid>
-<pubDate>Tue, 24 Nov 2026 07:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Halftime Report — 2026-11-24</title>
-<enclosure url="https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/halftime/2026-11-24.mp3" length="3229056" type="audio/mpeg"/>
-<guid isPermaLink="false">https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/halftime/2026-11-24.mp3</guid>
-<pubDate>Tue, 24 Nov 2026 07:00:00 +0000</pubDate>
-</item>
-<item>
-<title>YouTube digest — 2026-11-23</title>
-<enclosure url="https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/youtube/2026-11-23.mp3" length="3404016" type="audio/mpeg"/>
-<guid isPermaLink="false">https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/youtube/2026-11-23.mp3</guid>
-<pubDate>Mon, 23 Nov 2026 07:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Halftime Report — 2026-11-23</title>
-<enclosure url="https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/halftime/2026-11-23.mp3" length="2169504" type="audio/mpeg"/>
-<guid isPermaLink="false">https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/halftime/2026-11-23.mp3</guid>
-<pubDate>Mon, 23 Nov 2026 07:00:00 +0000</pubDate>
 </item>
 </channel>
 </rss>
