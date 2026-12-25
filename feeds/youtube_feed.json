@@ -1,6 +1,6 @@
 {
-"fetched_at": "2026-12-24T09:11:03.298720+00:00",
-"written_at": "2026-12-24T09:11:03.298720+00:00",
+"fetched_at": "2026-12-25T02:10:04.652083+00:00",
+"written_at": "2026-12-25T02:10:04.652083+00:00",
 "channels": {
 "Brighter with Herbert": [
 {
@@ -834,48 +834,48 @@
 "meta": {
 "Brighter with Herbert": {
 "last_ok": "2026-12-24T09:11:03.298720+00:00",
-"consecutive_errors": 0,
-"last_error": null
+"consecutive_errors": 1,
+"last_error": "HTTP 503"
 },
 "Matt Pocius on Tesla Stock & Money": {
 "last_ok": "2026-12-24T09:11:03.298720+00:00",
-"consecutive_errors": 0,
-"last_error": null
+"consecutive_errors": 1,
+"last_error": "HTTP 503"
 },
 "Fundstrat": {
 "last_ok": "2026-12-24T09:11:03.298720+00:00",
-"consecutive_errors": 0,
-"last_error": null
+"consecutive_errors": 1,
+"last_error": "HTTP 503"
 },
 "Fundstrat Capital": {
-"last_ok": "2026-12-24T09:11:03.298720+00:00",
+"last_ok": "2026-12-25T02:10:04.652083+00:00",
 "consecutive_errors": 0,
 "last_error": null
 },
 "Mr. FIRED Up Wealth": {
 "last_ok": "2026-12-24T09:11:03.298720+00:00",
-"consecutive_errors": 0,
-"last_error": null
+"consecutive_errors": 1,
+"last_error": "HTTP 503"
 },
 "Kaspa Silver": {
-"last_ok": "2026-12-24T09:11:03.298720+00:00",
+"last_ok": "2026-12-25T02:10:04.652083+00:00",
 "consecutive_errors": 0,
 "last_error": null
 },
 "Wicked Stocks": {
 "last_ok": "2026-12-24T09:11:03.298720+00:00",
-"consecutive_errors": 0,
-"last_error": null
+"consecutive_errors": 1,
+"last_error": "HTTP 503"
 },
 "Traders Helping Traders": {
 "last_ok": "2026-12-24T09:11:03.298720+00:00",
-"consecutive_errors": 0,
-"last_error": null
+"consecutive_errors": 1,
+"last_error": "HTTP 503"
 },
 "Rey Jay's Trades": {
 "last_ok": "2026-12-24T09:11:03.298720+00:00",
-"consecutive_errors": 0,
-"last_error": null
+"consecutive_errors": 1,
+"last_error": "HTTP 503"
 }
 }
 }
