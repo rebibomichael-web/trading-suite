@@ -26,7 +26,8 @@ from rec.rec_extract import parse_llm_json, source_numbers
 from x_posts import escape_for_issue
 
 V2_MARKER = "<!-- digest:v2 -->"
-LABELS = ("Setup", "Thesis", "Next catalyst", "Counterweight")
+LABELS = ("Setup", "Thesis", "Next catalyst")
+INDEX_WORDS = 35                     # a longer index paragraph is asked for again
 INDEX_TITLE = "SPY / QQQ"
 REPO = os.environ.get("GITHUB_REPOSITORY", "rebibomichael-web/trading-suite")
 
@@ -48,9 +49,10 @@ RULES
    that decide it, from the source with the most precise levels), "Thesis" (why it moves or
    is stuck; another source's looser price view goes here), "Next catalyst" (the next dated
    event and what each side expects). Leave out a label nobody supports.
-2. index: everything about SPY, QQQ, the S&P 500, the Nasdaq or the broad market. Labels:
-   "Setup" (trigger, hedge, buy zone), "Counterweight" (another source's opposing view),
-   each AT MOST ONCE. null if none.
+2. index: SPY, QQQ, the S&P 500, the Nasdaq or the broad market in ONE "Setup" bullet of one
+   or two short plain sentences, UNDER 30 WORDS in all: which way it leans, the one level
+   that keeps it going and the one level that breaks it. SPY first, QQQ only if there is
+   room. Leave the other levels out, everywhere. null if none.
 3. stories: every other ticker or theme, one entry each, one or two short sentences. A
    ticker with no stated price levels goes here, never in tickers. Under 45 words.
 4. EACH FACT ONCE in the whole brief. Do not repeat a number with its claim in a second
@@ -136,7 +138,7 @@ def normalize_plan(raw, items):
             tickers.append({"ticker": L.symbol_of(t["ticker"]),
                             "state": state(t), "bullets": bullets(t)})
     idx = raw.get("index")
-    idx = {"state": state(idx), "bullets": bullets(idx)} if isinstance(idx, dict) else None
+    idx = {"state": state(idx), "bullets": bullets(idx)[:1]} if isinstance(idx, dict) else None
     stories = [dict(s) for s in raw.get("stories") or []
                if isinstance(s, dict) and s.get("name") and s.get("text")
                and source_item(items, s.get("source"))]
@@ -171,17 +173,24 @@ def plan_problems(plan, items):
     return repeats, invented
 
 
+def index_words(plan):
+    return sum(len(b["text"].split()) for b in (plan["index"] or {"bullets": []})["bullets"])
+
+
 def assemble(items, ask):
     """Ticker-grouped prose. One retry when a fact repeats or a number is not in
     the summaries; after that an entry with an unsupported number is dropped."""
     body = material(items)
     plan = normalize_plan(parse_llm_json(ask(ASSEMBLE_PROMPT, body)), items)
     repeats, invented = plan_problems(plan, items)
-    if repeats or invented:
+    if repeats or invented or index_words(plan) > INDEX_WORDS:
         notes = [f"- {n:g} appears in both: \"{a}\" AND \"{b}\". Keep it in one."
                  for n, a, b in repeats]
         notes += [f"- {nums} not in the cited source: \"{e['text']}\"" for e, nums in invented]
-        log(f"assembly retry: {len(repeats)} repeated, {len(invented)} unsupported")
+        if index_words(plan) > INDEX_WORDS:
+            notes.append(f"- the index text has {index_words(plan)} words. Cut it to under 30.")
+        log(f"assembly retry: {len(repeats)} repeated, {len(invented)} unsupported, "
+            f"{index_words(plan)} words on the index")
         try:
             again = normalize_plan(parse_llm_json(ask(
                 ASSEMBLE_PROMPT + "\nYour previous answer was:\n" + json.dumps(plan)
@@ -235,6 +244,12 @@ def render_bullets(bullets, items):
     return "\n".join(
         f"- **{b['label']}:** {clean(b['text'])} `{who(source_item(items, b['source']))}`"
         for b in bullets)
+
+
+def render_index(bullets, items):
+    """The index view as one plain paragraph: no label, no levels table."""
+    b = bullets[0]
+    return f"{clean(b['text'])} `{who(source_item(items, b['source']))}`"
 
 
 def chart_image(ticker, path):
@@ -365,8 +380,7 @@ def build(items, ask, day, health, x_unavailable=False, store=C.STORE, root=".",
         parts += [heading(ticker, ""), safe("chart", lambda: chart(ticker))]
     if plan["index"]:
         parts += [heading(INDEX_TITLE, plan["index"]["state"]),
-                  render_bullets(plan["index"]["bullets"], items),
-                  safe("levels table", lambda: L.render_index_table(need(levels), clean))]
+                  render_index(plan["index"]["bullets"], items)]
     # the calls table is not shown until stage 2 fixes its extractor; every call is still
     # stored above
     if plan["stories"]:

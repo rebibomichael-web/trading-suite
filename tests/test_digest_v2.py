@@ -227,15 +227,22 @@ def test_guard_rejects_malformed_entries():
     assert guard(lv("TSLA", "moon", 376.79))[0] == []
 
 
-def test_index_table():
-    md = build(levels={"levels": [
-        lv("QQQ", "resistance", 660, "S2", note="hold two sessions"),
-        lv("S&P 500", "support", 717, "S2", note="start | hedges"),
-        lv("S&P 500", "support", 725, "S2"),
-        lv("S&P 500", "resistance", 731, "S2")]})
-    assert "| **QQQ** | 660 | hold two sessions | Traders Helping Traders |" in md
-    assert "| 717–725 | start \\| hedges |" in md
-    assert "731" not in md
+def test_index_is_one_plain_paragraph_without_a_table():
+    p = plan()
+    p["index"]["bullets"] = [{"label": "Setup", "text": "Bullish while QQQ holds 660.", "source": "S2"},
+                             {"label": "Thesis", "text": "Hedge from 717.", "source": "S2"}]
+    md = build(assemble=p, levels={"levels": [lv("QQQ", "resistance", 660, "S2")]})
+    assert ("## SPY / QQQ · wait for confirmation\n\n"
+            "Bullish while QQQ holds 660. `Traders Helping Traders`\n\n## Stories") in md
+    assert "717" not in md and "| Index |" not in md
+    assert "Bullish while QQQ holds 660." in M.md_to_speech(md, "youtube")
+
+
+def test_long_index_text_is_asked_for_again():
+    long_ = plan()
+    long_["index"]["bullets"][0]["text"] = "QQQ above 660 " + "and so on " * 15
+    md = build(assemble=[long_, plan()])
+    assert "so on" not in md and "QQQ above 660 for two sessions." in md
 
 
 # ── c: calls table (D4) and raw store (D8) ──────────────────────────────────
@@ -333,10 +340,32 @@ def test_second_run_does_not_overwrite_the_first_chart():
     assert a != b and os.path.exists(a) and os.path.exists(b)
 
 
-def test_label_spread_keeps_order_gap_and_bounds():
-    ys = L.spread([100, 101, 102, 370, 371, 372])
-    assert all(b - a >= L.ROW for a, b in zip(ys, ys[1:]))
-    assert ys[0] == 100 and ys[-1] <= L.H - 8
+def rung(kind, level, note=""):
+    return {"kind": kind, "level": float(level), "note": note}
+
+
+def test_zones_group_rows_by_the_key_level():
+    got = L.zones([rung("target", 400), rung("resistance", 395), rung("support", 392.5),
+                   rung("resistance", 391.5), rung("support", 388), rung("short_target", 387.5),
+                   rung("breakdown", 385), rung("short_target", 383)])
+    assert [(t, [r["high"] for r in rows]) for t, _, rows in got] == [
+        ("Above 391.50", [400, 395, 392.5]), ("Key level", [391.5]),
+        ("Support", [388, 387.5, 385]), ("Downside targets", [383])]
+    assert got[0][2][1]["kind"] == "target"          # a cap above the nearest one
+
+
+def test_zones_without_a_cap_or_without_support():
+    got = L.zones([rung("target", 400), rung("support", 390), rung("short_target", 380)])
+    assert [t for t, _, _ in got] == ["Upside", "Support", "Downside targets"]
+    assert [t for t, _, _ in L.zones([rung("target", p) for p in (1, 2, 3)])] == ["Upside"]
+    assert [t for t, _, _ in L.zones([rung("short_target", p) for p in (1, 2, 3)])] == ["Downside targets"]
+
+
+def test_close_levels_of_one_kind_share_a_row():
+    rows = L.merge_close([rung("target", 396.5, "if 395 breaks"), rung("target", 396.25, "next if 395 breaks"),
+                          rung("support", 396.2), rung("target", 393)])
+    assert [(r["low"], r["high"]) for r in rows] == [(396.25, 396.5), (396.2, 396.2), (393, 393)]
+    assert rows[0]["note"] == "next if 395 breaks"
 
 
 # ── e: fail-safes (D5) and the flag (D9) ────────────────────────────────────
@@ -344,10 +373,10 @@ def test_label_spread_keeps_order_gap_and_bounds():
 BOOM = RuntimeError("forced")
 
 
-def test_levels_failure_costs_only_the_chart_and_the_table():
+def test_levels_failure_costs_only_the_chart():
     md = build(levels=BOOM)
-    assert "*chart unavailable today*" in md and "*levels table unavailable today*" in md
-    assert "## Stories" in md
+    assert "*chart unavailable today*" in md
+    assert "## SPY / QQQ" in md and "## Stories" in md
     assert "unavailable" not in M.md_to_speech(md, "youtube")
 
 
@@ -356,10 +385,10 @@ def test_guard_failure(monkeypatch):
     assert "*chart unavailable today*" in build(levels={"levels": TSLA})
 
 
-def test_chart_failure_keeps_the_table(monkeypatch):
+def test_chart_failure_keeps_the_rest(monkeypatch):
     monkeypatch.setattr(L, "draw_ladder", mock.Mock(side_effect=BOOM))
     md = build(levels={"levels": TSLA + [lv("QQQ", "resistance", 660, "S2")]})
-    assert "*chart unavailable today*" in md and "| **QQQ** | 660 |" in md
+    assert "*chart unavailable today*" in md and "QQQ above 660" in md
 
 
 def test_missing_matplotlib_is_a_chart_failure(monkeypatch):
@@ -441,17 +470,6 @@ def test_prose_failure_falls_back_to_the_old_format(monkeypatch):
     md = run_main(monkeypatch, "v2", ask=asker(assemble=BOOM))
     assert md.startswith("Daily summaries") and "Channel roster" in md
     assert json.load(open(D.STATE_PATH))["seen"] == ["v1"]
-
-
-def test_only_the_nearest_resistance_is_drawn_heavy(monkeypatch):
-    from matplotlib.axes import Axes
-    colors, real = [], Axes.plot
-    monkeypatch.setattr(Axes, "plot", lambda self, x, y, **k: (
-        colors.append(k["color"]), real(self, x, y, **k))[1])
-    kept, _ = guard(lv("TSLA", "resistance", 420.17), lv("TSLA", "resistance", 376.79),
-                    lv("TSLA", "support", 357.94))
-    L.draw_ladder("TSLA", sorted(kept, key=lambda r: -r["level"]), "x.png")
-    assert colors == ["#1a7f37", "#1f2328", "#59636e"]
 
 
 # ── tier 2 (amendment 1, 2026-12-20) ────────────────────────────────────────

@@ -222,19 +222,6 @@ def extract_levels(items, ask, seconds=DEADLINE_S, trace=None):
     return kept
 
 
-def join_ranges(rows):
-    """"717 to 725" in the text makes one table row of two verified levels."""
-    out, used = [], set()
-    for lo in rows:
-        for hi in rows:
-            if (lo["symbol"] == hi["symbol"] and lo["item"] is hi["item"] and lo["level"] < hi["level"]
-                    and re.search(rf"(?<![\w.,]){re.escape(fmt(lo['level']))}\s*(?:to|-|–)\s*\$?"
-                                  rf"{re.escape(fmt(hi['level']))}(?![\w]|[.,]\d)", squash(lo["item"]["raw"]))):
-                out.append(dict(lo, high=hi["level"]))
-                used |= {id(lo), id(hi)}
-    return out + [r for r in rows if id(r) not in used]
-
-
 def fmt(v):
     return f"{v:,.2f}".removesuffix(".00")
 
@@ -247,34 +234,17 @@ def cell(text):
     return re.sub(r"\s+", " ", str(text or "")).strip().replace("|", "\\|") or "—"
 
 
-def render_index_table(levels, clean):
-    rows = join_ranges([lv for lv in levels if lv["index"]])
-    if not rows:
-        return ""
-    rows.sort(key=lambda lv: (lv["symbol"] != "QQQ", lv["symbol"], -lv["level"]))
-    return "\n".join(
-        ["| Index | Level | What happens there | Source |", "|---|---:|---|---|"]
-        + [f"| **{cell(clean(lv['symbol']))}** | {span(lv)} | "
-           f"{cell(clean(lv.get('note')))} | {cell(clean(lv['item']['who']))} |" for lv in rows])
-
-
 # ── D3: the ladder image ────────────────────────────────────────────────────
 
 MIN_LEVELS = 3
 CHART_DIR = "charts/youtube"
-# colour, line width, dashed, bold label: the canvas board 6 styles
-STYLE = {
-    "target": ("#1a7f37", 2.0, False, False),
-    "far_target": ("#1a7f37", 1.5, True, False),
-    "resistance": ("#1f2328", 2.5, False, True),
-    "support": ("#59636e", 1.5, False, False),
-    "breakdown": ("#cf222e", 2.0, False, False),
-    "short_target": ("#cf222e", 1.5, True, False),
-}
+COLOR = {"target": "#1a7f37", "resistance": "#0969da", "support": "#59636e",
+         "breakdown": "#cf222e", "short_target": "#cf222e"}
 PLAIN = {"target": "target", "resistance": "resistance", "support": "support",
          "breakdown": "close below turns bearish", "short_target": "short target"}
-W, H, TOP, BOTTOM = 780, 380, 26, 354      # px; the plot spans TOP..BOTTOM
-X0, X1, ROW = 80, 400, 15                  # line start / end, minimum label spacing
+W, HEAD, ZONE, ROW, GAP = 780, 40, 26, 25, 12     # px: width, title, zone title, row, zone gap
+NOTE_CHARS = 78                                   # fits right of the price column
+MERGE = 0.0015                                    # same-kind prices this close share a row
 
 
 def chart_levels(levels):
@@ -293,73 +263,88 @@ def chart_levels(levels):
     return out
 
 
-def spread(ys, gap=ROW, lo=10, hi=H - 8):
-    """Label positions: as close to ys (ascending) as a minimum gap allows."""
-    out = []
-    for y in ys:
-        out.append(max(y, out[-1] + gap) if out else max(y, lo))
-    if out and out[-1] > hi:
-        out[-1] = hi
-        for i in range(len(out) - 2, -1, -1):
-            out[i] = min(out[i], out[i + 1] - gap)
-    return out
+def merge_close(rungs):
+    """Rows high to low: neighbours of one kind within MERGE become one "low–high" row."""
+    rows = []
+    for r in rungs:
+        note = " ".join(str(r.get("note") or PLAIN[r["kind"]]).split())
+        last = rows[-1] if rows else None
+        if (last and last["kind"] == r["kind"] != "resistance"
+                and last["high"] - r["level"] <= MERGE * last["high"]):
+            last["low"] = r["level"]
+            if note.lower() not in last["note"].lower():
+                last["note"] = (note if last["note"].lower() in note.lower()
+                                else f"{last['note']}; {note}")
+        else:
+            rows.append({"kind": r["kind"], "low": r["level"], "high": r["level"], "note": note})
+    return rows
+
+
+def zones(rungs):
+    """[(title, colour, rows high to low)], split at the nearest cap, or without one at
+    the highest support. Downside targets are the short targets under every support."""
+    caps = [r["level"] for r in rungs if r["kind"] == "resistance"]
+    floors = [r["level"] for r in rungs if r["kind"] in ("support", "breakdown")]
+    key = min(caps) if caps else None
+    # caps above the nearest one are where a breakout goes next
+    rungs = [dict(r, kind="target") if r["kind"] == "resistance" and r["level"] > key else r
+             for r in sorted(rungs, key=lambda r: -r["level"])]
+    split = key if caps else max(floors, default=None)
+    if split is None:
+        split = max((r["level"] for r in rungs if r["kind"] == "short_target"), default=0)
+    lowest = min((f for f in floors if f <= split), default=split)
+    out = [("Upside" if key is None else f"Above {fmt(key)}", COLOR["target"], []),
+           ("Key level", COLOR["resistance"], []),
+           ("Support", COLOR["support"], []),
+           ("Downside targets", COLOR["short_target"], [])]
+    for r in rungs:
+        if r["level"] == key:
+            n = 1
+        elif r["level"] > split:
+            n = 0
+        else:
+            n = 3 if r["kind"] == "short_target" and r["level"] <= lowest else 2
+        out[n][2].append(r)
+    return [(title, color, merge_close(rows)) for title, color, rows in out if rows]
 
 
 def draw_ladder(ticker, rungs, dest):
-    """Horizontal price ladder, y strictly proportional to price."""
+    """Price levels as evenly spaced rows, high to low, grouped by what price has to do."""
     import matplotlib
     matplotlib.use("Agg")
     from matplotlib.figure import Figure
 
-    prices = [r["level"] for r in rungs]
-    top, bottom = max(prices), min(prices)
-    if top == bottom:
-        raise ValueError("ladder needs two different prices")
-
-    def y(p):
-        return TOP + (top - p) / (top - bottom) * (BOTTOM - TOP)
-
-    title_h = 34
-    extra = max(0, len(rungs) * ROW - H)       # many rungs: grow, do not overlap
-    fig = Figure(figsize=(W / 100, (H + title_h + extra) / 100), dpi=200, facecolor="white")
+    groups = zones(rungs)
+    height = HEAD + sum(ZONE + ROW * len(rows) + GAP for _, _, rows in groups)
+    fig = Figure(figsize=(W / 100, height / 100), dpi=200, facecolor="white")
     ax = fig.add_axes([0, 0, 1, 1])
     ax.set_xlim(0, W)
-    ax.set_ylim(H + extra, -title_h)
+    ax.set_ylim(height, 0)
     ax.axis("off")
     px = 72 / 100                              # 1 mock px in points
-    who = list(dict.fromkeys(f"{r['item']['who']}, {r['item']['date']}" for r in rungs))
-    ax.text(16, -14, f"{ticker} · {'; '.join(who)}", fontsize=14 * px, fontweight="bold",
-            color="#1f2328", va="center", parse_math=False)
 
-    # one heavy line only: the nearest cap. Caps above it are where a breakout goes next.
-    resist = [r["level"] for r in rungs if r["kind"] == "resistance"]
-    rungs = [dict(r, kind="target") if r["kind"] == "resistance" and r["level"] > min(resist)
-             else r for r in rungs]
-    below = [r["level"] for r in rungs if r["kind"] == "support" and resist
-             and r["level"] < min(resist)]
-    if below:
-        a, b = y(min(resist)), y(max(below))
-        ax.fill_between([X0, X1], a, b, color="#eaeef2", linewidth=0, zorder=0)
-        if b - a >= 15:
-            ax.text(X0 + 8, (a + b) / 2, "support to resistance", fontsize=11 * px, color="#59636e", va="center")
-
-    targets = sorted(r["level"] for r in rungs if r["kind"] == "target")
-    ys = [y(r["level"]) for r in rungs]
-    for r, yy, ly in zip(rungs, ys, spread(ys, hi=H + extra - 8)):
-        kind = "far_target" if r["kind"] == "target" and r["level"] in targets[2:] else r["kind"]
-        color, width, dashed, bold = STYLE[kind]
-        ax.plot([X0, X1], [yy, yy], color=color, linewidth=width * px,
-                linestyle=(0, (5, 4)) if dashed else "-", solid_capstyle="butt")
-        if abs(ly - yy) > 1:                   # label moved: tie it to its line
-            for xs in ((X0 - 6, X0), (X1 + 10, X1)):
-                ax.plot(xs, [ly, yy], color="#8c959f", linewidth=0.8 * px)
-        ax.text(X0 - 8, ly, span(r), ha="right", va="center", fontsize=12.5 * px,
-                fontweight="bold", color=color)
-        note = " ".join(str(r.get("note") or PLAIN[r["kind"]]).split())
-        room = 42 if bold else 52              # characters that fit right of the lines
-        note = note if len(note) <= room else note[:room - 1].rsplit(" ", 1)[0] + "…"
-        ax.text(X1 + 12, ly, note, va="center", fontsize=12.5 * px, color="#1f2328",
+    def text(x, y, words, size, color="#1f2328", bold=False, ha="left"):
+        ax.text(x, y, words, fontsize=size * px, color=color, ha=ha, va="center",
                 fontweight="bold" if bold else "normal", parse_math=False)
+
+    who = list(dict.fromkeys(f"{r['item']['who']}, {r['item']['date']}" for r in rungs))
+    text(16, HEAD / 2, f"{ticker} · {'; '.join(who)}", 15, bold=True)
+    y = HEAD
+    for title, color, rows in groups:
+        end = y + ZONE + ROW * len(rows)
+        ax.fill_between([16, 20], y, end, color=color, linewidth=0)
+        text(32, y + ZONE / 2, title, 12, color, bold=True)
+        y += ZONE
+        for r in rows:
+            ax.plot([32, W - 16], [y, y], color="#d8dee4", linewidth=0.6 * px)
+            price = fmt(r["low"]) + (f"–{fmt(r['high'])}" if r["high"] > r["low"] else "")
+            text(152, y + ROW / 2, price, 14, COLOR[r["kind"]], bold=True, ha="right")
+            note = r["note"][:1].upper() + r["note"][1:]
+            if len(note) > NOTE_CHARS:
+                note = note[:NOTE_CHARS - 1].rsplit(" ", 1)[0] + "…"
+            text(170, y + ROW / 2, note, 13, bold=r["kind"] == "resistance")
+            y += ROW
+        y += GAP
     fig.savefig(dest, facecolor="white")
 
 
