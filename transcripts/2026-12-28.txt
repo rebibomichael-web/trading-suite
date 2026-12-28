@@ -1,0 +1,562 @@
+I'm Scott Wapner and you're listening to CNBC's halftime report, the podcast, the most profitable
+hour of the trading day.
+We record this live weekdays at 12 Eastern.
+Listen in.
+Welcome to the halftime report.
+I am Frank Collin in for the judge, Scott Wapner, front and center at this hour, the
+new market risk, because the U.S. launches a targeted strike on Cuba.
+The question now, does this impact the hopes for a year in rally?
+Our investment committee is standing by to debate that and much, much more.
+Joining me for the hour, we have Joe Taranova, Jim Labanthal, Jason Snipe, and Bryn Taukington.
+Before we get to the conversation, let's get a quick check when the market's right.
+Now, you can see right across the board, the Dow down just 30 points, well off of its
+lows of earlier today, similar stories for the S&P and the Nasdaq, S&P down a third
+of 1 percent, the Nasdaq down just over a half a percent, the two-year yield, however,
+still above 5 percent, but still pretty much the same level it was before Christmas.
+President Trump addressing the nation just a short time ago, following that overnight
+strike on Cuba, let's kick things off with our Megan Kassella, live in Washington with
+the latest.
+Megan.
+Frank, President Trump at a news conference this morning defending the military operation
+as a complete success.
+He says he decided to launch the attack on a Cuban military facility and naval shipyard
+after U.S. officials saw what he described as a shocking accumulation of highly sophisticated
+weapons.
+The goal was a preemptive strike to take out Cuba's drone and missile program,
+which the president described as a direct threat to our homeland.
+But he also said that the U.S. did not have evidence that Cuba had been planning an imminent
+attack.
+The president warned Cuba against retaliation, saying that would be met with a U.S. response.
+But he also suggested that there could be further military action if Cuba does not
+adjust its regime in a way that satisfies the U.S.
+Cuba's leaders should understand just how serious we are.
+All options are always on the table to protect and defend American people.
+And we're willing to talk to them for a short period of time, but then we're going to act.
+Now Frank, he made this type of threat several times.
+At one point he referred to last night's strikes as phase one, but it wasn't clear exactly
+what the U.S. wants to see.
+The president did not explicitly push for regime change, though he didn't reject it either.
+He said he might be okay with the current Cuban president remaining in power.
+And he said more simply that the U.S. has a lot of asks of the Cuban government
+and he vowed that Cuba will be free.
+All right, Megan Casella, live in D.C.
+Megan, thank you very much.
+I want to turn it over to you guys.
+A lot did I digest from the president's news conference along with other administration officials.
+One of the things he talked about was the sophistication of the weapons
+and just the level of the threat he called it new and deadly.
+Right now in the market, we are seeing stocks pull back a bit,
+but well off their lows of earlier, Joe.
+Yeah, I mean, look, this comes out as we're greeted with a new calendar week.
+Obviously, it injects a little bit of negative sentiment into a market
+that over the last several days has found stability in the most important area of the market, I believe.
+And that is technology in the semiconductor trade.
+So you get a little bit of a pullback, thin liquidity.
+As I said, it's the last calendar week and it's a shortened calendar week.
+I don't think you read too much into that.
+But I do think there is a little bit of a subliminal message here in the market.
+And that is the importance of technology in the semiconductor trade.
+And if you think 2027 is going to greet us and we're going to be able
+to not have the participation from technology and the semiconductor trade,
+then I think you are misguided in what your expectation is for the upcoming calendar year.
+We were kind of able to get away with, to a certain extent,
+the lack of participation from technology in the semiconductor trade,
+in particular in the current quarter, and still see S&P equal weight move higher.
+But I just don't think the recipe for 2027 involves that type of formula again.
+I think it has to be the recovery and restoration of the tech trade
+if we're going to have a good year.
+We're going to talk about chips much more in a second,
+but we're not going to come over to you with the question we actually started the show with.
+Does this strike and some of the geopolitical tension here,
+does this reduce the chances of a year-end rally or a Santa Claus rally, as many people call?
+No one wants to answer that.
+I don't think it does, by the way. I don't think it does.
+It's all about tough questions, Joe.
+The bigger issue to me is with China,
+with what they're not going to be buying for agriculture or what they are,
+with the rare earth, with Congress coming in next week.
+So I think that although it's a geopolitical event,
+I don't think that it is going to carry with us this week as much as
+really the U.S.-China relations that are going on right now.
+You have a lot of questions about the U.S.-China relations with the export bill,
+which we will get to, but I got to still toss it over to you guys.
+Jason coming over to you. Geopolitical tensions, a Cuba strike.
+The president describing this threat is new and deadly,
+talking about aerial drones, what he called menacing missiles and unmanned underwater
+attack systems that the president now says they neutralize,
+but just that tension and that threat, does that end the chances of a year-end rally?
+I don't think so. I think to Joe's point, I think it's not a lot of people around,
+not a lot of people at the terminal, very thin trading this week.
+From a macro perspective and just pure economics, Cuba is $100 billion country in terms of GDP.
+I mean, it's a fit the size of Anthropic, so not really a story there.
+And I also believe that this was somewhat telegraphed.
+It's not, this wasn't a huge surprise.
+I know the administration doesn't have a whole lot of interest in this being
+somewhat prolonged on any level. So I just think it's a bit of a geopolitical overhang
+to start the week. But I think in weeks to come, this will not be a non-story.
+You guys don't seem into it, but Jim, very quickly,
+impact the rally doesn't impact there. You don't seem too pumped up.
+Well, look, I don't think Cuba is really anything other than noise.
+And I think we've already got the playbook with what happened in Venezuela almost a year ago
+which was bigger than the action in Cuba, but really didn't do anything to disrupt
+the financial markets. The war with Iran did because it was much bigger,
+more prolonged still going on. But I don't think anyone in the worst case
+sees that happening with Cuba. What is more material, which has already been discussed,
+is the export restrictions. And I don't want to frontrun you, Frank, but if you ask me.
+But, well, listen, if you ask me what is concerning the markets right now,
+that is what's concerning the markets. And I think that's the important
+topic to discuss. On the one hand, okay, we're going to restrict exports.
+Got it. We're going to restrict compute. On the other hand,
+we've had NVIDIA saying for weeks, if not months, that they're going to do 70%
+top-line growth next year over this year without selling anything to China.
+Who's right? Is it the markets today? Is it NVIDIA with his predictions?
+I'm going to put my money on NVIDIA, just to be clear.
+All right, we'll just get to that topic. Of course, the president's saying
+he's not going to veto, but he's also not going to sign the export, excuse me,
+Export Controls Modernization Act of 2026. That is having an impact on the chip market.
+You mentioned NVIDIA. That's down just almost 1%. The estimate,
+down about a half a percent as well. We have a lot of ownership when it comes to chips here on the
+desk. Jim, I'm going to come back to you. You want to talk about it. Does this impact your view of
+NVIDIA? Because obviously, while the bill doesn't just target NVIDIA, it's largely due to the
+backlash from the Jensen Wong testimony and some concerns about chips getting over to China
+and other countries we don't want to have. Yeah. And while I do think that the Export
+Control Act is probably the biggest thing factoring into NVIDIA today and over the last
+week, there are obviously other concerns as well. And one can't ignore the fact that there are going
+to be fines, lawsuits, et cetera, that are going to cost probably tens of billions of dollars for
+NVIDIA. That said, they've got a few hundred billion dollars. I just tossed that off that
+they're going to generate and free cash flow this year. So I'm not going to get too hung up
+on those fines and lawsuits. I think the big question is, is there demand for their chips?
+And the indication is that there clearly is, even with a slowdown or a potential slowdown
+in data center buildouts in the new year, courtesy of the blue wave and the elections,
+and even with any potential restrictions that come from this act on sales to China,
+it looks like the growth rate for NVIDIA's earnings is well above what the current multiple
+is, giving a peg ratio of about 0.3, which is extraordinarily low. So I see the value
+there. Yeah, I think there's two things to think about here. First of all, I do expect that you
+are going to get, quote unquote, headlines from China that will imply some form of economic
+retaliation. I think that's coming in one regard. I think it's probably why the president didn't
+sign the bill. And now he has the ability to point the finger at Congress and say, look what
+you did. But I think that's a headline. I think the benefit of what we've witnessed here
+over the last several months is this dramatic shift in terms of sentiment and positioning
+within the market for semiconductors for technology and the AI halo trade. I think the opportunity
+that's in front of you right now is that because sentiment positioning has dramatically shifted,
+it gives you the chance to invest in what I would call the higher quality AI trade
+and to look at companies like Broadcom. Last week, I took a personal position in Broadcom.
+I think that's trading up into quality, but also participating in the semiconductor trade
+and taking advantage of depressed sentiment and positioning. The same could be said for
+NVIDIA. NVIDIA was down at 120. My way to personally get along was I bought the March
+120 calls. I'm happy having that position in believing to Jimmy's point that over the coming
+90 days, you will see the fundamentals at some point really be illuminated and the investor
+community will begin to rebuild positioning once again in NVIDIA. So I don't think you have to
+trade down in quality and go towards the parabolic names in Q2 that were just
+marching higher, triple-digit gains. I think that trade is long past, and I think the benefit you
+have in front of you right now is you can still, because of the depressed sentiment positioning,
+invest in the AI trade, but invest it with a much more respected regard to growth at a reasonable
+price and to ensuring that the revenue is there on a consistent basis. So you're saying
+the fundamentals are going to be revealed, but I do have a question for you. I think
+a lot of people are talking about Blackwell chips are among the chips that are being
+restricted. So what happens if there is a pullback or we don't see that growth from NVIDIA?
+What does that say to you about this company? These export controls lead to a change in the
+numbers and the trends that we're seeing. Yeah, and that's a great question, one that I want to
+answer versus the one you opened the show with, which I didn't answer for you. But I think the
+fundamentals have been obscured by the headlines surrounding Jensen Ronson's October 29th,
+and I don't know that the fundamentals will be revealed. I think they will be illuminated at
+some point. In other words, what do I mean by that? I think when you look at the headlines for NVIDIA,
+at some point, what goes front and center? The revenue growth, the strength of the business
+exceeding what we're hearing right now, which is really the concerns surrounding
+Jensen Wong and advanced AI chips getting into the wrong hands and what the effect of that's
+going to be with continual investigations that I think are going to be front and center. So
+that's the dominant force right now. Yeah, that maybe doesn't change very much going into 2027,
+but I do think at one point the fundamentals have their moment. So investors will aggregate
+positioning accordingly. All right, we're all waiting to see those numbers. I do want to add
+and, Brent, I want to come over to you. I've spoken to several Congresspeople
+in the new Congress on the Democratic side. They say they certainly plan to bring Jensen
+Wong back. So speaking to the headline risk you were talking about, Brent, do you believe
+we're going to see some illumination when it comes to NVIDIA? Illumination that will be good
+for the stock price at least. Well, I think just to continue what Joe was saying, I mean,
+Paulette, I guess a few weeks ago, affirmed 75% growth. We'll see what revenue grows.
+And so I do think the headlines, they will certainly march him back because
+we've read, all of us have read the transcript. He's being very evasive and so that's just
+not satisfying for Congress. So until he's evasive, I think that's going to continue to be
+not just a headline risk, but it will be a dampener on the stock. I mean, I've felt,
+since this all started, NVIDIA is going to be somewhat dead money for the next two quarters.
+Meanwhile, their revenue and their earnings are going to continue to get bigger and bigger.
+And I do think that the semiconductor trade needs to get back on because not only are they such
+broadcom, micron, NVIDIA specifically are big components of the S&P and the NASDAQ.
+Those three companies alone are close to eight percentage points of earnings growth for next
+year. And so this is where all the growth is coming. So I think if we continue to get this
+multiple compression, that's not a healthy thing. And so I do think that ultimately
+these three names should do very well next year because this is where the earnings
+growth is coming from for the whole market. All right. So just speaking of chips very quickly,
+Brin, I want to come to you. You own the DRAM ETF, the Round Hill Memory ETF as well.
+That's pulling back today down about two and a third percent. Just your view on the memory
+trade stock as well. There was a valuation play there for a while. Then we saw a big run-up.
+How is this impacted by these export controls? Well, I mean, it's going to hurt all of
+these companies some more, some less. I mean, the big holdings in DRAM are SK,
+Samsung, and Micron. I mean, SK clearly, I think is the leader in the high bandwidth.
+I really don't think they have a lot of risk from that perspective. It's also going to be
+important that CXNT, the Chinese memory maker, what happens to that? Is Apple able to use those?
+Are they not? And so I think there's going to be a ton of volatility around this name.
+But I think this DRAM, the ETF, is to me the most efficient way to own that basket of names
+with those three companies, making up them well over half of the ETF.
+All right. Sorry for the quick detour. Before we get to you, Jim, I want to come to Jason.
+Just your views on NVIDIA, illumination, revealing of fundamentals, concerns about
+headline risk. Where do you stand? Yeah, I think it's obviously going to be a big deal.
+And I call this chip export build-in, NVIDIA chip export build. I mean,
+it's really targeted towards them, as you know. 18 months ban on Blackwell chips,
+obviously tightening controls over the H200s. To Joe's point earlier, I think the
+trade friction I think is going to be a major story. Mineral, rare earths,
+minerals, essentials, obviously affecting electronics and defense manufacturing.
+So I think that's going to be a story. And also to Bryn's point, you're going to need,
+from an earnings distribution perspective, you're going to need NVIDIA to work.
+So there's so much overhang. I do believe it will be dead money for some time.
+But, and we'll hear him, he'll go back to Capitol Hill and kind of get back to,
+hopefully he'll tell a more comprehensive story on what's going on and be less evasive. But
+the earnings growth is there, the revenue growth is there.
+And I do think, even if China represents 10 to 15% of their revenue, that money is going
+to go elsewhere. There is definitely long-term demand for their chips and the time frame in
+terms of getting them might go faster in other areas of the world.
+Jimmy, I know you've been waiting.
+Yeah, I just wanted to say, with all of us saying that this demand is there,
+it seems baked in the cake. I just wanted to add some data to that. I wanted to remind
+everybody, or for those of you who don't know, last week there was the announcement that
+SpaceX is looking to buy $250 billion worth of NVIDIA chips. I mean, that's a new order,
+basically. There's Anthropic that is opening up its purse strings with about $250 billion of cash
+on its balance sheet. It's looking to buy a smaller number, roughly $17 billion of chips.
+Open AI, hopefully, knock on wood, goes public in the first half of the year,
+raising some capital with which it will continue to buy, amongst other things, NVIDIA
+chips. Remember that NVIDIA is an investor in open AI. And the point being is that we're
+not just sitting here saying, oh, it's baked in the cake. There is data that supports that.
+That data also supports the memory chips as well, whether it be Micron or SK Hynex.
+There are questions still to be answered, questions we all have, as to how this will
+ultimately all be paid off by corporate America's productivity. I humbly suggest that
+that is a question that's going to be answered over the next two to three years,
+not the next two to three months. Jimmy, can I ask you a question? Isn't it already priced
+into NVIDIA and to the chip trade in general, the fact that these companies,
+like you said, Open AI may go public. Anthropic has data centers, SpaceX needs to
+build out data centers. You have that huge one down in Memphis. I mean, what else would they do
+but buy the chips? Frank, look, it's a good question that I don't know the answer to,
+and I'm not going to tell you I know the answer. I mean, you're a smart market watcher, but
+you have to have thought that SpaceX needs chips. Everybody thinks that they need chips.
+Look, so take a look at any of these stocks, right? Take a look at Micron down from 1250
+to 740. Look at NVIDIA down from 240 to 140. Granted, there are some very specific
+idiosyncratic reasons for NVIDIA to be down, but I think the question that looms and can't
+be answered right now is, how much of these chip declines are on the belief that 2027
+earnings are at risk? And frankly, if 2027 earnings are as baked into the cake as I
+believe they are, it actually gives a bit of credence that 2028 also has some momentum as
+well. So the issue, I can't answer how much of it is priced in. I'm saying to you, Frank,
+I think too much is priced into the downside as far as earnings not meeting the expectations.
+It's a good point because I think if there is a catalyst, if there's something going into 2027,
+where you say to yourself, okay, I like the setup, it is on the fact that sentiment
+positioning is depressed and earnings have remained strong. Now, with that being said,
+my perspective is we're going into 27 in a much different stance than we did,
+going into 26 or going into 25 or going into 24. I think in each of those years,
+we were on our front foot. We had the momentum. We were pushing forward. I think we're a little
+bit on our back foot going into 27, wondering if the best days potentially have been presented to
+us already in 26. I think we'll find that out as it relates to earnings and some other
+things we'll discuss as the show progresses. But I think for sure, the stance of the
+market is much different than it's been in prior years.
+You know, to your point, Evercore out with a note by Thin Trading, also Thin Analyst knows,
+but here's one that stood out. After four straight up years, according to Evercore,
+the market enters a highly unpredictable year five. And with that, we might as well just talk
+about 2027. We have those year-end targets for 2027. You have Stiefel on the bottom
+and at 7000, obviously forecasting a bit of a pullback next year up to Deutsche Bank,
+9000 for year-end next year, a 21% gain. Where do you guys sit? I mean,
+obviously these are mostly directional, but are you guys in the middle or are you at the far end,
+the back end? Jason, I'm going to come over to you.
+You know, I thought what was interesting when I saw this note is the biggest dispersion in terms
+of targets since the GFC, right? So I think, which just only speaks to a variety or a myriad,
+I should say, of outcomes potentially. And we could talk for days just about all the
+challenges and there's been a lot of resilience in the market, obviously, year to date.
+I'm somewhere in the middle. I do think the biggest story for me is obviously the Fed,
+you know, moving into a tightening cycle, potentially two rate hikes in 2027.
+I do think there will be a pretty significant pivot. I do think they'll be really locked
+into what's going on the market. If I look at what's in terms of small cap growth,
+you know, the projection for 22 percent small cap growth, I think is an interesting story
+to kind of make note of. So like I said, I'm somewhere in the middle, 14 to 16 percent earnings
+growth. I think the average stock, which we've seen do well in the second half of this year,
+particularly we've focused a lot on the RSP. I think that will continue to be a story going
+into 2027. The one thing that stands out to me on that wide spectrum of price targets
+is you're going to have to get the Mag7 correct. You're going to have to understand what did the
+Mag7 do in 2027, because in 2026, I know the narrative is that we had a broadening out,
+and if you look at the S&P equate, it clearly outperformed S&P market cap weighted,
+but basically all of that outperformance has come from October 2nd. The S&P 500 peaked on
+October 6th. On October 2nd, the S&P market cap weighted had a 300 basis point advantage
+over equal weight. So it really was about NVIDIA falling apart, the Mag7 falling apart.
+The Mag7 cost about 2 percent year to date for the S&P overall. So if I'm going to look at the
+27, you know, you have to be able to tell me, well, what did the Mag7 do? I think their
+importance in the market has never been higher in the last several years than what we're going to see
+in 27. All right. So Mag7 has great importance. I want to throw out something. And, Jim,
+Bryn, feel free to jump in on this. I haven't talked to you guys in a second.
+Morgan Stanley out with a note saying that AI debt issuance for next year is going to
+spike considerably. This year they put at about 650 billion next year at 940 billion. Bryn,
+what does that say about the AI trade? And what does that say about potential
+volatility as these bonds get issued? Well, I think that the treasury market
+and the corporate market are going to be the final, we'll say arbiters of it, that number
+comes true because I think that this big issuance also ends up pushing up treasuries.
+And so I'm not quite sure that the corporate debt market can absorb all of that without
+moving rates higher. So we'll see. I also think that market participants don't want
+these companies to continue to issue all this debt. And so I was thinking that there's a
+reality where you do see things somewhat slow down. And so more of the Mag7 names could be
+like a Microsoft where they return to free cash flow positive where they're not so capex heavy,
+where they're not issuing so much debt. Because I do think ultimately that puts higher
+yields on the table for both treasuries and corporates. And I don't think that's a great
+thing for the market. Jim, your take? Yeah. Well, I think we have to put some context to this,
+that if we go back five, six years ago, when interest rates were extraordinarily low,
+there was a wave of debt issuance at that point in time. And we've known for quite some time
+that those bonds are going to start coming due. So how much of that I think you quoted $950
+billion is simply refinancing existing debt that's coming due? Now, I'm not
+being a Pollyanna here. I understand there's still capex going on. However,
+I want to ameliorate or at least ease some of those concerns by reminding everybody that Oracle
+two weeks ago said that they are done with the capital raising that they need to do for the
+next four years outside of refinancing maturing debt. And as much as we look at CoreWeave as the
+poster child for too much debt, they are still able to access the debt market for project
+specific structured financing. Yes, it has commonance in it, but it's not the 15% that's
+being quoted for their unsecured debt. It's more like 7%. So there needs to be context when we
+put those numbers out there. Yes, the numbers are high, but they may not be as high as that number
+seems. All right, with that in mind, and Jim, excuse me, Joe, I know you're talking a lot
+about the MAG 7. Before we end, I got to just mention value stocks outperforming growth
+stocks this year, especially on a year that we lost Warren Buffett. Is there a chance that
+the market simply is just going to start looking for value as great as these growth
+stocks are as great as this AI trade is? When you see that kind of overperformance by value,
+does that shift the sentiment? Yeah, I mean, look, first of all, I think a lot of that
+is predicated on the strength that we saw in energy and healthcare. I'm not so sure that
+you could rely moving forward on energy and healthcare to carry your portfolio forward.
+And I think the market is more and more reshaping itself as the economy has reshaped
+itself to a technologically oriented economy. I think the market's just becoming more growth
+over the course of time. And I think that is just a consequence of what the effect of technology
+overall has done. So again, I'm skeptical to believe that we have another year where you
+can get that type of performance from energy and to a lesser extent healthcare. And by the way,
+if you're getting that type of performance from energy, it probably means oil prices are
+significantly higher from here. I think that would be problematic for the market
+and for the Federal Reserve to pause. So I'm a little bit dissonant with you, Joe.
+In the overall thrust, I think both you and I are optimistic, which is fine. And frankly,
+to your point, I do think technology will do well. So take comfort from that in 2027.
+But I also think it had been saying for quite some time that the rest of the market will do
+well as well. And if you point to energy, good point. You know, hey, we had a good year
+in energy this year, but it's also fallen off significantly over the last couple of
+months as energy prices have come down. To me, that sets the stage to go higher.
+And certain value-y sectors like financials and industrials certainly have not had a good year.
+I think they've just been consolidating in an otherwise economically booming period that
+could set them well to do in 2027, what they did in 2025. Now to a point that Jason
+made not that long ago about the Fed potentially pivoting, if that happens, and I agree they
+should, that will also help these value sectors. I'm not trying to correct you, but
+you actually did okay owning energy equities in the most recent quarter because oil prices,
+spot oil has come down 12%. XLE, looking at energy equities in the current quarter,
+it's actually higher. I think it's about 1.5%. Yeah, we're going to talk more about energy
+coming up in a bit. But right now, coming up, we've got some more committee moves.
+Jason Snipe is ready with two trades while he's ringing the register on these names.
+Halftime's back coming up in just two minutes. Welcome back to Halftime. We've
+got some committee moves to hit. Jason, you sold Uber?
+I did. Obviously, this has been a tough one all year. Stock's down 25%. It's obviously
+bounced over the last few days. But a couple of things. I think the AV competition is just
+broadening. They made a pluck at delivery hero to increase and grow that fleet, margin pressure,
+heavy catbacks. Those are generally spaces where you don't want to invest in stocks or at least
+continue to hold them. I've thrown the towel in on this one. I've had it for a long time,
+so we did make money on the trade. But I think going into 27 is just not a store I want to
+be involved with. To your point, very slight bounce in recent days over the last month,
+still down just about 9%. Jimmy, your talk on Jason essentially getting out of the Uber,
+right here, at least on the Uber stock. Look, I think there's a few things going on here.
+This was a very popular stock early in the year. I thought it was attractively priced.
+Thankfully, I stayed out of it, but it became a very sort of clubby stock. Everybody was in it.
+And that sometimes means that when things, when the narrative changes, everybody wants to get
+out at the same time. I'm sorry. I think this narrative about autonomous vehicles and how much
+it's going to decimate its business, I think that's overblown. If you're asking why I
+haven't got into it, I mean, first off, if you look at that chart, that's not one that's
+very inviting. And second off, this is obviously a tax loss harvesting candidate this time in the
+year. That's why I think you're doing it. And so maybe we'll look at this in the first quarter.
+But I don't think there's any, I think this is a good buy at this valuation. I'm not going
+to do it because of tax loss harvesting. I'm reading really quick any thoughts on this
+Uber sale or the idea of Uber potentially being, I guess, disrupted by autonomous driving?
+They've had a duopoly, lift an Uber forever. And so I think with Robotaxi and Waymo, which here in
+Texas, they're everywhere. And yes, there's limitations so far, but that competition is
+going to get bigger and bigger. A Robotaxi, I took a Robotaxi the other day, a $30 Uber ride
+was $10 on Robotaxi. And so I think for people that are price conscious, aren't going long
+distances, you're going to continue to see all throughout 2027, these Robotaxi and Waymo become
+more popular. I don't think you're going to see it in Uber's numbers. But when all of a sudden you
+have two companies, Waymo and Tesla that have unlimited capital going against Uber, which has
+limited capital, I think they're just going to undercut them from price. So I think it's
+going to be tough sledding from just a stock perspective as people are seeing more and more
+of these really inexpensive cybercaps and Robotaxi than Waymo's on the street.
+Yeah, I think what's really interesting when you look at Uber and you mentioned before value,
+this stock has become a value stock, which you would have never believed Uber ultimately would
+become. The revenue growth for calendar year 2026, the estimate is for it to commit at 11%.
+That's just the type of annualized revenue growth that we are unfamiliar with Uber itself. So
+I think you have to see a revival in that revenue growth. And I think when you do,
+the value opportunity will be realized. And I think this would be a stock that we'll all
+be excited to own. Jayce, you got one more sell. We're talking about strikers,
+speaking of the healthcare space, big medical device maker. Yep. So I got unloaded this
+one as well. Procedure volumes are really down this year. They cut organic sales growth in Q3.
+They're also still recovering from a major cyber incident that happened in March that caused
+some major operational disruptions. CEO was also transitioning. So from a leadership
+perspective, that's a big change. And then there's some legal overhang that's also there
+as well. So the stock's down 15. This is another tax sell for us as we move into 2027.
+Just because we're talking about value and valuation, this stock trades at about 19 times
+forward earning. Was that also too rich for you, considering the business?
+Well, I mean, it really boiled down to the fundamentals for us. Yeah. That was a story,
+just kind of where the stock is going and what the numbers were telling us.
+Yeah. I mean, look, as far as healthcare goes, the place to have been, and I think
+continuing into 2027, is pharmaceuticals and biopharma, however you want to qualify it.
+I think the valuations there are, for the most part, still attractive.
+You look at these ABVs, you're an ABV, aren't you? Yeah. So I mean, we're just a warhorse of a stock,
+AstraZeneca, Vertex. Now, these stocks are a little bit more pricey than they have been.
+So you look at ABV at roughly 18 times forward earnings. Usually, Jason, what's
+been like 16, 15 times. Something like that. But just a very strong stock makes good
+acquisitions. Frankly, the dividend yield around 2%, 2.5% also makes it attractive.
+If 18 times forward seems a little pricey for you, just start building a position. You don't
+have to load the boat here. But I do think this is the place to be going into 2027.
+And to your point about biotech, the XBI ETF, the Biotech ETF, up 28% year-to-date, so also
+having a very strong year. All right, we now want to go to the CNBC News Update with Ali Bauman.
+Ali. Hey there, Frank. Finnish President Alexander Stov said his Russian counterpart,
+Vladimir Putin, acknowledged today in a phone call that a Russian missile had crossed into
+Finland's airspace last week. Stov's office, as Putin blamed a technical fault,
+the incident was the first reported downing of a Russian cruise missile by a NATO country
+over its territory since Russia's invasion of Ukraine. Six people were hurt in a shooting
+at a Sikh temple in French Camp California yesterday. The extent of their injuries are
+unknown. Local authorities say hundreds of people were at the temple when the shooting
+took place, which they called a targeted incident. One person was detained and
+investigators are trying to determine if they were involved in the attack.
+And NASA began rolling its Artemis III rocket to the launch pad today at the Kennedy Space Center.
+It only has to travel about four miles, but the trip could take up to 12 hours.
+NASA is planning a fueling test next month ahead of its 2027 launch. During the mission,
+astronauts will practice docking with prototype Moonlanders in Earth's orbit to prepare
+for a planned Moon landing in 2028. Frank, back to you.
+Allie, thank you very much. Mike Santoli with his Market Memo, coming up next.
+And we are back with Halftime Report with Senior Markets Commentator and Overtime
+Co-anchor Mike Santoli with his Market Memo. Mike, we talked about a few things,
+obviously the strikes on Cuba and also the export control ban. As we look into 2027,
+do either of these have a big impact on the action you're expecting next year?
+Certainly the chip export ban has something to say about whether we've lowered our
+expectations on the semiconductor earnings growth enough. I don't think it's beyond
+that that we can make a conclusion yet. I think both of them are decent excuses just for the
+market to hesitate. That's all we're doing here is hesitating. But I do think the market
+is an interesting spot heading into the final few days of the year, which is a very persuasive
+and good rally coming off those lows. It's checking off a lot of the boxes to
+say that this was probably a good tactical bottom, not yet a skate velocity. We're only
+rising to levels we got two, seven months ago. Valuation is not an impediment, but also banks
+are in a 20% drawdown going into next year. So it's kind of a funny combination of we've seen
+real demand show up at discounted prices in the last few weeks, but not necessarily enough
+to give it that extra push to where you say the old highs are in sight. We also have
+a history of sort of first quarter gut checks. I don't think you can kind of get beyond that,
+whether it was tariffs, obviously Iran last year, COVID naturally. So nobody thinks that the new
+year is going to be kind of easy sailing. And that's probably good. You don't want people to
+believe that. Really quick, Mike, you obviously spent a lot of time at the Berkshire Hathaway
+meetings with Warren Buffett. We lost him this year, but the value trade is still very
+much alive outperforming growth. Do you see that continuing into next year?
+What I find fascinating is, let me tell you what the S&P 500 value ETF is, 8.5% Apple,
+next biggest holding Amazon, then Tesla. So, yes, the value ETF, the value S&P index is working,
+but it's not just because of, although Apple's a Buffett like stock, but it's not all Buffett
+like stocks. So I do think it makes sense. I think it also tells you the market just
+refuses to pay up for growth stock earnings momentum before it sees it in the here and now.
+All right, Mike, thanks a lot. We'll see you coming up on OT. Coming up here on Halftime,
+more of your 2027 playbook. Well, this year's best performing sector holds strong in the new year.
+We'll debate that much more. Stay with us. And welcome back to Halftime. The energy sector on
+track to close out its best year since 2022 with a gain of more than 35%. But how much is
+left in the tank for the year ahead? Who else to answer? But our Pippa Stevens,
+she joins us now with a look at the setup. Hey, Pippa.
+Hey, Frank, the energy sector is the best one on the year by a wide margin as the Iran
+war sent oil above $100. But the rally wasn't across the board. Refiners did the heavy lifting,
+Marathon Petroleum and Valero more than doubled as refining outages send fuel margins soaring,
+while natural gas producers went the other way, way down by an oversupplied U.S. market.
+The sector has recently fallen alongside oil and it's now about 11% below its October high,
+and bears say the headwinds are mounting, Middle East barrels are returning,
+and many on Wall Street see an oil surplus next year. Sector earnings more than doubled
+this year, but BMO notes the street is expecting an 11% drop in 2027. Still,
+bulls say pockets of the sector continue to look cheap, and lower oil prices are already
+reflected in valuations, Wells Fargo and Steful both like pipelines, which are riding
+growing demand for natural gas. Wells Fargo and BMO also favor the bigger oil companies
+with the scale and balance sheets to handle lower prices. But this year's winners could
+be a tougher call. Bernstein says refiners are now one of the most crowded trades in energy.
+Frank. Pippa, thank you very much. Our Pippa Stevens back at CNBC HQ.
+Lot of ownership of energy here. Brent, I'm going to start with you. You got a whole lot,
+energy transfer, planes, GP holding, the RPSG Equal Way Energy TF. We could just keep going,
+just your take on energy in the new year. Yep. I mean, it's been a wonderful year.
+I do agree that from a comp perspective, there's no way you're going to get the type
+of earnings growth you had next year. I don't think we want that. That would mean something
+bad, I think, happens to get that. But I do think these companies still have such capital
+discipline. I think XLE is a great way to do it. Actually, this pullback where Pippa was talking
+that the index is down about 11% from its high. It actually bounced really nicely,
+and it's made a higher low. I think from an entry point, this could be a really good entry
+point for investors who are wanting to own energy next year. I still love the mineral
+right area because you can get an 8% to 9% total distribution yield, plus you get the upside
+when you have years like this. Joe, you have a lot of energy ownership as well,
+including in the JOTETF, a stock hitting a record high today. Target resources,
+just your take on that stock and the broader energy landscape.
+Yeah, I think Brent nailed it. I mean, it's about capital discipline. I think that's the
+difference for energy equities, in particular here, as you move forward with your ownership in
+2027 because I don't think you're going to get the tailwind of triple digit oil prices like you had
+in 2026. You need these companies to maintain the capital discipline that they've exhibited
+in this most recent revenue and earnings acceleration. If they're able to do that,
+you want to maintain your ownership. I also agree that the refiner trade is a classic
+momentum trade. It almost approached the point that we saw for a lot of the parabolic optical
+and memory stocks in Q2 of this past year. Keep that in mind when you look at your positioning.
+It is an extremely crowded trade. The last point is none of us discussed natural gas,
+which had another challenging year. Let's put that behind. Let's get a little bit of ownership
+for insurance purposes in the portfolio to natural gas. I do that through EQT,
+but natural gas has a long history of reminding investors how those price spikes could benefit
+a portfolio. They just come infrequently. I think they call it the widowmaker, right?
+That trade when it comes to natural gas. Jim, I want to end it off with you very,
+very quickly, Jim, because we've got to go. You've got two big winners, Exxon,
+engineer, up 30 and about 50% year-to-date respectively.
+Yeah. I'll use those as examples of the overall energy trade, which is traditionally cyclical.
+I'm going to come out and say, I'm going to make a stance here that it's becoming a
+secular bull market for energy stocks. Why? Because we're de-globalizing and it isn't
+just the war with Iran. It's all the tariffs and things that have been put in place by
+this administration to export natural gas amongst other things. This is for many years
+that energy is going to be replaced from the Persian Gulf and expanding exploration
+and production in other areas. We've got to leave it there. Coming up next,
+we've got options action with Oliver Wrennick. Stay with us. Let's get today's options
+action. Oliver Wrennick joins us live from the Siebel Global Markets in Chicago. Oliver.
+Hey, Frank. Options action is surging in tickers like USAR and CRML, single-digit,
+rare earth and critical mineral stocks that have gotten blasted over the past year
+but are up big today. The options chain is a bit longer in CRML, which is up 24% today and
+seeing almost 15 times the usual options volume. 95% of it is in calls. The most bullish action is
+in the three and a half strike call expiring Thursday, this Thursday, a contract that now
+costs 45 cents, which means it's a bet the stock can extend to just shy of four bucks
+before New Year's in USAR. The most aggressive trade was the purchase of more than 10,000
+10 strike calls expiring Jan 15th. Those cost about a quarter, but need another 45% to go, Frank.
+Oliver Wrennick live from the Siebel. Oliver, thank you very much. Still ahead,
+our top calls of the day and our final trades. Half time's back in just two minutes.
+Let's get today's options action. Oliver Wrennick joins us live from the Siebel Global
+Markets in Chicago. Oliver. Hey Frank, options action is surging in tickers like USAR and CRML,
+single digit rare earth and critical mineral stocks that have gotten blasted over the past year
+but are up big today. The options chain is a bit longer in CRML, which is up 24% today and
+seeing almost 15 times the usual options volume. 95% of it is in calls. The most bullish action
+is in the three and a half strike call expiring Thursday, this Thursday, a contract that now
+costs 45 cents, which means it's a bet the stock can extend to just shy of four bucks
+before New Year's in USAR. The most aggressive trade was the purchase of more than 10,000
+10 strike calls expiring Jan 15th. Those cost about a quarter but need another 45% to go, Frank.
+Oliver Wrennick live from the Siebel, Oliver, thank you very much. Still ahead, our top calls of the
+day and our final trades. Half time's back in just two minutes. We're back on half time with
+committee stocks on the move. All to beauty is price target height to 715 from 600. Joe, you
+own this one in the Joe team. A little bit of a post earnings correction. What do they need to
+do in 27? They have to get that revenue growth above 10%. You have the loyalty membership stagnated
+47 million more store openings. You get those things going and you'll see double digit revenue
+groups stock will take off from there. Next up, Goldman calling Cleveland Cliffs just too
+attractive to ignore in 2027 coming off an eight day win streak. Jim, I do think it's
+hiding in plain sight. I understand why people are looking past it because there's been a lot
+of drama, but let's just make this simple. We're in a booming economy where there should
+be demand for steel. We've got steel prices at pretty high levels and we've got a good
+management team in place, a great management team in place. I think 2027 is the year. I
+know people have been patient with me. Stick out for another year. DR Horton on track for
+it's worth more months since March. Jason, this is one of yours. New home sales are down 26%.
+Obviously, this is a mortgage rate and buyers incentive storage weight on order bonds which
+were down then down 7%. I, as I spoke to earlier, I think if the Fed pivots some part of the
+spring next year, I think the stock. Visa hitting a record high today. Brynn, this is one of yours.
+I mean, Visa's up 27% year to date. I think they're going to have amazing numbers.
+It's actually my final trade. And so I just think it's this great compounder,
+very high margin, simple business. So long-term holding.
+All right. By the way, Mastercard also hitting a record high today as well.
+Time for final trades. Jason, you're up first. I like at V, we talk about Sky Rizzy and Rimboc
+all the time, but Neuroscience, watch that business has been growing very nicely over the last
+couple quarters. Jimmie. Lockheed Martin. And, you know, look, I don't want to be a warmonger
+here. I just have to point out that what were the planes involved in last night's strike on
+Cuba? F-35s. Those are the planes that are most in demand by the U.S. Air Force,
+by the U.S. Navy, by international militaries across the world. And that's made by Lockheed
+Martin. All right. We got Joe T., you're up.
+Dollar Tree. If you look for strong momentum in the market in Q4, it's very difficult to find.
+Here's a name though that has returned 33% in the current quarter. You are playing the strong
+momentum. All right. Before we go, we're going to do a quick check of the markets right now,
+taking a look. We've seen the markets in the red across the board for most of the day.
+Right now, the Dow is down just fractionally, the S&P down a third of 1%.
+Then as that down three quarters of 1%, the Russell down just under a half a percent.
+That's going to do it for Halftime, the exchange coming up next.
