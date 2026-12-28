@@ -24,10 +24,10 @@ SETUP (one time, on the Dell)
     python3 -m venv .venv && . .venv/bin/activate
     pip install youtube-transcript-api
 
-CRON (run a bit BEFORE the digest's 04:40 UTC so transcripts are ready)
------------------------------------------------------------------------
-    # 04:10 UTC daily
-    10 4 * * *  cd ~/trading-suite && git pull --quiet && \
+CRON (run BEFORE the digest's 20:15 UTC schedule so transcripts are ready)
+--------------------------------------------------------------------------
+    # 22:00 Israel time daily (the Dell's cron runs on local time)
+    0 22 * * *  cd ~/trading-suite && git pull --quiet && \
                 .venv/bin/python scripts/fetch_youtube_transcripts.py \
                 >> ~/youtube_transcripts.log 2>&1
 
