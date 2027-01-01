@@ -7,6 +7,12 @@
 <description>Narrated daily YouTube channel digests and CNBC Halftime Report summaries, generated automatically.</description>
 <itunes:author>trading-suite automations</itunes:author>
 <item>
+<title>YouTube digest — 2027-01-01</title>
+<enclosure url="https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/youtube/2027-01-01.mp3" length="512064" type="audio/mpeg"/>
+<guid isPermaLink="false">https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/youtube/2027-01-01.mp3</guid>
+<pubDate>Fri, 01 Jan 2027 07:00:00 +0000</pubDate>
+</item>
+<item>
 <title>YouTube digest — 2026-12-31</title>
 <enclosure url="https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/youtube/2026-12-31.mp3" length="1652400" type="audio/mpeg"/>
 <guid isPermaLink="false">https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/youtube/2026-12-31.mp3</guid>
@@ -19,27 +25,27 @@
 <pubDate>Wed, 30 Dec 2026 07:00:00 +0000</pubDate>
 </item>
 <item>
-<title>YouTube digest — 2026-12-29</title>
-<enclosure url="https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/youtube/2026-12-29.mp3" length="0" type="audio/mpeg"/>
-<guid isPermaLink="false">https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/youtube/2026-12-29.mp3</guid>
-<pubDate>Tue, 29 Dec 2026 07:00:00 +0000</pubDate>
-</item>
-<item>
 <title>Halftime Report — 2026-12-29</title>
 <enclosure url="https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/halftime/2026-12-29.mp3" length="1679904" type="audio/mpeg"/>
 <guid isPermaLink="false">https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/halftime/2026-12-29.mp3</guid>
 <pubDate>Tue, 29 Dec 2026 07:00:00 +0000</pubDate>
 </item>
 <item>
-<title>YouTube digest — 2026-12-28</title>
-<enclosure url="https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/youtube/2026-12-28.mp3" length="0" type="audio/mpeg"/>
-<guid isPermaLink="false">https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/youtube/2026-12-28.mp3</guid>
-<pubDate>Mon, 28 Dec 2026 07:00:00 +0000</pubDate>
+<title>YouTube digest — 2026-12-29</title>
+<enclosure url="https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/youtube/2026-12-29.mp3" length="0" type="audio/mpeg"/>
+<guid isPermaLink="false">https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/youtube/2026-12-29.mp3</guid>
+<pubDate>Tue, 29 Dec 2026 07:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Halftime Report — 2026-12-28</title>
 <enclosure url="https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/halftime/2026-12-28.mp3" length="0" type="audio/mpeg"/>
 <guid isPermaLink="false">https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/halftime/2026-12-28.mp3</guid>
+<pubDate>Mon, 28 Dec 2026 07:00:00 +0000</pubDate>
+</item>
+<item>
+<title>YouTube digest — 2026-12-28</title>
+<enclosure url="https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/youtube/2026-12-28.mp3" length="0" type="audio/mpeg"/>
+<guid isPermaLink="false">https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/youtube/2026-12-28.mp3</guid>
 <pubDate>Mon, 28 Dec 2026 07:00:00 +0000</pubDate>
 </item>
 <item>
@@ -61,22 +67,16 @@
 <pubDate>Fri, 25 Dec 2026 07:00:00 +0000</pubDate>
 </item>
 <item>
-<title>YouTube digest — 2026-12-24</title>
-<enclosure url="https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/youtube/2026-12-24.mp3" length="966096" type="audio/mpeg"/>
-<guid isPermaLink="false">https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/youtube/2026-12-24.mp3</guid>
-<pubDate>Thu, 24 Dec 2026 07:00:00 +0000</pubDate>
-</item>
-<item>
 <title>Halftime Report — 2026-12-24</title>
 <enclosure url="https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/halftime/2026-12-24.mp3" length="1982304" type="audio/mpeg"/>
 <guid isPermaLink="false">https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/halftime/2026-12-24.mp3</guid>
 <pubDate>Thu, 24 Dec 2026 07:00:00 +0000</pubDate>
 </item>
 <item>
-<title>YouTube digest — 2026-12-23</title>
-<enclosure url="https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/youtube/2026-12-23.mp3" length="0" type="audio/mpeg"/>
-<guid isPermaLink="false">https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/youtube/2026-12-23.mp3</guid>
-<pubDate>Wed, 23 Dec 2026 07:00:00 +0000</pubDate>
+<title>YouTube digest — 2026-12-24</title>
+<enclosure url="https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/youtube/2026-12-24.mp3" length="966096" type="audio/mpeg"/>
+<guid isPermaLink="false">https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/youtube/2026-12-24.mp3</guid>
+<pubDate>Thu, 24 Dec 2026 07:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Halftime Report — 2026-12-23</title>
@@ -85,10 +85,10 @@
 <pubDate>Wed, 23 Dec 2026 07:00:00 +0000</pubDate>
 </item>
 <item>
-<title>YouTube digest — 2026-12-22</title>
-<enclosure url="https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/youtube/2026-12-22.mp3" length="1177632" type="audio/mpeg"/>
-<guid isPermaLink="false">https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/youtube/2026-12-22.mp3</guid>
-<pubDate>Tue, 22 Dec 2026 07:00:00 +0000</pubDate>
+<title>YouTube digest — 2026-12-23</title>
+<enclosure url="https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/youtube/2026-12-23.mp3" length="0" type="audio/mpeg"/>
+<guid isPermaLink="false">https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/youtube/2026-12-23.mp3</guid>
+<pubDate>Wed, 23 Dec 2026 07:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Halftime Report — 2026-12-22</title>
@@ -97,15 +97,21 @@
 <pubDate>Tue, 22 Dec 2026 07:00:00 +0000</pubDate>
 </item>
 <item>
-<title>YouTube digest — 2026-12-21</title>
-<enclosure url="https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/youtube/2026-12-21.mp3" length="0" type="audio/mpeg"/>
-<guid isPermaLink="false">https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/youtube/2026-12-21.mp3</guid>
-<pubDate>Mon, 21 Dec 2026 07:00:00 +0000</pubDate>
+<title>YouTube digest — 2026-12-22</title>
+<enclosure url="https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/youtube/2026-12-22.mp3" length="1177632" type="audio/mpeg"/>
+<guid isPermaLink="false">https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/youtube/2026-12-22.mp3</guid>
+<pubDate>Tue, 22 Dec 2026 07:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Halftime Report — 2026-12-21</title>
 <enclosure url="https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/halftime/2026-12-21.mp3" length="2506608" type="audio/mpeg"/>
 <guid isPermaLink="false">https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/halftime/2026-12-21.mp3</guid>
+<pubDate>Mon, 21 Dec 2026 07:00:00 +0000</pubDate>
+</item>
+<item>
+<title>YouTube digest — 2026-12-21</title>
+<enclosure url="https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/youtube/2026-12-21.mp3" length="0" type="audio/mpeg"/>
+<guid isPermaLink="false">https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/youtube/2026-12-21.mp3</guid>
 <pubDate>Mon, 21 Dec 2026 07:00:00 +0000</pubDate>
 </item>
 <item>
@@ -121,22 +127,16 @@
 <pubDate>Sat, 19 Dec 2026 07:00:00 +0000</pubDate>
 </item>
 <item>
-<title>YouTube digest — 2026-12-18</title>
-<enclosure url="https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/youtube/2026-12-18.mp3" length="0" type="audio/mpeg"/>
-<guid isPermaLink="false">https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/youtube/2026-12-18.mp3</guid>
-<pubDate>Fri, 18 Dec 2026 07:00:00 +0000</pubDate>
-</item>
-<item>
 <title>Halftime Report — 2026-12-18</title>
 <enclosure url="https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/halftime/2026-12-18.mp3" length="2929248" type="audio/mpeg"/>
 <guid isPermaLink="false">https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/halftime/2026-12-18.mp3</guid>
 <pubDate>Fri, 18 Dec 2026 07:00:00 +0000</pubDate>
 </item>
 <item>
-<title>YouTube digest — 2026-12-17</title>
-<enclosure url="https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/youtube/2026-12-17.mp3" length="1332576" type="audio/mpeg"/>
-<guid isPermaLink="false">https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/youtube/2026-12-17.mp3</guid>
-<pubDate>Thu, 17 Dec 2026 07:00:00 +0000</pubDate>
+<title>YouTube digest — 2026-12-18</title>
+<enclosure url="https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/youtube/2026-12-18.mp3" length="0" type="audio/mpeg"/>
+<guid isPermaLink="false">https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/youtube/2026-12-18.mp3</guid>
+<pubDate>Fri, 18 Dec 2026 07:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Halftime Report — 2026-12-17</title>
@@ -145,10 +145,10 @@
 <pubDate>Thu, 17 Dec 2026 07:00:00 +0000</pubDate>
 </item>
 <item>
-<title>YouTube digest — 2026-12-16</title>
-<enclosure url="https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/youtube/2026-12-16.mp3" length="4857552" type="audio/mpeg"/>
-<guid isPermaLink="false">https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/youtube/2026-12-16.mp3</guid>
-<pubDate>Wed, 16 Dec 2026 07:00:00 +0000</pubDate>
+<title>YouTube digest — 2026-12-17</title>
+<enclosure url="https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/youtube/2026-12-17.mp3" length="1332576" type="audio/mpeg"/>
+<guid isPermaLink="false">https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/youtube/2026-12-17.mp3</guid>
+<pubDate>Thu, 17 Dec 2026 07:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Halftime Report — 2026-12-16</title>
@@ -157,10 +157,10 @@
 <pubDate>Wed, 16 Dec 2026 07:00:00 +0000</pubDate>
 </item>
 <item>
-<title>YouTube digest — 2026-12-15</title>
-<enclosure url="https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/youtube/2026-12-15.mp3" length="5909040" type="audio/mpeg"/>
-<guid isPermaLink="false">https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/youtube/2026-12-15.mp3</guid>
-<pubDate>Tue, 15 Dec 2026 07:00:00 +0000</pubDate>
+<title>YouTube digest — 2026-12-16</title>
+<enclosure url="https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/youtube/2026-12-16.mp3" length="4857552" type="audio/mpeg"/>
+<guid isPermaLink="false">https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/youtube/2026-12-16.mp3</guid>
+<pubDate>Wed, 16 Dec 2026 07:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Halftime Report — 2026-12-15</title>
@@ -169,15 +169,21 @@
 <pubDate>Tue, 15 Dec 2026 07:00:00 +0000</pubDate>
 </item>
 <item>
-<title>YouTube digest — 2026-12-14</title>
-<enclosure url="https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/youtube/2026-12-14.mp3" length="5034384" type="audio/mpeg"/>
-<guid isPermaLink="false">https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/youtube/2026-12-14.mp3</guid>
-<pubDate>Mon, 14 Dec 2026 07:00:00 +0000</pubDate>
+<title>YouTube digest — 2026-12-15</title>
+<enclosure url="https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/youtube/2026-12-15.mp3" length="5909040" type="audio/mpeg"/>
+<guid isPermaLink="false">https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/youtube/2026-12-15.mp3</guid>
+<pubDate>Tue, 15 Dec 2026 07:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Halftime Report — 2026-12-14</title>
 <enclosure url="https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/halftime/2026-12-14.mp3" length="2712096" type="audio/mpeg"/>
 <guid isPermaLink="false">https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/halftime/2026-12-14.mp3</guid>
+<pubDate>Mon, 14 Dec 2026 07:00:00 +0000</pubDate>
+</item>
+<item>
+<title>YouTube digest — 2026-12-14</title>
+<enclosure url="https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/youtube/2026-12-14.mp3" length="5034384" type="audio/mpeg"/>
+<guid isPermaLink="false">https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/youtube/2026-12-14.mp3</guid>
 <pubDate>Mon, 14 Dec 2026 07:00:00 +0000</pubDate>
 </item>
 <item>
@@ -205,22 +211,16 @@
 <pubDate>Thu, 10 Dec 2026 07:00:00 +0000</pubDate>
 </item>
 <item>
-<title>YouTube digest — 2026-12-09</title>
-<enclosure url="https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/youtube/2026-12-09.mp3" length="5281920" type="audio/mpeg"/>
-<guid isPermaLink="false">https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/youtube/2026-12-09.mp3</guid>
-<pubDate>Wed, 09 Dec 2026 07:00:00 +0000</pubDate>
-</item>
-<item>
 <title>Halftime Report — 2026-12-09</title>
 <enclosure url="https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/halftime/2026-12-09.mp3" length="1654128" type="audio/mpeg"/>
 <guid isPermaLink="false">https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/halftime/2026-12-09.mp3</guid>
 <pubDate>Wed, 09 Dec 2026 07:00:00 +0000</pubDate>
 </item>
 <item>
-<title>YouTube digest — 2026-12-08</title>
-<enclosure url="https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/youtube/2026-12-08.mp3" length="8727696" type="audio/mpeg"/>
-<guid isPermaLink="false">https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/youtube/2026-12-08.mp3</guid>
-<pubDate>Tue, 08 Dec 2026 07:00:00 +0000</pubDate>
+<title>YouTube digest — 2026-12-09</title>
+<enclosure url="https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/youtube/2026-12-09.mp3" length="5281920" type="audio/mpeg"/>
+<guid isPermaLink="false">https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/youtube/2026-12-09.mp3</guid>
+<pubDate>Wed, 09 Dec 2026 07:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Halftime Report — 2026-12-08</title>
@@ -229,15 +229,21 @@
 <pubDate>Tue, 08 Dec 2026 07:00:00 +0000</pubDate>
 </item>
 <item>
-<title>YouTube digest — 2026-12-07</title>
-<enclosure url="https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/youtube/2026-12-07.mp3" length="5025744" type="audio/mpeg"/>
-<guid isPermaLink="false">https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/youtube/2026-12-07.mp3</guid>
-<pubDate>Mon, 07 Dec 2026 07:00:00 +0000</pubDate>
+<title>YouTube digest — 2026-12-08</title>
+<enclosure url="https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/youtube/2026-12-08.mp3" length="8727696" type="audio/mpeg"/>
+<guid isPermaLink="false">https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/youtube/2026-12-08.mp3</guid>
+<pubDate>Tue, 08 Dec 2026 07:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Halftime Report — 2026-12-07</title>
 <enclosure url="https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/halftime/2026-12-07.mp3" length="0" type="audio/mpeg"/>
 <guid isPermaLink="false">https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/halftime/2026-12-07.mp3</guid>
+<pubDate>Mon, 07 Dec 2026 07:00:00 +0000</pubDate>
+</item>
+<item>
+<title>YouTube digest — 2026-12-07</title>
+<enclosure url="https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/youtube/2026-12-07.mp3" length="5025744" type="audio/mpeg"/>
+<guid isPermaLink="false">https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/youtube/2026-12-07.mp3</guid>
 <pubDate>Mon, 07 Dec 2026 07:00:00 +0000</pubDate>
 </item>
 <item>
@@ -263,18 +269,6 @@
 <enclosure url="https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/youtube/2026-12-03.mp3" length="7506720" type="audio/mpeg"/>
 <guid isPermaLink="false">https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/youtube/2026-12-03.mp3</guid>
 <pubDate>Thu, 03 Dec 2026 07:00:00 +0000</pubDate>
-</item>
-<item>
-<title>YouTube digest — 2026-12-02</title>
-<enclosure url="https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/youtube/2026-12-02.mp3" length="9377136" type="audio/mpeg"/>
-<guid isPermaLink="false">https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/youtube/2026-12-02.mp3</guid>
-<pubDate>Wed, 02 Dec 2026 07:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Halftime Report — 2026-12-02</title>
-<enclosure url="https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/halftime/2026-12-02.mp3" length="2422944" type="audio/mpeg"/>
-<guid isPermaLink="false">https://raw.githubusercontent.com/rebibomichael-web/trading-suite/main/audio/halftime/2026-12-02.mp3</guid>
-<pubDate>Wed, 02 Dec 2026 07:00:00 +0000</pubDate>
 </item>
 </channel>
 </rss>
