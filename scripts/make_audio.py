@@ -36,6 +36,7 @@ KIND_TITLE = {
 
 
 V2_MARKER = "<!-- digest:v2 -->"
+PRICE_TAG = re.compile(r" · (?:[A-Z.-]+ )?\$[\d,]+\.\d\d (?:▲|▼−)?\d+\.\d\d%")
 
 
 def v2_prose(md):
@@ -45,6 +46,8 @@ def v2_prose(md):
     md = re.sub(r"<!-- roster -->.*?<!-- /roster -->", "", md, flags=re.S)
     _, sep, rest = md.partition("\n## ")           # drop line 1 (Listen, counts)
     md = "## " + rest if sep else md
+    # closes next to tickers are for reading (digest_prices.tag)
+    md = re.sub(r"^(?:## |\*\*)[^\n]*", lambda m: PRICE_TAG.sub("", m[0]), md, flags=re.M)
     md = re.sub(r"^## Sources\n.*?(?=^## |\Z)", "", md, flags=re.S | re.M)
     md = re.sub(r"^!\[[^\n]*$", "", md, flags=re.M)
     md = re.sub(r"^\|[^\n]*$", "", md, flags=re.M)

@@ -35,6 +35,10 @@ WS = ("TSLA failed twice at 376.79. A close above 376.79 targets 397.30, then 42
 def in_tmp(tmp_path, monkeypatch):
     monkeypatch.chdir(tmp_path)          # the call store and charts land here
 
+    def offline(symbol):
+        raise OSError("no network in tests")
+    monkeypatch.setattr(V.P, "fetch_closes", offline)
+
 
 def items():
     return [

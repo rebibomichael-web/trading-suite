@@ -20,6 +20,7 @@ import urllib.parse
 
 import digest_calls as C
 import digest_levels as L
+import digest_prices as P
 from digest_scope import IN_SCOPE
 from digest_guard import text_tiers
 from rec.rec_extract import parse_llm_json, source_numbers
@@ -29,6 +30,7 @@ V2_MARKER = "<!-- digest:v2 -->"
 LABELS = ("Setup", "Thesis", "Next catalyst")
 INDEX_WORDS = 35                     # a longer index paragraph is asked for again
 INDEX_TITLE = "SPY / QQQ"
+INDEX_SYMBOLS = ["SPY", "QQQ"]
 REPO = os.environ.get("GITHUB_REPOSITORY", "rebibomichael-web/trading-suite")
 
 ASSEMBLE_PROMPT = """Below are today's summaries from the investor channels I follow, one block
@@ -236,8 +238,11 @@ def measure_bullets(plan, items, levels):
 
 # ── rendering ───────────────────────────────────────────────────────────────
 
-def heading(name, state):
-    return f"## {clean(name)}" + (f" · {clean(state)}" if state else "")
+def heading(name, state, tags=()):
+    """tags: [(symbol, price tag)]; the symbol is named when the section has several."""
+    named = " / " in name
+    prices = "".join(f" · {sym} {t}" if named else f" · {t}" for sym, t in tags)
+    return f"## {clean(name)}{prices}" + (f" · {clean(state)}" if state else "")
 
 
 def render_bullets(bullets, items):
@@ -271,11 +276,27 @@ def top_line(items, day, x_unavailable):
         f"[Ask Claude about today]({ask})"])
 
 
-def render_stories(stories, items):
+def story_symbols(story, items):
+    it = source_item(items, story["source"])
+    return P.resolve(story["name"], f"{it['summary']}\n{it['raw']}")
+
+
+def render_stories(stories, items, prices):
+    """A ticker's price follows the name of the first story about it."""
     lines = []
     for s in stories:
         it = source_item(items, s["source"])
-        lines.append(f"**{clean(s['name'])}** — {clean(s['text'])} {link(who(it), it['url'])}")
+        symbols = story_symbols(s, items)
+        if not symbols:
+            prices.unnamed.append(s["name"])
+        name, tags = clean(s["name"]), prices.take(symbols)
+        if len(symbols) > 1:
+            price = "".join(f" · {sym} {t}" for sym, t in tags)
+        else:
+            price = "".join(f" · {t}" for _, t in tags)
+            if tags and not re.search(rf"\b{re.escape(symbols[0])}\b", name):
+                name += f" ({symbols[0]})"
+        lines.append(f"**{name}**{price} — {clean(s['text'])} {link(who(it), it['url'])}")
     return "## Stories\n\n" + "\n\n".join(lines)
 
 
@@ -331,6 +352,24 @@ def narrow(plan):
         log(f"scope: {len(out)} ticker(s) moved to Stories")
 
 
+def fetch_prices(plan, extra, items, day):
+    """Prices for what the issue names, and nothing else. Never costs the digest."""
+    names = [t["ticker"] for t in plan["tickers"]] + list(extra)
+    symbols = [s for n in names for s in P.resolve(n)]
+    if plan["index"]:
+        symbols += INDEX_SYMBOLS
+    for s in plan["stories"]:
+        symbols += story_symbols(s, items)
+    try:
+        prices = P.Prices(symbols, day)
+    except Exception as e:
+        log(f"prices FAILED, none shown: {e!r}")
+        prices = P.Prices()
+        prices.failed = {s: "price step failed" for s in symbols}
+    prices.unnamed += [n for n in names if not P.resolve(n)]
+    return prices
+
+
 def build(items, ask, day, health, x_unavailable=False, store=C.STORE, root=".",
           seconds=C.DEADLINE_S, trace=None):
     """The whole v2 digest as markdown. Raises only if the prose itself cannot be
@@ -369,22 +408,29 @@ def build(items, ask, day, health, x_unavailable=False, store=C.STORE, root=".",
         log(f"calls FAILED, nothing stored today: {rows!r}")
     else:
         safe("raw call store", store_raw)
-    parts = [V2_MARKER, top_line(items, day, x_unavailable)]
-    for t in plan["tickers"]:
-        parts += [heading(t["ticker"], t["state"]), render_bullets(t["bullets"], items),
-                  safe("chart", lambda: chart(t["ticker"]))]
     # the chart follows from the verified levels alone, so a ticker the prose left out
     # still gets its own
-    for ticker in sorted(set(charts) & IN_SCOPE - {t["ticker"] for t in plan["tickers"]}
-                         if isinstance(charts, dict) else ()):
-        parts += [heading(ticker, ""), safe("chart", lambda: chart(ticker))]
+    chart_only = sorted(set(charts) & IN_SCOPE - {t["ticker"] for t in plan["tickers"]}
+                        if isinstance(charts, dict) else ())
+    prices = fetch_prices(plan, chart_only, items, day)
+
+    def priced(name, state, symbols=None):
+        return heading(name, state, prices.take(P.resolve(name) if symbols is None else symbols))
+
+    parts = [V2_MARKER, top_line(items, day, x_unavailable)]
+    for t in plan["tickers"]:
+        parts += [priced(t["ticker"], t["state"]), render_bullets(t["bullets"], items),
+                  safe("chart", lambda: chart(t["ticker"]))]
+    for ticker in chart_only:
+        parts += [priced(ticker, ""), safe("chart", lambda: chart(ticker))]
     if plan["index"]:
-        parts += [heading(INDEX_TITLE, plan["index"]["state"]),
+        parts += [priced(INDEX_TITLE, plan["index"]["state"], INDEX_SYMBOLS),
                   render_index(plan["index"]["bullets"], items)]
     # the calls table is not shown until stage 2 fixes its extractor; every call is still
     # stored above
     if plan["stories"]:
-        parts.append(render_stories(plan["stories"], items))
+        parts.append(render_stories(plan["stories"], items, prices))
+    prices.report()
     parts.append(render_sources(items))
     if health:
         parts.append(safe("channel health", lambda: render_health(health)))
