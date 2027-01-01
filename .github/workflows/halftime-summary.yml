@@ -73,7 +73,7 @@ jobs:
 
       - name: Install dependencies
         if: env.HALFTIME_DAY != ''
-        run: pip install --quiet faster-whisper
+        run: pip install --quiet faster-whisper==1.2.1 "av>=11,<19"
 
       - name: Install Claude Code CLI (subscription auth)
         env:
