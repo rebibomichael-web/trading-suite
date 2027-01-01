@@ -52802,6 +52802,10 @@
     "14d": {
      "pct": 23.47,
      "win": true
+    },
+    "21d": {
+     "pct": 20.19,
+     "win": true
     }
    }
   },
@@ -52827,6 +52831,10 @@
     "14d": {
      "pct": 7.1,
      "win": true
+    },
+    "21d": {
+     "pct": -4.22,
+     "win": false
     }
    }
   },
@@ -52852,6 +52860,10 @@
     "14d": {
      "pct": 2.38,
      "win": true
+    },
+    "21d": {
+     "pct": -2.24,
+     "win": false
     }
    }
   },
@@ -52876,6 +52888,10 @@
     },
     "14d": {
      "pct": 6.01,
+     "win": true
+    },
+    "21d": {
+     "pct": 0.76,
      "win": true
     }
    }
@@ -52902,6 +52918,10 @@
     "14d": {
      "pct": 6.01,
      "win": true
+    },
+    "21d": {
+     "pct": 0.76,
+     "win": true
     }
    }
   },
@@ -52926,6 +52946,10 @@
     },
     "14d": {
      "pct": 12.95,
+     "win": true
+    },
+    "21d": {
+     "pct": 7.17,
      "win": true
     }
    }
@@ -52952,6 +52976,10 @@
     "14d": {
      "pct": 13.12,
      "win": true
+    },
+    "21d": {
+     "pct": 11.86,
+     "win": true
     }
    }
   },
@@ -52976,6 +53004,10 @@
     },
     "14d": {
      "pct": 19.44,
+     "win": null
+    },
+    "21d": {
+     "pct": 15.76,
      "win": null
     }
    }
@@ -53912,6 +53944,10 @@
     "14d": {
      "pct": 13.12,
      "win": true
+    },
+    "21d": {
+     "pct": 11.86,
+     "win": true
     }
    }
   },
@@ -53936,6 +53972,10 @@
     },
     "14d": {
      "pct": 13.12,
+     "win": false
+    },
+    "21d": {
+     "pct": 11.86,
      "win": false
     }
    }
@@ -53962,6 +54002,10 @@
     "14d": {
      "pct": 13.12,
      "win": false
+    },
+    "21d": {
+     "pct": 11.86,
+     "win": false
     }
    }
   },
@@ -53986,6 +54030,10 @@
     },
     "14d": {
      "pct": 13.12,
+     "win": true
+    },
+    "21d": {
+     "pct": 11.86,
      "win": true
     }
    }
@@ -54178,6 +54226,10 @@
     "14d": {
      "pct": 13.12,
      "win": true
+    },
+    "21d": {
+     "pct": 11.86,
+     "win": true
     }
    }
   },
@@ -54203,6 +54255,10 @@
     "14d": {
      "pct": 13.12,
      "win": false
+    },
+    "21d": {
+     "pct": 11.86,
+     "win": false
     }
    }
   },
@@ -54227,6 +54283,10 @@
     },
     "14d": {
      "pct": 13.12,
+     "win": true
+    },
+    "21d": {
+     "pct": 11.86,
      "win": true
     }
    }
@@ -56374,6 +56434,10 @@
     "7d": {
      "pct": 2.93,
      "win": null
+    },
+    "14d": {
+     "pct": 0.41,
+     "win": null
     }
    }
   },
@@ -56395,6 +56459,10 @@
     "7d": {
      "pct": 2.93,
      "win": true
+    },
+    "14d": {
+     "pct": 0.41,
+     "win": true
     }
    }
   },
@@ -56415,6 +56483,10 @@
    "outcomes": {
     "7d": {
      "pct": 2.02,
+     "win": null
+    },
+    "14d": {
+     "pct": -0.92,
      "win": null
     }
    }
@@ -56662,6 +56734,10 @@
     "7d": {
      "pct": 2.95,
      "win": true
+    },
+    "14d": {
+     "pct": -2.32,
+     "win": false
     }
    }
   },
@@ -56682,6 +56758,10 @@
    "outcomes": {
     "7d": {
      "pct": 2.95,
+     "win": null
+    },
+    "14d": {
+     "pct": -2.32,
      "win": null
     }
    }
@@ -56704,6 +56784,10 @@
     "7d": {
      "pct": 2.95,
      "win": true
+    },
+    "14d": {
+     "pct": -2.32,
+     "win": false
     }
    }
   },
@@ -56724,6 +56808,10 @@
    "outcomes": {
     "7d": {
      "pct": -11.59,
+     "win": null
+    },
+    "14d": {
+     "pct": -20.94,
      "win": null
     }
    }
@@ -56746,6 +56834,10 @@
     "7d": {
      "pct": -5.14,
      "win": null
+    },
+    "14d": {
+     "pct": -8.49,
+     "win": null
     }
    }
   },
@@ -56766,6 +56858,10 @@
    "outcomes": {
     "7d": {
      "pct": -4.19,
+     "win": null
+    },
+    "14d": {
+     "pct": -8.29,
      "win": null
     }
    }
@@ -56788,6 +56884,10 @@
     "7d": {
      "pct": 4.65,
      "win": true
+    },
+    "14d": {
+     "pct": 3.48,
+     "win": true
     }
    }
   },
@@ -56809,6 +56909,10 @@
     "7d": {
      "pct": 2.4,
      "win": true
+    },
+    "14d": {
+     "pct": -0.32,
+     "win": false
     }
    }
   },
@@ -56829,6 +56933,10 @@
    "outcomes": {
     "7d": {
      "pct": -4.36,
+     "win": false
+    },
+    "14d": {
+     "pct": -9.09,
      "win": false
     }
    }
@@ -56851,6 +56959,10 @@
     "7d": {
      "pct": -11.59,
      "win": false
+    },
+    "14d": {
+     "pct": -20.94,
+     "win": false
     }
    }
   },
@@ -56871,6 +56983,10 @@
    "outcomes": {
     "7d": {
      "pct": -9.41,
+     "win": false
+    },
+    "14d": {
+     "pct": -13.5,
      "win": false
     }
    }
@@ -56893,6 +57009,10 @@
     "7d": {
      "pct": 4.0,
      "win": true
+    },
+    "14d": {
+     "pct": 1.82,
+     "win": true
     }
    }
   },
@@ -56913,6 +57033,10 @@
    "outcomes": {
     "7d": {
      "pct": 2.02,
+     "win": null
+    },
+    "14d": {
+     "pct": -0.92,
      "win": null
     }
    }
@@ -56935,6 +57059,10 @@
     "7d": {
      "pct": 2.02,
      "win": true
+    },
+    "14d": {
+     "pct": -0.92,
+     "win": false
     }
    }
   },
@@ -56956,6 +57084,10 @@
     "7d": {
      "pct": 2.02,
      "win": false
+    },
+    "14d": {
+     "pct": -0.92,
+     "win": true
     }
    }
   },
@@ -56976,6 +57108,10 @@
    "outcomes": {
     "7d": {
      "pct": 2.93,
+     "win": false
+    },
+    "14d": {
+     "pct": 0.41,
      "win": false
     }
    }
@@ -56998,6 +57134,10 @@
     "7d": {
      "pct": 4.65,
      "win": false
+    },
+    "14d": {
+     "pct": 3.48,
+     "win": false
     }
    }
   },
@@ -57018,6 +57158,10 @@
    "outcomes": {
     "7d": {
      "pct": 4.65,
+     "win": true
+    },
+    "14d": {
+     "pct": 3.48,
      "win": true
     }
    }
@@ -57040,6 +57184,10 @@
     "7d": {
      "pct": 4.65,
      "win": false
+    },
+    "14d": {
+     "pct": 3.48,
+     "win": false
     }
    }
   },
@@ -57060,6 +57208,10 @@
    "outcomes": {
     "7d": {
      "pct": 4.65,
+     "win": false
+    },
+    "14d": {
+     "pct": 3.48,
      "win": false
     }
    }
@@ -57082,6 +57234,10 @@
     "7d": {
      "pct": 5.15,
      "win": true
+    },
+    "14d": {
+     "pct": 2.47,
+     "win": true
     }
    }
   },
@@ -57102,6 +57258,10 @@
    "outcomes": {
     "7d": {
      "pct": 6.25,
+     "win": true
+    },
+    "14d": {
+     "pct": 3.86,
      "win": true
     }
    }
@@ -57124,6 +57284,10 @@
     "7d": {
      "pct": 4.64,
      "win": true
+    },
+    "14d": {
+     "pct": 0.18,
+     "win": true
     }
    }
   },
@@ -57144,6 +57308,10 @@
    "outcomes": {
     "7d": {
      "pct": 5.7,
+     "win": true
+    },
+    "14d": {
+     "pct": 4.08,
      "win": true
     }
    }
@@ -57166,6 +57334,10 @@
     "7d": {
      "pct": 2.95,
      "win": true
+    },
+    "14d": {
+     "pct": -2.32,
+     "win": false
     }
    }
   },
@@ -57186,6 +57358,10 @@
    "outcomes": {
     "7d": {
      "pct": 2.95,
+     "win": null
+    },
+    "14d": {
+     "pct": -2.32,
      "win": null
     }
    }
@@ -57208,6 +57384,10 @@
     "7d": {
      "pct": 4.7,
      "win": null
+    },
+    "14d": {
+     "pct": -0.58,
+     "win": null
     }
    }
   },
@@ -57228,6 +57408,10 @@
    "outcomes": {
     "7d": {
      "pct": 4.65,
+     "win": true
+    },
+    "14d": {
+     "pct": 3.48,
      "win": true
     }
    }
@@ -57250,6 +57434,10 @@
     "7d": {
      "pct": -12.93,
      "win": false
+    },
+    "14d": {
+     "pct": -19.41,
+     "win": false
     }
    }
   },
@@ -57270,6 +57458,10 @@
    "outcomes": {
     "7d": {
      "pct": -12.93,
+     "win": false
+    },
+    "14d": {
+     "pct": -19.41,
      "win": false
     }
    }
@@ -57292,6 +57484,10 @@
     "7d": {
      "pct": -12.12,
      "win": false
+    },
+    "14d": {
+     "pct": -18.88,
+     "win": false
     }
    }
   },
@@ -57312,6 +57508,10 @@
    "outcomes": {
     "7d": {
      "pct": -12.12,
+     "win": false
+    },
+    "14d": {
+     "pct": -18.88,
      "win": false
     }
    }
@@ -57334,6 +57534,10 @@
     "7d": {
      "pct": 1.55,
      "win": true
+    },
+    "14d": {
+     "pct": -9.02,
+     "win": false
     }
    }
   },
@@ -57355,6 +57559,10 @@
     "7d": {
      "pct": 1.55,
      "win": true
+    },
+    "14d": {
+     "pct": -9.02,
+     "win": false
     }
    }
   },
@@ -57375,6 +57583,10 @@
    "outcomes": {
     "7d": {
      "pct": -9.1,
+     "win": false
+    },
+    "14d": {
+     "pct": -12.28,
      "win": false
     }
    }
@@ -57397,6 +57609,10 @@
     "7d": {
      "pct": -9.1,
      "win": false
+    },
+    "14d": {
+     "pct": -12.28,
+     "win": false
     }
    }
   },
@@ -57417,6 +57633,10 @@
    "outcomes": {
     "7d": {
      "pct": 4.65,
+     "win": true
+    },
+    "14d": {
+     "pct": 3.48,
      "win": true
     }
    }
@@ -57439,6 +57659,10 @@
     "7d": {
      "pct": 4.65,
      "win": true
+    },
+    "14d": {
+     "pct": 3.48,
+     "win": true
     }
    }
   },
@@ -57459,6 +57683,10 @@
    "outcomes": {
     "7d": {
      "pct": 4.65,
+     "win": false
+    },
+    "14d": {
+     "pct": 3.48,
      "win": false
     }
    }
@@ -57481,6 +57709,10 @@
     "7d": {
      "pct": 4.65,
      "win": false
+    },
+    "14d": {
+     "pct": 3.48,
+     "win": false
     }
    }
   },
@@ -57501,6 +57733,10 @@
    "outcomes": {
     "7d": {
      "pct": 4.65,
+     "win": true
+    },
+    "14d": {
+     "pct": 3.48,
      "win": true
     }
    }
@@ -58855,6 +59091,10 @@
     "7d": {
      "pct": 4.65,
      "win": true
+    },
+    "14d": {
+     "pct": 3.48,
+     "win": true
     }
    }
   },
@@ -58876,6 +59116,10 @@
     "7d": {
      "pct": 1.8,
      "win": true
+    },
+    "14d": {
+     "pct": -0.67,
+     "win": false
     }
    }
   },
@@ -58896,6 +59140,10 @@
    "outcomes": {
     "7d": {
      "pct": 2.93,
+     "win": true
+    },
+    "14d": {
+     "pct": 0.41,
      "win": true
     }
    }
@@ -58918,6 +59166,10 @@
     "7d": {
      "pct": 2.02,
      "win": true
+    },
+    "14d": {
+     "pct": -0.92,
+     "win": false
     }
    }
   },
@@ -58939,6 +59191,10 @@
     "7d": {
      "pct": 1.19,
      "win": true
+    },
+    "14d": {
+     "pct": -2.13,
+     "win": false
     }
    }
   },
@@ -58960,6 +59216,10 @@
     "7d": {
      "pct": 2.95,
      "win": true
+    },
+    "14d": {
+     "pct": -2.32,
+     "win": false
     }
    }
   },
@@ -58980,6 +59240,10 @@
    "outcomes": {
     "7d": {
      "pct": -5.14,
+     "win": false
+    },
+    "14d": {
+     "pct": -8.49,
      "win": false
     }
    }
@@ -59002,6 +59266,10 @@
     "7d": {
      "pct": 5.15,
      "win": true
+    },
+    "14d": {
+     "pct": 2.47,
+     "win": true
     }
    }
   },
@@ -59023,6 +59291,10 @@
     "7d": {
      "pct": 4.7,
      "win": true
+    },
+    "14d": {
+     "pct": -0.58,
+     "win": false
     }
    }
   },
@@ -59043,6 +59315,10 @@
    "outcomes": {
     "7d": {
      "pct": 4.64,
+     "win": true
+    },
+    "14d": {
+     "pct": 0.18,
      "win": true
     }
    }
@@ -59065,6 +59341,10 @@
     "7d": {
      "pct": 6.25,
      "win": true
+    },
+    "14d": {
+     "pct": 3.86,
+     "win": true
     }
    }
   },
@@ -59086,6 +59366,10 @@
     "7d": {
      "pct": 0.02,
      "win": true
+    },
+    "14d": {
+     "pct": -8.07,
+     "win": false
     }
    }
   },
@@ -59107,6 +59391,10 @@
     "7d": {
      "pct": 6.86,
      "win": true
+    },
+    "14d": {
+     "pct": 7.82,
+     "win": true
     }
    }
   },
@@ -59127,6 +59415,10 @@
    "outcomes": {
     "7d": {
      "pct": -11.59,
+     "win": false
+    },
+    "14d": {
+     "pct": -20.94,
      "win": false
     }
    }
@@ -59982,6 +60274,10 @@
     "7d": {
      "pct": 4.65,
      "win": true
+    },
+    "14d": {
+     "pct": 3.48,
+     "win": true
     }
    }
   },
@@ -60002,6 +60298,10 @@
    "outcomes": {
     "7d": {
      "pct": 2.93,
+     "win": true
+    },
+    "14d": {
+     "pct": 0.41,
      "win": true
     }
    }
@@ -60024,6 +60324,10 @@
     "7d": {
      "pct": 2.02,
      "win": true
+    },
+    "14d": {
+     "pct": -0.92,
+     "win": false
     }
    }
   },
@@ -60045,6 +60349,10 @@
     "7d": {
      "pct": 1.19,
      "win": true
+    },
+    "14d": {
+     "pct": -2.13,
+     "win": false
     }
    }
   },
@@ -60066,6 +60374,10 @@
     "7d": {
      "pct": 1.8,
      "win": true
+    },
+    "14d": {
+     "pct": -0.67,
+     "win": false
     }
    }
   },
@@ -60087,6 +60399,10 @@
     "7d": {
      "pct": 2.95,
      "win": true
+    },
+    "14d": {
+     "pct": -2.32,
+     "win": false
     }
    }
   },
@@ -60107,6 +60423,10 @@
    "outcomes": {
     "7d": {
      "pct": -5.14,
+     "win": false
+    },
+    "14d": {
+     "pct": -8.49,
      "win": false
     }
    }
@@ -60129,6 +60449,10 @@
     "7d": {
      "pct": 5.15,
      "win": true
+    },
+    "14d": {
+     "pct": 2.47,
+     "win": true
     }
    }
   },
@@ -60149,6 +60473,10 @@
    "outcomes": {
     "7d": {
      "pct": 5.7,
+     "win": true
+    },
+    "14d": {
+     "pct": 4.08,
      "win": true
     }
    }
@@ -60171,6 +60499,10 @@
     "7d": {
      "pct": 4.7,
      "win": true
+    },
+    "14d": {
+     "pct": -0.58,
+     "win": false
     }
    }
   },
@@ -60191,6 +60523,10 @@
    "outcomes": {
     "7d": {
      "pct": 4.64,
+     "win": true
+    },
+    "14d": {
+     "pct": 0.18,
      "win": true
     }
    }
@@ -60213,6 +60549,10 @@
     "7d": {
      "pct": 6.25,
      "win": true
+    },
+    "14d": {
+     "pct": 3.86,
+     "win": true
     }
    }
   },
@@ -60234,6 +60574,10 @@
     "7d": {
      "pct": 0.02,
      "win": true
+    },
+    "14d": {
+     "pct": -8.07,
+     "win": false
     }
    }
   },
@@ -60254,6 +60598,10 @@
    "outcomes": {
     "7d": {
      "pct": 8.45,
+     "win": true
+    },
+    "14d": {
+     "pct": 2.77,
      "win": true
     }
    }
@@ -60276,6 +60624,10 @@
     "7d": {
      "pct": 6.86,
      "win": true
+    },
+    "14d": {
+     "pct": 7.82,
+     "win": true
     }
    }
   },
@@ -60296,6 +60648,10 @@
    "outcomes": {
     "7d": {
      "pct": 9.53,
+     "win": true
+    },
+    "14d": {
+     "pct": 1.11,
      "win": true
     }
    }
@@ -60318,6 +60674,10 @@
     "7d": {
      "pct": -4.72,
      "win": false
+    },
+    "14d": {
+     "pct": -9.29,
+     "win": false
     }
    }
   },
@@ -60339,6 +60699,10 @@
     "7d": {
      "pct": -4.06,
      "win": false
+    },
+    "14d": {
+     "pct": -11.38,
+     "win": false
     }
    }
   },
@@ -60359,6 +60723,10 @@
    "outcomes": {
     "7d": {
      "pct": -11.59,
+     "win": false
+    },
+    "14d": {
+     "pct": -20.94,
      "win": false
     }
    }
@@ -63509,6 +63877,10 @@
     "7d": {
      "pct": 4.65,
      "win": true
+    },
+    "14d": {
+     "pct": 3.48,
+     "win": true
     }
    }
   },
@@ -63530,6 +63902,10 @@
     "7d": {
      "pct": 1.8,
      "win": true
+    },
+    "14d": {
+     "pct": -0.67,
+     "win": false
     }
    }
   },
@@ -63550,6 +63926,10 @@
    "outcomes": {
     "7d": {
      "pct": 2.93,
+     "win": true
+    },
+    "14d": {
+     "pct": 0.41,
      "win": true
     }
    }
@@ -63572,6 +63952,10 @@
     "7d": {
      "pct": 2.02,
      "win": true
+    },
+    "14d": {
+     "pct": -0.92,
+     "win": false
     }
    }
   },
@@ -63593,6 +63977,10 @@
     "7d": {
      "pct": 1.84,
      "win": true
+    },
+    "14d": {
+     "pct": -0.64,
+     "win": false
     }
    }
   },
@@ -63630,6 +64018,10 @@
     "7d": {
      "pct": 1.19,
      "win": true
+    },
+    "14d": {
+     "pct": -2.13,
+     "win": false
     }
    }
   },
@@ -63651,6 +64043,10 @@
     "7d": {
      "pct": 2.95,
      "win": true
+    },
+    "14d": {
+     "pct": -2.32,
+     "win": false
     }
    }
   },
@@ -63671,6 +64067,10 @@
    "outcomes": {
     "7d": {
      "pct": -5.14,
+     "win": false
+    },
+    "14d": {
+     "pct": -8.49,
      "win": false
     }
    }
@@ -63693,6 +64093,10 @@
     "7d": {
      "pct": 5.15,
      "win": true
+    },
+    "14d": {
+     "pct": 2.47,
+     "win": true
     }
    }
   },
@@ -63713,6 +64117,10 @@
    "outcomes": {
     "7d": {
      "pct": 5.7,
+     "win": true
+    },
+    "14d": {
+     "pct": 4.08,
      "win": true
     }
    }
@@ -63735,6 +64143,10 @@
     "7d": {
      "pct": 4.7,
      "win": true
+    },
+    "14d": {
+     "pct": -0.58,
+     "win": false
     }
    }
   },
@@ -63755,6 +64167,10 @@
    "outcomes": {
     "7d": {
      "pct": 4.64,
+     "win": true
+    },
+    "14d": {
+     "pct": 0.18,
      "win": true
     }
    }
@@ -63777,6 +64193,10 @@
     "7d": {
      "pct": 6.25,
      "win": true
+    },
+    "14d": {
+     "pct": 3.86,
+     "win": true
     }
    }
   },
@@ -63798,6 +64218,10 @@
     "7d": {
      "pct": 0.02,
      "win": true
+    },
+    "14d": {
+     "pct": -8.07,
+     "win": false
     }
    }
   },
@@ -63819,6 +64243,10 @@
     "7d": {
      "pct": 6.86,
      "win": true
+    },
+    "14d": {
+     "pct": 7.82,
+     "win": true
     }
    }
   },
@@ -63839,6 +64267,10 @@
    "outcomes": {
     "7d": {
      "pct": -11.59,
+     "win": false
+    },
+    "14d": {
+     "pct": -20.94,
      "win": false
     }
    }
@@ -65128,7 +65560,12 @@
    "video_title": "\ud83d\udea8 TESLA MAY PUMP TOMORROW? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
    "date": "2026-12-24",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": -1.12,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -65144,7 +65581,12 @@
    "video_title": "\ud83d\udea8 TESLA MAY PUMP TOMORROW? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
    "date": "2026-12-24",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": -1.12,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "SPCX",
@@ -65160,7 +65602,12 @@
    "video_title": "\ud83d\udea8 TESLA MAY PUMP TOMORROW? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
    "date": "2026-12-24",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": -2.43,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "SPY",
@@ -65176,7 +65623,12 @@
    "video_title": "\ud83d\udea8 TESLA MAY PUMP TOMORROW? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
    "date": "2026-12-24",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": -2.45,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "QQQ",
@@ -65192,7 +65644,12 @@
    "video_title": "\ud83d\udea8 TESLA MAY PUMP TOMORROW? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
    "date": "2026-12-24",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": -2.88,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "IWM",
@@ -65208,7 +65665,12 @@
    "video_title": "\ud83d\udea8 TESLA MAY PUMP TOMORROW? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
    "date": "2026-12-24",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": -3.28,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "NVDA",
@@ -65224,7 +65686,12 @@
    "video_title": "\ud83d\udea8 TESLA MAY PUMP TOMORROW? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
    "date": "2026-12-24",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": -5.12,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "AMD",
@@ -65240,7 +65707,12 @@
    "video_title": "\ud83d\udea8 TESLA MAY PUMP TOMORROW? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
    "date": "2026-12-24",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": -3.53,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "AAPL",
@@ -65256,7 +65728,12 @@
    "video_title": "\ud83d\udea8 TESLA MAY PUMP TOMORROW? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
    "date": "2026-12-24",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": -2.55,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "AMZN",
@@ -65272,7 +65749,12 @@
    "video_title": "\ud83d\udea8 TESLA MAY PUMP TOMORROW? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
    "date": "2026-12-24",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": -1.53,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "META",
@@ -65288,7 +65770,12 @@
    "video_title": "\ud83d\udea8 TESLA MAY PUMP TOMORROW? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
    "date": "2026-12-24",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": -5.04,
+     "win": null
+    }
+   }
   },
   {
    "ticker": "GOOGL",
@@ -65304,7 +65791,12 @@
    "video_title": "\ud83d\udea8 TESLA MAY PUMP TOMORROW? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
    "date": "2026-12-24",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": -4.26,
+     "win": null
+    }
+   }
   },
   {
    "ticker": "MSFT",
@@ -65320,7 +65812,12 @@
    "video_title": "\ud83d\udea8 TESLA MAY PUMP TOMORROW? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
    "date": "2026-12-24",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": -2.24,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "ORCL",
@@ -65336,7 +65833,12 @@
    "video_title": "\ud83d\udea8 TESLA MAY PUMP TOMORROW? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
    "date": "2026-12-24",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": -8.1,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "NFLX",
@@ -65352,7 +65854,12 @@
    "video_title": "\ud83d\udea8 TESLA MAY PUMP TOMORROW? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
    "date": "2026-12-24",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": -5.24,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "PLTR",
@@ -65368,7 +65875,12 @@
    "video_title": "\ud83d\udea8 TESLA MAY PUMP TOMORROW? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
    "date": "2026-12-24",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": 0.9,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "INTC",
@@ -65384,7 +65896,12 @@
    "video_title": "\ud83d\udea8 TESLA MAY PUMP TOMORROW? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
    "date": "2026-12-24",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": -3.52,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "MU",
@@ -65400,7 +65917,12 @@
    "video_title": "\ud83d\udea8 TESLA MAY PUMP TOMORROW? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD Predictions! \ud83d\ude80",
    "date": "2026-12-24",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": -10.57,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -66846,7 +67368,12 @@
    "video_title": "Every Tesla And SpaceX Investor Needs This Map",
    "date": "2026-12-24",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": -1.12,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "SPCX",
@@ -66862,7 +67389,12 @@
    "video_title": "Every Tesla And SpaceX Investor Needs This Map",
    "date": "2026-12-24",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": -2.43,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -67166,7 +67698,12 @@
    "video_title": "\ud83d\udea8 CAN THE TESLA PUMP CONTINUE? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
    "date": "2026-12-24",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": -1.12,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "SPY",
@@ -67182,7 +67719,12 @@
    "video_title": "\ud83d\udea8 CAN THE TESLA PUMP CONTINUE? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
    "date": "2026-12-24",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": -2.45,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "QQQ",
@@ -67198,7 +67740,12 @@
    "video_title": "\ud83d\udea8 CAN THE TESLA PUMP CONTINUE? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
    "date": "2026-12-24",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": -2.88,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "IWM",
@@ -67214,7 +67761,12 @@
    "video_title": "\ud83d\udea8 CAN THE TESLA PUMP CONTINUE? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
    "date": "2026-12-24",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": -3.28,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "SPCX",
@@ -67230,7 +67782,12 @@
    "video_title": "\ud83d\udea8 CAN THE TESLA PUMP CONTINUE? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
    "date": "2026-12-24",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": -2.43,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "NVDA",
@@ -67246,7 +67803,12 @@
    "video_title": "\ud83d\udea8 CAN THE TESLA PUMP CONTINUE? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
    "date": "2026-12-24",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": -5.12,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "AMD",
@@ -67262,7 +67824,12 @@
    "video_title": "\ud83d\udea8 CAN THE TESLA PUMP CONTINUE? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
    "date": "2026-12-24",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": -3.53,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "AAPL",
@@ -67278,7 +67845,12 @@
    "video_title": "\ud83d\udea8 CAN THE TESLA PUMP CONTINUE? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
    "date": "2026-12-24",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": -2.55,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "AMZN",
@@ -67294,7 +67866,12 @@
    "video_title": "\ud83d\udea8 CAN THE TESLA PUMP CONTINUE? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
    "date": "2026-12-24",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": -1.53,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "META",
@@ -67310,7 +67887,12 @@
    "video_title": "\ud83d\udea8 CAN THE TESLA PUMP CONTINUE? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
    "date": "2026-12-24",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": -5.04,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "GOOGL",
@@ -67326,7 +67908,12 @@
    "video_title": "\ud83d\udea8 CAN THE TESLA PUMP CONTINUE? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
    "date": "2026-12-24",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": -4.26,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "MSFT",
@@ -67342,7 +67929,12 @@
    "video_title": "\ud83d\udea8 CAN THE TESLA PUMP CONTINUE? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
    "date": "2026-12-24",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": -2.24,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "ORCL",
@@ -67358,7 +67950,12 @@
    "video_title": "\ud83d\udea8 CAN THE TESLA PUMP CONTINUE? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
    "date": "2026-12-24",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": -8.1,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "INTC",
@@ -67374,7 +67971,12 @@
    "video_title": "\ud83d\udea8 CAN THE TESLA PUMP CONTINUE? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
    "date": "2026-12-24",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": -3.52,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "MU",
@@ -67390,7 +67992,12 @@
    "video_title": "\ud83d\udea8 CAN THE TESLA PUMP CONTINUE? TSLA, SPCX, SPY, QQQ, ES, NQ, NVDA, AAPL, AMD! \ud83d\ude80",
    "date": "2026-12-24",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": -10.57,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "SOXX",
@@ -67486,7 +68093,12 @@
    "video_title": "#TSLA KNOCKS ON THE DOOR OF $400 \u2014 IS $422 NEXT? #Tesla #daytrading",
    "date": "2026-12-24",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": -1.12,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -67502,7 +68114,12 @@
    "video_title": "#TSLA KNOCKS ON THE DOOR OF $400 \u2014 IS $422 NEXT? #Tesla #daytrading",
    "date": "2026-12-24",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": -1.12,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -67518,7 +68135,12 @@
    "video_title": "#TSLA KNOCKS ON THE DOOR OF $400 \u2014 IS $422 NEXT? #Tesla #daytrading",
    "date": "2026-12-24",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": -1.12,
+     "win": true
+    }
+   }
   },
   {
    "ticker": "TSLA",
@@ -67534,7 +68156,12 @@
    "video_title": "#TSLA KNOCKS ON THE DOOR OF $400 \u2014 IS $422 NEXT? #Tesla #daytrading",
    "date": "2026-12-24",
    "affiliated": false,
-   "outcomes": {}
+   "outcomes": {
+    "7d": {
+     "pct": -1.12,
+     "win": false
+    }
+   }
   },
   {
    "ticker": "TSLA",
